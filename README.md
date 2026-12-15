@@ -6,7 +6,9 @@
 **FastMedoids: Matrix-Free $k$-Medoids Clustering Across Scale, Cardinality, and Dissimilarity**  
 Han Wang (`han@hanziwww.com`)
 
-FastMedoids is an $O(nd)$-memory $k$-medoids clustering library in **Rust, CUDA, and Python** (`fastmedoid`, with full backwards compatibility for `fast_kmedoids` / `GeoBanditMedoids`) supporting weighted Euclidean, squared Euclidean, Manhattan, Chebyshev, cosine, and arbitrary/asymmetric precomputed dissimilarities up to $n = 10^6$ and $k = 5{,}000$.
+FastMedoids chooses $k$ observations to represent a data set. For $n$ observations with $d$ features, it computes distances on demand in $O(nd)$ memory. It supports sample weights, Euclidean and squared Euclidean distances, Manhattan and Chebyshev distances, cosine dissimilarity, and user-supplied dissimilarities that can be asymmetric. A dense input matrix itself takes $\Theta(n^2)$ space.
+
+The Python package `fastmedoid` runs on a Rust CPU backend with optional CUDA support. Existing code can still use `fast_kmedoids` and `GeoBanditMedoids`.
 
 ---
 
@@ -21,16 +23,21 @@ FastMedoids is an $O(nd)$-memory $k$-medoids clustering library in **Rust, CUDA,
 
 ---
 
-## Key Highlights
+## How the search changes with the data
 
-- **Universal $p$-power lift & exact TriShell pruning (Path 1)**: An isometric lift $\rho = d^{1/p}$ unifies $p=1$ metrics (`euclidean`, `manhattan`, `chebyshev`, certified precomputed) with $p=2$ pseudometrics (`sqeuclidean`, zero-norm-safe `cosine`). Radial-shell lower bounds reproduce exact `FastPAM1` trajectories in $O(nd)$ memory with sub-quadratic separation complexity.
-- **Balanced sensitivity coresets & single-pass DualBridge (Path 2)**: Mixing sensitivity with uniform cluster mass removes the $\Omega(k^2 \ln n)$ lower bound of unmixed sensitivity sampling, yielding $O(\alpha^2(k \ln n + k \ln(k/\delta))/\epsilon^2)$ coresets (and $n$-independent bounds under bounded doubling dimension), followed by bipartite PAM, single-pass full-space Lagrangian dual certification (`DualBridge`), monotone snapping, and Empirical Bernstein bandit refinement.
-- **Entropy-bounded high-$k$ split–merge & certified trap escape (Path 3)**: Balance-guarded divisive $D^p$-trees achieve $O(n \log k)$ splitting and $\tilde{O}(n c_d)$ complexity under doubling dimension, with globally exact $O(|C_j|d)$ algebraic 1-medoids for $\ell_2^2$/cosine and an $O(n)$ split–merge trap certificate.
-- **Empirical benchmark (98 instances, 416 FastMedoids runs, 9,548 total runs across 27 configurations)**:
-  - Finishes **416 / 416 runs** (**96.9%** within 1% of best-known oracle loss; **359 / 416** within 0.1%).
-  - Leads a 15-method Bradley–Terry/Elo leaderboard at **1,384.8 Elo** (**+205.2 Elo** ahead of OneBatchPAM at 1,179.7; **89.6%** of pairwise games won; `#1` in 100% of 1,000 bootstrap resamples).
-  - Leads Large-$n$ by **+384.7 Elo**, Large-$k$ by **+402.4 Elo**, Not-$L_2$ by **+185.5 Elo**, Real data by **+126.9 Elo**, and Stress tests by **+159.8 Elo**.
-  - Solves $n = 434{,}874, k = 2{,}000$ geospatial clustering in **29.37 s** (`0.0%` gap, vs. `faiss` $k$-means + snap at `3.72%` worse in `37.46 s`), and $n = 10^6, k = 2{,}000$ planted blobs in **136.9 s (CPU)** / **110.5 s (GPU)** (`0.0%` gap).
+On the same 434,874 road locations, FastMedoids took **81.15 seconds for 200 medoids** and **29.37 seconds for 2,000**. The first run estimated the loss on a sample. The second started by dividing the points into groups and choosing a medoid within each group. The median number of distance calculations fell from 42.1 billion to 3.06 billion.
+
+- **PAM swaps.** TriShell uses the distance from a candidate to a group of points to rule out unnecessary comparisons. With the same starting medoids, scan order and tie rule, its best-swap search makes the same choices as FastPAM1.
+- **Large data sets.** A weighted sample estimates the loss. Medoids can come from outside the sample. In certified mode, DualBridge scans all candidate columns to obtain a lower bound under the paper's sampling assumptions.
+- **Many medoids.** Building the initial partition takes $O(n\log k)$ distance calculations. Assigning points to their nearest two medoids can still take $O(nk)$, even in low dimension.
+
+## Benchmark results
+
+FastMedoids completed all 416 runs across 98 instances. Its loss was within 1% of the lowest recorded loss in 403 runs (96.9%) and within 0.1% in 359. Only three small instances have known optima.
+
+The main comparison includes 15 methods. FastMedoids scored 1,384.8 Elo and OneBatchPAM 1,179.7 when failures and unsupported inputs counted as losses. Counting only runs that both methods finished put FastMedoids at 1,344.4 and FasterPAM at 1,290.2. FasterPAM ran only on instances with at most 5,000 points.
+
+The largest sample had one million observations. On a Gaussian mixture of that size with 2,000 medoids, FastMedoids matched the lowest recorded loss in 136.9 seconds on the CPU and 110.5 seconds on the GPU. The largest $k$ tested was 5,000 on 25,000 observations. Ten of the eleven instances with $k\ge250$ were Gaussian mixtures.
 
 ---
 
