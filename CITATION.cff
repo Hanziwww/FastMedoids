@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use FastMedoids or its benchmark/figure code in your research, please cite the paper below."
+type: software
+title: "FastMedoids: Matrix-Free k-Medoids Clustering Across Scale, Cardinality, and Dissimilarity"
+version: "0.1.0"
+date-released: "2026-12-15"
+license: Apache-2.0
+repository-code: "https://github.com/Hanziwww/FastMedoids"
+url: "https://github.com/Hanziwww/FastMedoids"
+authors:
+  - family-names: "Wang"
+    given-names: "Han"
+    email: "han@hanziwww.com"
+keywords:
+  - "k-medoids"
+  - "clustering"
+  - "coresets"
+  - "triangle inequality"
+  - "Lagrangian duality"
+  - "divisive partitioning"
+  - "Rust"
+  - "CUDA"
+preferred-citation:
+  type: article
+  title: "FastMedoids: Matrix-Free k-Medoids Clustering Across Scale, Cardinality, and Dissimilarity"
+  authors:
+    - family-names: "Wang"
+      given-names: "Han"
+      email: "han@hanziwww.com"
+  year: 2026
+  url: "https://github.com/Hanziwww/FastMedoids"

@@ -1,0 +1,897 @@
+panel,series,instances,fastmedoids_ahead,faster_but_worse,baseline_ahead,slower_but_better,time_within_band,dataset,n,k,d,metric,kind,time_ratio,loss_difference_percent
+OneBatchPAM,counts,94,34,22,5,6,27,,,,,,,,
+OneBatchPAM,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,5.0013,0.0
+OneBatchPAM,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,3.3257,0.0
+OneBatchPAM,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,2.6953,0.0
+OneBatchPAM,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,2.2284,0.0
+OneBatchPAM,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,2.5046,0.0
+OneBatchPAM,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,2.5134,0.0
+OneBatchPAM,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,3.0891,0.0
+OneBatchPAM,instance,,,,,,,gaussian blobs,5000,5,16,manhattan,blobs,0.9327,0.0716
+OneBatchPAM,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,3.5245,0.1937
+OneBatchPAM,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,0.7147,0.8565
+OneBatchPAM,instance,,,,,,,gaussian blobs,5000,20,16,manhattan,blobs,0.6564,0.9922
+OneBatchPAM,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,0.8791,0.4394
+OneBatchPAM,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,1.6026,5.9672
+OneBatchPAM,instance,,,,,,,gaussian blobs,5000,250,16,manhattan,blobs,1.0658,6.1271
+OneBatchPAM,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,1.5016,8.1751
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,250,16,euclidean,blobs,2.1682,9.5787
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,250,16,manhattan,blobs,1.7102,9.753
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,250,16,cosine,blobs,2.4014,11.8959
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,20,16,euclidean,blobs,0.4856,0.6876
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,20,16,manhattan,blobs,0.7365,0.8069
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,20,16,cosine,blobs,0.8828,0.4709
+OneBatchPAM,instance,,,,,,,gaussian blobs,100000,20,16,euclidean,blobs,5.0572,0.7061
+OneBatchPAM,instance,,,,,,,gaussian blobs,100000,20,16,manhattan,blobs,3.4961,0.7669
+OneBatchPAM,instance,,,,,,,gaussian blobs,100000,20,16,cosine,blobs,6.1116,0.6187
+OneBatchPAM,instance,,,,,,,outlier 01pct,50000,10,16,euclidean,stress,4.2994,0.1843
+OneBatchPAM,instance,,,,,,,outlier 01pct,50000,10,16,manhattan,stress,2.1076,0.3167
+OneBatchPAM,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,euclidean,stress,4.3949,0.039
+OneBatchPAM,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,sqeuclidean,stress,108.94,0.0547
+OneBatchPAM,instance,,,,,,,symmetric ring manifold,50000,20,2,euclidean,stress,4.314,-0.4673
+OneBatchPAM,instance,,,,,,,symmetric ring manifold,50000,20,3,euclidean,stress,1.6965,-0.3464
+OneBatchPAM,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,2.105,8.075
+OneBatchPAM,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,0.6411,8.0748
+OneBatchPAM,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,10.8064,-5.9761
+OneBatchPAM,instance,,,,,,,asymmetric precomputed,100,10,100,precomputed,stress,0.3621,226.8147
+OneBatchPAM,instance,,,,,,,pareto heavy weights,25000,10,16,euclidean,stress,1.0129,0.3084
+OneBatchPAM,instance,,,,,,,pareto heavy weights,25000,10,16,manhattan,stress,0.5767,0.3834
+OneBatchPAM,instance,,,,,,,high d 128 1024,25000,20,128,euclidean,stress,0.7623,2.7598
+OneBatchPAM,instance,,,,,,,high d 128 1024,25000,20,128,cosine,stress,1.1621,4.062
+OneBatchPAM,instance,,,,,,,high d 128 1024,25000,20,128,sqeuclidean,stress,1.5523,4.0357
+OneBatchPAM,instance,,,,,,,high d 128 1024,25000,20,128,chebyshev,stress,0.4672,1.8952
+OneBatchPAM,instance,,,,,,,high d 128 1024,25000,20,1024,euclidean,stress,0.5112,1.0134
+OneBatchPAM,instance,,,,,,,high d 128 1024,25000,20,1024,cosine,stress,0.8769,2.0233
+OneBatchPAM,instance,,,,,,,high d 128 1024,25000,20,1024,sqeuclidean,stress,1.347,2.0314
+OneBatchPAM,instance,,,,,,,high d 128 1024,25000,20,1024,chebyshev,stress,0.2367,1.4241
+OneBatchPAM,instance,,,,,,,asymmetric precomputed,2000,10,2000,precomputed,stress,0.606,251.1542
+OneBatchPAM,instance,,,,,,,digits 200,200,10,64,euclidean,real,3.6212,-0.0086
+OneBatchPAM,instance,,,,,,,digits,1797,10,64,euclidean,real,0.5863,0.2942
+OneBatchPAM,instance,,,,,,,mnist,70000,10,784,euclidean,real,0.6884,-0.3071
+OneBatchPAM,instance,,,,,,,mnist,70000,10,784,manhattan,real,0.5943,-0.1466
+OneBatchPAM,instance,,,,,,,fashion mnist,70000,10,784,euclidean,real,0.7248,-0.2302
+OneBatchPAM,instance,,,,,,,fashion mnist,70000,10,784,sqeuclidean,real,1.769,-3.0139
+OneBatchPAM,instance,,,,,,,text embeddings d256,18846,20,256,cosine,real,0.7236,3.8388
+OneBatchPAM,instance,,,,,,,text embeddings d256,18846,20,256,sqeuclidean,real,0.7471,0.7402
+OneBatchPAM,instance,,,,,,,text embeddings d512,18846,20,512,cosine,real,0.6461,3.9153
+OneBatchPAM,instance,,,,,,,vehicle,846,4,18,euclidean,real,1.0473,0.0403
+OneBatchPAM,instance,,,,,,,vehicle,846,4,18,manhattan,real,1.5049,0.0
+OneBatchPAM,instance,,,,,,,abalone,4177,4,8,euclidean,real,0.3024,0.0108
+OneBatchPAM,instance,,,,,,,abalone,4177,4,8,manhattan,real,0.2298,-0.2735
+OneBatchPAM,instance,,,,,,,cal housing,20640,10,8,euclidean,real,0.2001,0.2206
+OneBatchPAM,instance,,,,,,,cal housing,20640,10,8,manhattan,real,0.1055,0.292
+OneBatchPAM,instance,,,,,,,covtype,581012,7,54,euclidean,real,2.0537,-0.2768
+OneBatchPAM,instance,,,,,,,covtype,581012,7,54,manhattan,real,1.3939,0.0519
+OneBatchPAM,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,0.288,0.9502
+OneBatchPAM,instance,,,,,,,scrna seq,2700,10,128,cosine,real,0.7147,0.6972
+OneBatchPAM,instance,,,,,,,geospatial highk k200,434874,200,3,euclidean,real,0.1948,1.8338
+OneBatchPAM,instance,,,,,,,geospatial highk k200,434874,200,3,manhattan,real,0.1532,1.8975
+OneBatchPAM,instance,,,,,,,geospatial highk k2000,434874,2000,3,euclidean,real,1.3256,41.7651
+OneBatchPAM,instance,,,,,,,graph shortest path,2000,10,2000,precomputed,real,0.1646,-0.4083
+OneBatchPAM,instance,,,,,,,asymmetric kl dtw,1000,10,1000,precomputed,real,0.7256,35.3986
+OneBatchPAM,instance,,,,,,,dtw trajectory,600,8,600,precomputed,real,0.4015,0.0
+OneBatchPAM,instance,,,,,,,gaussian blobs,250000,20,16,euclidean,blobs,5.9953,0.7664
+OneBatchPAM,instance,,,,,,,gaussian blobs,250000,20,16,manhattan,blobs,5.0637,0.5462
+OneBatchPAM,instance,,,,,,,gaussian blobs,500000,20,16,euclidean,blobs,3.6107,0.6815
+OneBatchPAM,instance,,,,,,,gaussian blobs,500000,20,16,manhattan,blobs,3.3825,0.8289
+OneBatchPAM,instance,,,,,,,gaussian blobs,1000000,20,16,euclidean,blobs,2.0109,2.8873
+OneBatchPAM,instance,,,,,,,gaussian blobs,1000000,20,16,manhattan,blobs,1.5359,3.1543
+OneBatchPAM,instance,,,,,,,gaussian blobs,250000,20,128,euclidean,blobs,3.1476,3.979
+OneBatchPAM,instance,,,,,,,gaussian blobs,250000,20,128,manhattan,blobs,2.1554,3.319
+OneBatchPAM,instance,,,,,,,gaussian blobs,1000000,2000,16,euclidean,blobs,0.6483,301.3609
+OneBatchPAM,instance,,,,,,,covtype 1m,1000000,20,54,euclidean,real,0.812,0.6849
+OneBatchPAM,instance,,,,,,,covtype 1m,1000000,20,54,manhattan,real,0.6894,0.6474
+OneBatchPAM,instance,,,,,,,gaussian blobs,10000,20,16,euclidean,blobs,1.4339,1.1761
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,1000,16,euclidean,blobs,1.1013,131.841
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,2000,16,euclidean,blobs,0.6056,270.8777
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,5000,16,euclidean,blobs,0.8825,249.8773
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,20,64,euclidean,blobs,1.2185,2.8846
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,20,128,euclidean,blobs,0.556,2.7598
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,20,512,euclidean,blobs,0.554,1.2735
+OneBatchPAM,instance,,,,,,,gaussian blobs,25000,20,1024,euclidean,blobs,0.4938,1.0134
+OneBatchPAM,instance,,,,,,,covtype 1m,10000,20,54,euclidean,real,0.1398,0.1997
+OneBatchPAM,instance,,,,,,,covtype 1m,25000,20,54,euclidean,real,1.0577,0.2756
+OneBatchPAM,instance,,,,,,,covtype 1m,100000,20,54,euclidean,real,3.1501,-0.1422
+OneBatchPAM,instance,,,,,,,covtype 1m,250000,20,54,euclidean,real,4.7254,0.0857
+OneBatchPAM,instance,,,,,,,covtype 1m,500000,20,54,euclidean,real,1.8398,0.024
+PAMAE†,counts,98,38,25,3,2,30,,,,,,,,
+PAMAE†,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,12.1565,0.0
+PAMAE†,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,14.508,0.0
+PAMAE†,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,9.3072,0.0
+PAMAE†,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,5.7466,0.0
+PAMAE†,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,6.412,0.0
+PAMAE†,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,7.2414,0.0
+PAMAE†,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,2.4556,1.8985
+PAMAE†,instance,,,,,,,gaussian blobs,5000,5,16,manhattan,blobs,1.0734,1.5516
+PAMAE†,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,3.4823,4.857
+PAMAE†,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,1.3833,0.0
+PAMAE†,instance,,,,,,,gaussian blobs,5000,20,16,manhattan,blobs,0.4834,0.0
+PAMAE†,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,1.1037,0.0
+PAMAE†,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,3.0388,62.1023
+PAMAE†,instance,,,,,,,gaussian blobs,5000,250,16,manhattan,blobs,2.2565,60.7204
+PAMAE†,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,3.6148,610.4244
+PAMAE†,instance,,,,,,,gaussian blobs,25000,250,16,euclidean,blobs,1.8072,64.6696
+PAMAE†,instance,,,,,,,gaussian blobs,25000,250,16,manhattan,blobs,2.0565,68.1738
+PAMAE†,instance,,,,,,,gaussian blobs,25000,250,16,cosine,blobs,2.781,660.3771
+PAMAE†,instance,,,,,,,gaussian blobs,25000,20,16,euclidean,blobs,0.1732,2.3085
+PAMAE†,instance,,,,,,,gaussian blobs,25000,20,16,manhattan,blobs,0.3309,2.3319
+PAMAE†,instance,,,,,,,gaussian blobs,25000,20,16,cosine,blobs,0.4996,4.2256
+PAMAE†,instance,,,,,,,gaussian blobs,100000,20,16,euclidean,blobs,0.9097,4.1547
+PAMAE†,instance,,,,,,,gaussian blobs,100000,20,16,manhattan,blobs,0.7165,4.3873
+PAMAE†,instance,,,,,,,gaussian blobs,100000,20,16,cosine,blobs,1.8609,8.595
+PAMAE†,instance,,,,,,,outlier 01pct,50000,10,16,euclidean,stress,0.9928,4.1307
+PAMAE†,instance,,,,,,,outlier 01pct,50000,10,16,manhattan,stress,0.5457,4.047
+PAMAE†,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,euclidean,stress,0.8099,3.603
+PAMAE†,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,sqeuclidean,stress,1.2253,7.3246
+PAMAE†,instance,,,,,,,symmetric ring manifold,50000,20,2,euclidean,stress,0.4163,0.4534
+PAMAE†,instance,,,,,,,symmetric ring manifold,50000,20,3,euclidean,stress,0.2455,0.8178
+PAMAE†,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,6.0266,0.0
+PAMAE†,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,0.6645,0.0
+PAMAE†,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,5.8591,-11.279
+PAMAE†,instance,,,,,,,asymmetric precomputed,100,10,100,precomputed,stress,7.4841,-0.0665
+PAMAE†,instance,,,,,,,pareto heavy weights,25000,10,16,euclidean,stress,0.3616,3.1725
+PAMAE†,instance,,,,,,,pareto heavy weights,25000,10,16,manhattan,stress,0.1974,2.9619
+PAMAE†,instance,,,,,,,high d 128 1024,25000,20,128,euclidean,stress,0.6159,1.1685
+PAMAE†,instance,,,,,,,high d 128 1024,25000,20,128,cosine,stress,1.6216,2.4327
+PAMAE†,instance,,,,,,,high d 128 1024,25000,20,128,sqeuclidean,stress,1.2326,2.114
+PAMAE†,instance,,,,,,,high d 128 1024,25000,20,128,chebyshev,stress,0.3459,1.2979
+PAMAE†,instance,,,,,,,high d 128 1024,25000,20,1024,euclidean,stress,1.801,0.4686
+PAMAE†,instance,,,,,,,high d 128 1024,25000,20,1024,cosine,stress,1.9179,1.0094
+PAMAE†,instance,,,,,,,high d 128 1024,25000,20,1024,sqeuclidean,stress,2.0341,0.8348
+PAMAE†,instance,,,,,,,high d 128 1024,25000,20,1024,chebyshev,stress,0.325,0.5188
+PAMAE†,instance,,,,,,,asymmetric precomputed,2000,10,2000,precomputed,stress,0.7673,4.4309
+PAMAE†,instance,,,,,,,digits 200,200,10,64,euclidean,real,7.136,-0.0086
+PAMAE†,instance,,,,,,,digits,1797,10,64,euclidean,real,1.5083,0.4546
+PAMAE†,instance,,,,,,,mnist,70000,10,784,euclidean,real,1.5055,1.7399
+PAMAE†,instance,,,,,,,mnist,70000,10,784,manhattan,real,0.5095,1.9403
+PAMAE†,instance,,,,,,,fashion mnist,70000,10,784,euclidean,real,1.5329,2.6416
+PAMAE†,instance,,,,,,,fashion mnist,70000,10,784,sqeuclidean,real,1.7092,0.6914
+PAMAE†,instance,,,,,,,text embeddings d256,18846,20,256,cosine,real,0.891,2.9455
+PAMAE†,instance,,,,,,,text embeddings d256,18846,20,256,sqeuclidean,real,0.8247,2.7335
+PAMAE†,instance,,,,,,,text embeddings d512,18846,20,512,cosine,real,1.1241,2.6218
+PAMAE†,instance,,,,,,,vehicle,846,4,18,euclidean,real,3.0106,0.0403
+PAMAE†,instance,,,,,,,vehicle,846,4,18,manhattan,real,2.2807,0.0
+PAMAE†,instance,,,,,,,abalone,4177,4,8,euclidean,real,0.2418,0.1626
+PAMAE†,instance,,,,,,,abalone,4177,4,8,manhattan,real,0.1976,-0.6766
+PAMAE†,instance,,,,,,,cal housing,20640,10,8,euclidean,real,0.0469,2.1167
+PAMAE†,instance,,,,,,,cal housing,20640,10,8,manhattan,real,0.027,2.002
+PAMAE†,instance,,,,,,,covtype,581012,7,54,euclidean,real,0.6893,0.9289
+PAMAE†,instance,,,,,,,covtype,581012,7,54,manhattan,real,0.4769,2.5241
+PAMAE†,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,0.9944,1.2218
+PAMAE†,instance,,,,,,,scrna seq,2700,10,128,cosine,real,1.6354,1.2733
+PAMAE†,instance,,,,,,,geospatial highk k200,434874,200,3,euclidean,real,0.0514,6.139
+PAMAE†,instance,,,,,,,geospatial highk k200,434874,200,3,manhattan,real,0.0386,5.915
+PAMAE†,instance,,,,,,,geospatial highk k2000,434874,2000,3,euclidean,real,1.3824,8.185
+PAMAE†,instance,,,,,,,graph shortest path,2000,10,2000,precomputed,real,0.2785,1.3536
+PAMAE†,instance,,,,,,,asymmetric kl dtw,1000,10,1000,precomputed,real,2.6652,2.6036
+PAMAE†,instance,,,,,,,dtw trajectory,600,8,600,precomputed,real,4.3146,-0.185
+PAMAE†,instance,,,,,,,gaussian blobs,250000,20,16,euclidean,blobs,0.777,5.384
+PAMAE†,instance,,,,,,,gaussian blobs,250000,20,16,manhattan,blobs,0.7489,4.8606
+PAMAE†,instance,,,,,,,gaussian blobs,250000,20,16,cosine,blobs,1.6413,10.6121
+PAMAE†,instance,,,,,,,gaussian blobs,500000,20,16,euclidean,blobs,0.6959,5.703
+PAMAE†,instance,,,,,,,gaussian blobs,500000,20,16,manhattan,blobs,0.6134,5.7831
+PAMAE†,instance,,,,,,,gaussian blobs,500000,20,16,cosine,blobs,1.4718,12.209
+PAMAE†,instance,,,,,,,gaussian blobs,1000000,20,16,euclidean,blobs,0.6399,6.785
+PAMAE†,instance,,,,,,,gaussian blobs,1000000,20,16,manhattan,blobs,0.5632,6.8895
+PAMAE†,instance,,,,,,,gaussian blobs,1000000,20,16,cosine,blobs,1.4523,13.6944
+PAMAE†,instance,,,,,,,gaussian blobs,250000,20,128,euclidean,blobs,2.1084,2.7611
+PAMAE†,instance,,,,,,,gaussian blobs,250000,20,128,manhattan,blobs,1.1924,2.8582
+PAMAE†,instance,,,,,,,gaussian blobs,250000,20,128,cosine,blobs,2.5665,5.8064
+PAMAE†,instance,,,,,,,gaussian blobs,1000000,2000,16,euclidean,blobs,1.1804,79.2283
+PAMAE†,instance,,,,,,,covtype 1m,1000000,20,54,euclidean,real,0.8446,4.6368
+PAMAE†,instance,,,,,,,covtype 1m,1000000,20,54,manhattan,real,0.6202,3.4842
+PAMAE†,instance,,,,,,,gaussian blobs,10000,20,16,euclidean,blobs,0.7383,1.2558
+PAMAE†,instance,,,,,,,gaussian blobs,25000,1000,16,euclidean,blobs,3.7566,71.3804
+PAMAE†,instance,,,,,,,gaussian blobs,25000,2000,16,euclidean,blobs,6.0225,63.1888
+PAMAE†,instance,,,,,,,gaussian blobs,25000,5000,16,euclidean,blobs,9.272,45.435
+PAMAE†,instance,,,,,,,gaussian blobs,25000,20,64,euclidean,blobs,0.8079,1.0465
+PAMAE†,instance,,,,,,,gaussian blobs,25000,20,128,euclidean,blobs,0.702,1.2009
+PAMAE†,instance,,,,,,,gaussian blobs,25000,20,512,euclidean,blobs,1.5711,0.7813
+PAMAE†,instance,,,,,,,gaussian blobs,25000,20,1024,euclidean,blobs,1.6785,0.4686
+PAMAE†,instance,,,,,,,covtype 1m,10000,20,54,euclidean,real,0.1181,2.3989
+PAMAE†,instance,,,,,,,covtype 1m,25000,20,54,euclidean,real,0.618,4.2374
+PAMAE†,instance,,,,,,,covtype 1m,100000,20,54,euclidean,real,0.9972,3.7813
+PAMAE†,instance,,,,,,,covtype 1m,250000,20,54,euclidean,real,1.2274,3.6628
+PAMAE†,instance,,,,,,,covtype 1m,500000,20,54,euclidean,real,0.814,4.4585
+BanditPAM†,counts,23,23,0,0,0,0,,,,,,,,
+BanditPAM†,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,4.183,0.0
+BanditPAM†,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,5.5478,0.0
+BanditPAM†,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,3.3224,0.0
+BanditPAM†,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,14.3687,0.6859
+BanditPAM†,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,12.731,0.2963
+BanditPAM†,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,13.9205,6.734
+BanditPAM†,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,13.1336,0.0
+BanditPAM†,instance,,,,,,,gaussian blobs,5000,5,16,manhattan,blobs,5.1386,0.0
+BanditPAM†,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,16.779,0.0
+BanditPAM†,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,23.6299,0.4108
+BanditPAM†,instance,,,,,,,gaussian blobs,5000,20,16,manhattan,blobs,20.5157,0.904
+BanditPAM†,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,17.9859,9.7949
+BanditPAM†,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,235.6164,4.6725
+BanditPAM†,instance,,,,,,,gaussian blobs,5000,250,16,manhattan,blobs,198.3554,5.5294
+BanditPAM†,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,249.5782,20.9934
+BanditPAM†,instance,,,,,,,gaussian blobs,25000,250,16,manhattan,blobs,290.9075,7.1403
+BanditPAM†,instance,,,,,,,gaussian blobs,25000,250,16,cosine,blobs,329.1365,34.655
+BanditPAM†,instance,,,,,,,gaussian blobs,25000,20,16,euclidean,blobs,11.5614,1.1975
+BanditPAM†,instance,,,,,,,gaussian blobs,25000,20,16,manhattan,blobs,19.0855,2.042
+BanditPAM†,instance,,,,,,,gaussian blobs,25000,20,16,cosine,blobs,17.2066,15.5411
+BanditPAM†,instance,,,,,,,gaussian blobs,100000,20,16,euclidean,blobs,78.3876,0.1893
+BanditPAM†,instance,,,,,,,gaussian blobs,100000,20,16,manhattan,blobs,63.6116,3.3211
+BanditPAM†,instance,,,,,,,gaussian blobs,100000,20,16,cosine,blobs,79.0205,17.6084
+BanditPAM++†,counts,81,74,1,0,0,6,,,,,,,,
+BanditPAM++†,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,7.3997,0.0
+BanditPAM++†,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,7.376,0.0
+BanditPAM++†,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,3.5587,0.0
+BanditPAM++†,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,11.3855,0.2806
+BanditPAM++†,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,11.4257,0.3073
+BanditPAM++†,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,10.8691,5.3933
+BanditPAM++†,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,12.6081,0.0
+BanditPAM++†,instance,,,,,,,gaussian blobs,5000,5,16,manhattan,blobs,4.5443,0.0
+BanditPAM++†,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,15.6396,0.0
+BanditPAM++†,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,14.429,0.9596
+BanditPAM++†,instance,,,,,,,gaussian blobs,5000,20,16,manhattan,blobs,12.7828,1.9489
+BanditPAM++†,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,12.2088,8.9185
+BanditPAM++†,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,159.3327,172.5479
+BanditPAM++†,instance,,,,,,,gaussian blobs,5000,250,16,manhattan,blobs,134.5287,166.3854
+BanditPAM++†,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,145.3155,1582.9202
+BanditPAM++†,instance,,,,,,,gaussian blobs,25000,250,16,euclidean,blobs,218.3897,172.6947
+BanditPAM++†,instance,,,,,,,gaussian blobs,25000,250,16,manhattan,blobs,212.348,167.9576
+BanditPAM++†,instance,,,,,,,gaussian blobs,25000,250,16,cosine,blobs,191.4376,1710.1902
+BanditPAM++†,instance,,,,,,,gaussian blobs,25000,20,16,euclidean,blobs,7.6334,1.1977
+BanditPAM++†,instance,,,,,,,gaussian blobs,25000,20,16,manhattan,blobs,13.1572,1.3772
+BanditPAM++†,instance,,,,,,,gaussian blobs,25000,20,16,cosine,blobs,11.0667,15.9915
+BanditPAM++†,instance,,,,,,,gaussian blobs,100000,20,16,euclidean,blobs,46.434,2.3192
+BanditPAM++†,instance,,,,,,,gaussian blobs,100000,20,16,manhattan,blobs,44.7457,3.5694
+BanditPAM++†,instance,,,,,,,gaussian blobs,100000,20,16,cosine,blobs,50.3226,26.6837
+BanditPAM++†,instance,,,,,,,outlier 01pct,50000,10,16,euclidean,stress,30.8771,462.4728
+BanditPAM++†,instance,,,,,,,outlier 01pct,50000,10,16,manhattan,stress,16.0277,143.2557
+BanditPAM++†,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,euclidean,stress,11.5727,0.0
+BanditPAM++†,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,sqeuclidean,stress,17.2566,0.0
+BanditPAM++†,instance,,,,,,,symmetric ring manifold,50000,20,2,euclidean,stress,24.3295,6.6799
+BanditPAM++†,instance,,,,,,,symmetric ring manifold,50000,20,3,euclidean,stress,13.9324,3.6333
+BanditPAM++†,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,4.1754,19.9439
+BanditPAM++†,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,6.1599,16.1501
+BanditPAM++†,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,4.106,14.0019
+BanditPAM++†,instance,,,,,,,asymmetric precomputed,100,10,100,precomputed,stress,1.8825,0.0
+BanditPAM++†,instance,,,,,,,pareto heavy weights,25000,10,16,euclidean,stress,8.5892,0.0
+BanditPAM++†,instance,,,,,,,pareto heavy weights,25000,10,16,manhattan,stress,4.6339,0.3422
+BanditPAM++†,instance,,,,,,,high d 128 1024,25000,20,128,euclidean,stress,6.7827,0.2608
+BanditPAM++†,instance,,,,,,,high d 128 1024,25000,20,128,cosine,stress,15.5353,6.7857
+BanditPAM++†,instance,,,,,,,high d 128 1024,25000,20,128,sqeuclidean,stress,13.8211,0.9176
+BanditPAM++†,instance,,,,,,,high d 128 1024,25000,20,128,chebyshev,stress,3.4122,2.5396
+BanditPAM++†,instance,,,,,,,high d 128 1024,25000,20,1024,euclidean,stress,4.6537,1.1296
+BanditPAM++†,instance,,,,,,,high d 128 1024,25000,20,1024,cosine,stress,6.2043,2.205
+BanditPAM++†,instance,,,,,,,high d 128 1024,25000,20,1024,sqeuclidean,stress,5.1034,1.9298
+BanditPAM++†,instance,,,,,,,high d 128 1024,25000,20,1024,chebyshev,stress,0.7963,1.8857
+BanditPAM++†,instance,,,,,,,asymmetric precomputed,2000,10,2000,precomputed,stress,2.2214,0.942
+BanditPAM++†,instance,,,,,,,digits 200,200,10,64,euclidean,real,4.1032,0.0
+BanditPAM++†,instance,,,,,,,digits,1797,10,64,euclidean,real,3.1211,0.5561
+BanditPAM++†,instance,,,,,,,mnist,70000,10,784,euclidean,real,2.8216,0.5982
+BanditPAM++†,instance,,,,,,,mnist,70000,10,784,manhattan,real,1.0847,-0.1658
+BanditPAM++†,instance,,,,,,,fashion mnist,70000,10,784,euclidean,real,3.5432,0.6108
+BanditPAM++†,instance,,,,,,,fashion mnist,70000,10,784,sqeuclidean,real,3.7333,0.4293
+BanditPAM++†,instance,,,,,,,text embeddings d256,18846,20,256,cosine,real,4.6296,0.5606
+BanditPAM++†,instance,,,,,,,text embeddings d256,18846,20,256,sqeuclidean,real,5.2183,1.8462
+BanditPAM++†,instance,,,,,,,text embeddings d512,18846,20,512,cosine,real,4.3137,0.7573
+BanditPAM++†,instance,,,,,,,vehicle,846,4,18,euclidean,real,2.247,1.3445
+BanditPAM++†,instance,,,,,,,vehicle,846,4,18,manhattan,real,1.9598,0.2277
+BanditPAM++†,instance,,,,,,,abalone,4177,4,8,euclidean,real,1.3773,4.2162
+BanditPAM++†,instance,,,,,,,abalone,4177,4,8,manhattan,real,0.7434,3.0757
+BanditPAM++†,instance,,,,,,,cal housing,20640,10,8,euclidean,real,1.048,3.5787
+BanditPAM++†,instance,,,,,,,cal housing,20640,10,8,manhattan,real,0.6129,2.0569
+BanditPAM++†,instance,,,,,,,covtype,581012,7,54,euclidean,real,7.7944,1.3179
+BanditPAM++†,instance,,,,,,,covtype,581012,7,54,manhattan,real,5.1782,0.5248
+BanditPAM++†,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,1.8299,0.3317
+BanditPAM++†,instance,,,,,,,scrna seq,2700,10,128,cosine,real,4.4528,0.5109
+BanditPAM++†,instance,,,,,,,graph shortest path,2000,10,2000,precomputed,real,0.9693,2.1613
+BanditPAM++†,instance,,,,,,,asymmetric kl dtw,1000,10,1000,precomputed,real,4.5937,0.0062
+BanditPAM++†,instance,,,,,,,dtw trajectory,600,8,600,precomputed,real,4.3611,0.3544
+BanditPAM++†,instance,,,,,,,gaussian blobs,250000,20,16,euclidean,blobs,47.6415,2.0392
+BanditPAM++†,instance,,,,,,,gaussian blobs,250000,20,16,manhattan,blobs,51.6148,3.1431
+BanditPAM++†,instance,,,,,,,gaussian blobs,250000,20,16,cosine,blobs,46.4691,20.6686
+BanditPAM++†,instance,,,,,,,gaussian blobs,500000,20,16,euclidean,blobs,38.3741,1.365
+BanditPAM++†,instance,,,,,,,gaussian blobs,500000,20,16,manhattan,blobs,41.2468,1.228
+BanditPAM++†,instance,,,,,,,gaussian blobs,500000,20,16,cosine,blobs,46.0464,27.7302
+BanditPAM++†,instance,,,,,,,gaussian blobs,1000000,20,16,euclidean,blobs,46.5516,1.936
+BanditPAM++†,instance,,,,,,,gaussian blobs,1000000,20,16,manhattan,blobs,38.7583,2.307
+BanditPAM++†,instance,,,,,,,gaussian blobs,1000000,20,16,cosine,blobs,49.8892,30.5744
+BanditPAM++†,instance,,,,,,,gaussian blobs,250000,20,128,euclidean,blobs,23.7561,0.2097
+BanditPAM++†,instance,,,,,,,gaussian blobs,250000,20,128,manhattan,blobs,13.4182,1.3016
+BanditPAM++†,instance,,,,,,,gaussian blobs,250000,20,128,cosine,blobs,26.3058,7.1392
+BanditPAM++†,instance,,,,,,,covtype 1m,1000000,20,54,euclidean,real,20.896,6.3729
+BanditPAM++†,instance,,,,,,,covtype 1m,1000000,20,54,manhattan,real,17.3139,3.9978
+Mini-batch k-means + snap,counts,70,23,15,18,0,14,,,,,,,,
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,22.3338,0.0
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,17.4203,0.0
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,12.5207,0.0494
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,14.7231,0.0562
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,3.8732,0.0
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,3.4676,0.0
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,2.474,0.0442
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,1.5284,0.0368
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,3.5419,11.1348
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,4.7148,69.1042
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,25000,250,16,euclidean,blobs,2.0038,13.9047
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,25000,250,16,cosine,blobs,1.7803,177.9614
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,25000,20,16,euclidean,blobs,0.2261,0.0143
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,25000,20,16,cosine,blobs,0.3528,0.041
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,100000,20,16,euclidean,blobs,1.3518,0.0
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,100000,20,16,cosine,blobs,0.7897,0.0368
+Mini-batch k-means + snap,instance,,,,,,,outlier 01pct,50000,10,16,euclidean,stress,1.069,478.3111
+Mini-batch k-means + snap,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,euclidean,stress,1.2465,0.0
+Mini-batch k-means + snap,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,sqeuclidean,stress,1.6253,0.0
+Mini-batch k-means + snap,instance,,,,,,,symmetric ring manifold,50000,20,2,euclidean,stress,0.5409,0.1782
+Mini-batch k-means + snap,instance,,,,,,,symmetric ring manifold,50000,20,3,euclidean,stress,0.6742,2.6689
+Mini-batch k-means + snap,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,10.9394,27.531
+Mini-batch k-means + snap,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,1.2747,29.0994
+Mini-batch k-means + snap,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,64.0166,5.2526
+Mini-batch k-means + snap,instance,,,,,,,pareto heavy weights,25000,10,16,euclidean,stress,0.3618,0.0315
+Mini-batch k-means + snap,instance,,,,,,,high d 128 1024,25000,20,128,euclidean,stress,0.4069,0.0054
+Mini-batch k-means + snap,instance,,,,,,,high d 128 1024,25000,20,128,cosine,stress,0.9933,0.0008
+Mini-batch k-means + snap,instance,,,,,,,high d 128 1024,25000,20,128,sqeuclidean,stress,0.8424,0.0117
+Mini-batch k-means + snap,instance,,,,,,,high d 128 1024,25000,20,1024,euclidean,stress,0.4586,0.0
+Mini-batch k-means + snap,instance,,,,,,,high d 128 1024,25000,20,1024,cosine,stress,0.601,0.0023
+Mini-batch k-means + snap,instance,,,,,,,high d 128 1024,25000,20,1024,sqeuclidean,stress,0.5515,0.0
+Mini-batch k-means + snap,instance,,,,,,,digits 200,200,10,64,euclidean,real,28.7418,4.3627
+Mini-batch k-means + snap,instance,,,,,,,digits,1797,10,64,euclidean,real,1.8461,2.1536
+Mini-batch k-means + snap,instance,,,,,,,mnist,70000,10,784,euclidean,real,0.1698,1.3822
+Mini-batch k-means + snap,instance,,,,,,,fashion mnist,70000,10,784,euclidean,real,0.2096,0.5354
+Mini-batch k-means + snap,instance,,,,,,,fashion mnist,70000,10,784,sqeuclidean,real,0.2457,-1.81
+Mini-batch k-means + snap,instance,,,,,,,text embeddings d256,18846,20,256,cosine,real,0.7811,7.8836
+Mini-batch k-means + snap,instance,,,,,,,text embeddings d256,18846,20,256,sqeuclidean,real,0.5165,2.6973
+Mini-batch k-means + snap,instance,,,,,,,text embeddings d512,18846,20,512,cosine,real,0.3683,10.5875
+Mini-batch k-means + snap,instance,,,,,,,vehicle,846,4,18,euclidean,real,4.7487,2.1441
+Mini-batch k-means + snap,instance,,,,,,,abalone,4177,4,8,euclidean,real,0.4149,5.3075
+Mini-batch k-means + snap,instance,,,,,,,cal housing,20640,10,8,euclidean,real,0.0464,2.9337
+Mini-batch k-means + snap,instance,,,,,,,covtype,581012,7,54,euclidean,real,0.1697,5.8032
+Mini-batch k-means + snap,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,0.7915,0.4922
+Mini-batch k-means + snap,instance,,,,,,,scrna seq,2700,10,128,cosine,real,1.9349,1.4681
+Mini-batch k-means + snap,instance,,,,,,,geospatial highk k200,434874,200,3,euclidean,real,0.065,0.5756
+Mini-batch k-means + snap,instance,,,,,,,geospatial highk k2000,434874,2000,3,euclidean,real,1.4807,5.9409
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,250000,20,16,euclidean,blobs,0.3839,0.0
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,250000,20,16,cosine,blobs,0.4074,0.0073
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,500000,20,16,euclidean,blobs,0.313,0.0
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,500000,20,16,cosine,blobs,0.3971,0.0043
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,1000000,20,16,euclidean,blobs,0.549,0.0028
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,1000000,20,16,cosine,blobs,0.4994,0.0
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,250000,20,128,euclidean,blobs,0.8627,0.0
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,250000,20,128,cosine,blobs,0.9248,0.0
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,1000000,2000,16,euclidean,blobs,0.7233,112.2303
+Mini-batch k-means + snap,instance,,,,,,,covtype 1m,1000000,20,54,euclidean,real,0.0996,6.7836
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,10000,20,16,euclidean,blobs,1.6714,0.0182
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,25000,1000,16,euclidean,blobs,2.7888,142.9241
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,25000,2000,16,euclidean,blobs,2.0483,163.3377
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,25000,5000,16,euclidean,blobs,3.8836,170.998
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,25000,20,64,euclidean,blobs,0.6495,0.009
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,25000,20,128,euclidean,blobs,0.5365,0.0083
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,25000,20,512,euclidean,blobs,0.4486,0.0018
+Mini-batch k-means + snap,instance,,,,,,,gaussian blobs,25000,20,1024,euclidean,blobs,0.4599,0.0
+Mini-batch k-means + snap,instance,,,,,,,covtype 1m,10000,20,54,euclidean,real,0.0853,11.9665
+Mini-batch k-means + snap,instance,,,,,,,covtype 1m,25000,20,54,euclidean,real,0.4704,5.1865
+Mini-batch k-means + snap,instance,,,,,,,covtype 1m,100000,20,54,euclidean,real,0.2709,8.5798
+Mini-batch k-means + snap,instance,,,,,,,covtype 1m,250000,20,54,euclidean,real,0.2335,12.4299
+Mini-batch k-means + snap,instance,,,,,,,covtype 1m,500000,20,54,euclidean,real,0.1254,7.0048
+k-means + snap,counts,46,12,8,18,0,8,,,,,,,,
+k-means + snap,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,8.6191,0.0
+k-means + snap,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,5.8862,0.0
+k-means + snap,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,5.1148,0.0
+k-means + snap,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,5.978,0.0
+k-means + snap,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,1.4087,0.0
+k-means + snap,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,1.2617,0.0
+k-means + snap,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,0.5804,0.0022
+k-means + snap,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,0.5335,0.0
+k-means + snap,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,2.7113,2.4994
+k-means + snap,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,2.512,0.0
+k-means + snap,instance,,,,,,,gaussian blobs,25000,250,16,euclidean,blobs,2.7718,2.2217
+k-means + snap,instance,,,,,,,gaussian blobs,25000,250,16,cosine,blobs,2.6652,13.2258
+k-means + snap,instance,,,,,,,gaussian blobs,25000,20,16,euclidean,blobs,0.0959,0.0007
+k-means + snap,instance,,,,,,,gaussian blobs,25000,20,16,cosine,blobs,0.1619,0.0
+k-means + snap,instance,,,,,,,gaussian blobs,100000,20,16,euclidean,blobs,0.4112,0.0
+k-means + snap,instance,,,,,,,gaussian blobs,100000,20,16,cosine,blobs,0.518,0.0
+k-means + snap,instance,,,,,,,outlier 01pct,50000,10,16,euclidean,stress,0.425,0.0
+k-means + snap,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,euclidean,stress,0.3087,0.0
+k-means + snap,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,sqeuclidean,stress,0.5013,0.0
+k-means + snap,instance,,,,,,,symmetric ring manifold,50000,20,2,euclidean,stress,0.3217,-0.4269
+k-means + snap,instance,,,,,,,symmetric ring manifold,50000,20,3,euclidean,stress,0.2115,3.469
+k-means + snap,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,5.0092,25.5634
+k-means + snap,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,0.5114,23.2501
+k-means + snap,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,24.1705,4.0221
+k-means + snap,instance,,,,,,,pareto heavy weights,25000,10,16,euclidean,stress,0.1794,0.0
+k-means + snap,instance,,,,,,,high d 128 1024,25000,20,128,euclidean,stress,0.1665,0.0
+k-means + snap,instance,,,,,,,high d 128 1024,25000,20,128,cosine,stress,0.4335,0.0
+k-means + snap,instance,,,,,,,high d 128 1024,25000,20,128,sqeuclidean,stress,0.3155,0.0
+k-means + snap,instance,,,,,,,high d 128 1024,25000,20,1024,euclidean,stress,0.3844,0.0
+k-means + snap,instance,,,,,,,high d 128 1024,25000,20,1024,cosine,stress,0.5802,0.0
+k-means + snap,instance,,,,,,,high d 128 1024,25000,20,1024,sqeuclidean,stress,0.3663,0.0
+k-means + snap,instance,,,,,,,digits 200,200,10,64,euclidean,real,11.4208,2.327
+k-means + snap,instance,,,,,,,digits,1797,10,64,euclidean,real,0.7175,1.4841
+k-means + snap,instance,,,,,,,mnist,70000,10,784,euclidean,real,1.1248,1.3659
+k-means + snap,instance,,,,,,,fashion mnist,70000,10,784,euclidean,real,0.8233,0.6753
+k-means + snap,instance,,,,,,,fashion mnist,70000,10,784,sqeuclidean,real,0.9236,-2.6587
+k-means + snap,instance,,,,,,,text embeddings d256,18846,20,256,cosine,real,0.6229,5.6081
+k-means + snap,instance,,,,,,,text embeddings d256,18846,20,256,sqeuclidean,real,0.6663,1.0044
+k-means + snap,instance,,,,,,,text embeddings d512,18846,20,512,cosine,real,0.7275,6.0728
+k-means + snap,instance,,,,,,,vehicle,846,4,18,euclidean,real,1.9458,2.1441
+k-means + snap,instance,,,,,,,abalone,4177,4,8,euclidean,real,0.3035,3.0109
+k-means + snap,instance,,,,,,,cal housing,20640,10,8,euclidean,real,0.0343,9.7104
+k-means + snap,instance,,,,,,,covtype,581012,7,54,euclidean,real,0.2119,8.243
+k-means + snap,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,0.4593,0.6627
+k-means + snap,instance,,,,,,,scrna seq,2700,10,128,cosine,real,0.7471,0.67
+k-means + snap,instance,,,,,,,geospatial highk k200,434874,200,3,euclidean,real,0.1545,-1.3089
+CLARANS†,counts,82,42,20,0,1,19,,,,,,,,
+CLARANS†,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,1.9937,3.0136
+CLARANS†,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,1.4692,4.3427
+CLARANS†,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,1.2991,4.1923
+CLARANS†,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,2.2164,6.6294
+CLARANS†,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,2.7439,4.8954
+CLARANS†,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,2.2259,12.3647
+CLARANS†,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,3.4243,5.7642
+CLARANS†,instance,,,,,,,gaussian blobs,5000,5,16,manhattan,blobs,1.265,5.5335
+CLARANS†,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,1.7567,6.9298
+CLARANS†,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,1.7209,8.6979
+CLARANS†,instance,,,,,,,gaussian blobs,5000,20,16,manhattan,blobs,1.6552,8.1766
+CLARANS†,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,1.4038,15.7588
+CLARANS†,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,16.2509,15.4394
+CLARANS†,instance,,,,,,,gaussian blobs,5000,250,16,manhattan,blobs,15.1803,13.9581
+CLARANS†,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,26.6731,53.0886
+CLARANS†,instance,,,,,,,gaussian blobs,25000,250,16,euclidean,blobs,15.311,17.3306
+CLARANS†,instance,,,,,,,gaussian blobs,25000,250,16,manhattan,blobs,26.2873,17.3383
+CLARANS†,instance,,,,,,,gaussian blobs,25000,250,16,cosine,blobs,16.324,78.1136
+CLARANS†,instance,,,,,,,gaussian blobs,25000,20,16,euclidean,blobs,1.1033,9.6713
+CLARANS†,instance,,,,,,,gaussian blobs,25000,20,16,manhattan,blobs,2.5107,9.91
+CLARANS†,instance,,,,,,,gaussian blobs,25000,20,16,cosine,blobs,1.2738,21.0948
+CLARANS†,instance,,,,,,,gaussian blobs,100000,20,16,euclidean,blobs,5.5602,13.8094
+CLARANS†,instance,,,,,,,gaussian blobs,100000,20,16,manhattan,blobs,9.4909,13.9624
+CLARANS†,instance,,,,,,,gaussian blobs,100000,20,16,cosine,blobs,4.8503,26.3749
+CLARANS†,instance,,,,,,,outlier 01pct,50000,10,16,euclidean,stress,4.7433,8.4093
+CLARANS†,instance,,,,,,,outlier 01pct,50000,10,16,manhattan,stress,5.9709,8.0696
+CLARANS†,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,euclidean,stress,2.4618,5.0002
+CLARANS†,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,sqeuclidean,stress,3.9102,11.8108
+CLARANS†,instance,,,,,,,symmetric ring manifold,50000,20,2,euclidean,stress,1.845,0.25
+CLARANS†,instance,,,,,,,symmetric ring manifold,50000,20,3,euclidean,stress,0.9239,0.9996
+CLARANS†,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,1.5879,0.0002
+CLARANS†,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,0.9507,0.0002
+CLARANS†,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,3.6358,-9.7863
+CLARANS†,instance,,,,,,,asymmetric precomputed,100,10,100,precomputed,stress,3.3239,0.7967
+CLARANS†,instance,,,,,,,pareto heavy weights,25000,10,16,euclidean,stress,1.3493,8.8565
+CLARANS†,instance,,,,,,,pareto heavy weights,25000,10,16,manhattan,stress,1.4548,8.6459
+CLARANS†,instance,,,,,,,high d 128 1024,25000,20,128,euclidean,stress,0.4861,5.0083
+CLARANS†,instance,,,,,,,high d 128 1024,25000,20,128,cosine,stress,0.791,10.4145
+CLARANS†,instance,,,,,,,high d 128 1024,25000,20,128,sqeuclidean,stress,0.9894,9.3868
+CLARANS†,instance,,,,,,,high d 128 1024,25000,20,128,chebyshev,stress,3.8024,4.6882
+CLARANS†,instance,,,,,,,high d 128 1024,25000,20,1024,euclidean,stress,0.462,1.8037
+CLARANS†,instance,,,,,,,high d 128 1024,25000,20,1024,cosine,stress,0.4167,3.5185
+CLARANS†,instance,,,,,,,high d 128 1024,25000,20,1024,sqeuclidean,stress,0.4189,3.612
+CLARANS†,instance,,,,,,,high d 128 1024,25000,20,1024,chebyshev,stress,4.8757,2.3016
+CLARANS†,instance,,,,,,,asymmetric precomputed,2000,10,2000,precomputed,stress,0.8257,1.7373
+CLARANS†,instance,,,,,,,digits 200,200,10,64,euclidean,real,3.3331,0.8943
+CLARANS†,instance,,,,,,,digits,1797,10,64,euclidean,real,0.654,2.6413
+CLARANS†,instance,,,,,,,mnist,70000,10,784,euclidean,real,0.384,1.6046
+CLARANS†,instance,,,,,,,fashion mnist,70000,10,784,euclidean,real,0.4236,4.208
+CLARANS†,instance,,,,,,,fashion mnist,70000,10,784,sqeuclidean,real,0.4802,4.4864
+CLARANS†,instance,,,,,,,text embeddings d256,18846,20,256,cosine,real,0.4222,1.3825
+CLARANS†,instance,,,,,,,text embeddings d256,18846,20,256,sqeuclidean,real,0.4353,0.5944
+CLARANS†,instance,,,,,,,text embeddings d512,18846,20,512,cosine,real,0.3971,1.2454
+CLARANS†,instance,,,,,,,vehicle,846,4,18,euclidean,real,0.4925,3.5063
+CLARANS†,instance,,,,,,,vehicle,846,4,18,manhattan,real,0.6861,2.1007
+CLARANS†,instance,,,,,,,abalone,4177,4,8,euclidean,real,0.1292,1.0441
+CLARANS†,instance,,,,,,,abalone,4177,4,8,manhattan,real,0.1641,0.598
+CLARANS†,instance,,,,,,,cal housing,20640,10,8,euclidean,real,0.0941,3.7303
+CLARANS†,instance,,,,,,,cal housing,20640,10,8,manhattan,real,0.1249,3.0158
+CLARANS†,instance,,,,,,,covtype,581012,7,54,euclidean,real,2.1279,2.0882
+CLARANS†,instance,,,,,,,covtype,581012,7,54,manhattan,real,7.0807,2.934
+CLARANS†,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,0.4435,0.785
+CLARANS†,instance,,,,,,,scrna seq,2700,10,128,cosine,real,0.9007,1.3678
+CLARANS†,instance,,,,,,,geospatial highk k200,434874,200,3,euclidean,real,0.6247,3.8606
+CLARANS†,instance,,,,,,,geospatial highk k200,434874,200,3,manhattan,real,0.5801,3.1398
+CLARANS†,instance,,,,,,,graph shortest path,2000,10,2000,precomputed,real,0.3258,6.7181
+CLARANS†,instance,,,,,,,asymmetric kl dtw,1000,10,1000,precomputed,real,1.3184,5.7078
+CLARANS†,instance,,,,,,,dtw trajectory,600,8,600,precomputed,real,0.9199,1.723
+CLARANS†,instance,,,,,,,gaussian blobs,250000,20,16,euclidean,blobs,6.3988,13.3459
+CLARANS†,instance,,,,,,,gaussian blobs,250000,20,16,manhattan,blobs,9.7846,14.1783
+CLARANS†,instance,,,,,,,gaussian blobs,250000,20,16,cosine,blobs,4.5403,34.3179
+CLARANS†,instance,,,,,,,gaussian blobs,500000,20,16,euclidean,blobs,5.686,14.1289
+CLARANS†,instance,,,,,,,gaussian blobs,500000,20,16,manhattan,blobs,14.0352,14.3451
+CLARANS†,instance,,,,,,,gaussian blobs,500000,20,16,cosine,blobs,4.9906,36.5086
+CLARANS†,instance,,,,,,,gaussian blobs,1000000,20,16,euclidean,blobs,6.6539,15.6016
+CLARANS†,instance,,,,,,,gaussian blobs,1000000,20,16,manhattan,blobs,12.93,14.3775
+CLARANS†,instance,,,,,,,gaussian blobs,1000000,20,16,cosine,blobs,5.6862,31.1341
+CLARANS†,instance,,,,,,,gaussian blobs,250000,20,128,euclidean,blobs,1.4071,7.1739
+CLARANS†,instance,,,,,,,gaussian blobs,250000,20,128,manhattan,blobs,20.5882,6.6669
+CLARANS†,instance,,,,,,,gaussian blobs,250000,20,128,cosine,blobs,1.2589,13.2584
+CLARANS†,instance,,,,,,,covtype 1m,1000000,20,54,euclidean,real,2.0617,5.5229
+CLARANS†,instance,,,,,,,covtype 1m,1000000,20,54,manhattan,real,7.5246,5.1942
+FasterPAM,counts,31,17,0,2,1,11,,,,,,,,
+FasterPAM,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,1.6708,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,1.3932,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,3.8532,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,1.2841,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,1.4124,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,1.6209,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,18.0366,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,5000,5,16,manhattan,blobs,7.6425,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,32.7861,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,7.2221,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,5000,20,16,manhattan,blobs,6.7995,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,10.0152,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,8.6342,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,5000,250,16,manhattan,blobs,7.2435,0.0
+FasterPAM,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,9.971,0.0
+FasterPAM,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,0.9451,8.0745
+FasterPAM,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,4.0915,0.0
+FasterPAM,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,1.1151,-5.3379
+FasterPAM,instance,,,,,,,asymmetric precomputed,100,10,100,precomputed,stress,1.2784,0.0
+FasterPAM,instance,,,,,,,asymmetric precomputed,2000,10,2000,precomputed,stress,0.5145,-0.1553
+FasterPAM,instance,,,,,,,digits 200,200,10,64,euclidean,real,1.1918,0.0
+FasterPAM,instance,,,,,,,digits,1797,10,64,euclidean,real,1.9678,0.0
+FasterPAM,instance,,,,,,,vehicle,846,4,18,euclidean,real,1.1728,0.0
+FasterPAM,instance,,,,,,,vehicle,846,4,18,manhattan,real,0.7783,0.0
+FasterPAM,instance,,,,,,,abalone,4177,4,8,euclidean,real,2.3381,0.0
+FasterPAM,instance,,,,,,,abalone,4177,4,8,manhattan,real,2.1456,-0.2735
+FasterPAM,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,3.1615,0.0
+FasterPAM,instance,,,,,,,scrna seq,2700,10,128,cosine,real,2.8258,0.0
+FasterPAM,instance,,,,,,,graph shortest path,2000,10,2000,precomputed,real,0.2196,-0.2722
+FasterPAM,instance,,,,,,,asymmetric kl dtw,1000,10,1000,precomputed,real,0.9087,-0.0313
+FasterPAM,instance,,,,,,,dtw trajectory,600,8,600,precomputed,real,0.9398,0.0
+Coreset + FasterPAM,counts,88,8,69,0,0,11,,,,,,,,
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,0.8953,4.63
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,1.1514,2.5261
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,0.6202,7.438
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,0.4946,7.4999
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,0.7011,7.8491
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,0.7768,13.166
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,0.8665,2.7306
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,5000,5,16,manhattan,blobs,0.344,4.3884
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,1.4062,6.6196
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,0.7314,5.3887
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,5000,20,16,manhattan,blobs,0.3617,4.3386
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,0.4354,9.9548
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,2.7135,47.2281
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,5000,250,16,manhattan,blobs,1.4714,47.1983
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,2.2248,436.2069
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,250,16,euclidean,blobs,1.9082,54.7384
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,250,16,manhattan,blobs,2.1108,42.7137
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,250,16,cosine,blobs,2.0529,562.0359
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,20,16,euclidean,blobs,0.0806,7.8241
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,20,16,manhattan,blobs,0.1876,7.1317
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,20,16,cosine,blobs,0.2132,15.8493
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,100000,20,16,euclidean,blobs,0.2994,9.2806
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,100000,20,16,manhattan,blobs,0.3106,9.0162
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,100000,20,16,cosine,blobs,0.3358,19.1601
+Coreset + FasterPAM,instance,,,,,,,outlier 01pct,50000,10,16,euclidean,stress,0.3056,6.4637
+Coreset + FasterPAM,instance,,,,,,,outlier 01pct,50000,10,16,manhattan,stress,0.1975,6.9421
+Coreset + FasterPAM,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,euclidean,stress,0.209,7.5225
+Coreset + FasterPAM,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,sqeuclidean,stress,0.3191,13.8575
+Coreset + FasterPAM,instance,,,,,,,symmetric ring manifold,50000,20,2,euclidean,stress,0.1764,2.4981
+Coreset + FasterPAM,instance,,,,,,,symmetric ring manifold,50000,20,3,euclidean,stress,0.1214,1.6687
+Coreset + FasterPAM,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,0.5271,9.9013
+Coreset + FasterPAM,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,0.2454,9.9012
+Coreset + FasterPAM,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,0.7516,11.0341
+Coreset + FasterPAM,instance,,,,,,,pareto heavy weights,25000,10,16,euclidean,stress,0.1165,8.0377
+Coreset + FasterPAM,instance,,,,,,,pareto heavy weights,25000,10,16,manhattan,stress,0.0848,6.0136
+Coreset + FasterPAM,instance,,,,,,,high d 128 1024,25000,20,128,euclidean,stress,0.2051,3.869
+Coreset + FasterPAM,instance,,,,,,,high d 128 1024,25000,20,128,cosine,stress,0.2505,7.0471
+Coreset + FasterPAM,instance,,,,,,,high d 128 1024,25000,20,128,sqeuclidean,stress,0.4042,6.5201
+Coreset + FasterPAM,instance,,,,,,,high d 128 1024,25000,20,128,chebyshev,stress,0.0786,4.1313
+Coreset + FasterPAM,instance,,,,,,,high d 128 1024,25000,20,1024,euclidean,stress,0.4277,1.7074
+Coreset + FasterPAM,instance,,,,,,,high d 128 1024,25000,20,1024,cosine,stress,0.2297,2.859
+Coreset + FasterPAM,instance,,,,,,,high d 128 1024,25000,20,1024,sqeuclidean,stress,0.4785,2.4573
+Coreset + FasterPAM,instance,,,,,,,high d 128 1024,25000,20,1024,chebyshev,stress,0.0564,2.3632
+Coreset + FasterPAM,instance,,,,,,,digits 200,200,10,64,euclidean,real,0.6336,7.2432
+Coreset + FasterPAM,instance,,,,,,,digits,1797,10,64,euclidean,real,0.5578,1.5255
+Coreset + FasterPAM,instance,,,,,,,mnist,70000,10,784,euclidean,real,0.304,1.5465
+Coreset + FasterPAM,instance,,,,,,,mnist,70000,10,784,manhattan,real,0.1061,2.798
+Coreset + FasterPAM,instance,,,,,,,fashion mnist,70000,10,784,euclidean,real,0.326,2.4232
+Coreset + FasterPAM,instance,,,,,,,vehicle,846,4,18,euclidean,real,0.4283,2.5369
+Coreset + FasterPAM,instance,,,,,,,vehicle,846,4,18,manhattan,real,0.466,2.1343
+Coreset + FasterPAM,instance,,,,,,,abalone,4177,4,8,euclidean,real,0.0766,0.7862
+Coreset + FasterPAM,instance,,,,,,,abalone,4177,4,8,manhattan,real,0.0859,0.8994
+Coreset + FasterPAM,instance,,,,,,,cal housing,20640,10,8,euclidean,real,0.0208,3.7211
+Coreset + FasterPAM,instance,,,,,,,cal housing,20640,10,8,manhattan,real,0.0119,2.9088
+Coreset + FasterPAM,instance,,,,,,,covtype,581012,7,54,euclidean,real,0.1159,1.9995
+Coreset + FasterPAM,instance,,,,,,,covtype,581012,7,54,manhattan,real,0.0592,2.7442
+Coreset + FasterPAM,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,0.3298,3.0549
+Coreset + FasterPAM,instance,,,,,,,geospatial highk k200,434874,200,3,euclidean,real,0.0476,11.912
+Coreset + FasterPAM,instance,,,,,,,geospatial highk k200,434874,200,3,manhattan,real,0.0322,11.5425
+Coreset + FasterPAM,instance,,,,,,,geospatial highk k2000,434874,2000,3,euclidean,real,0.7779,41.263
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,250000,20,16,euclidean,blobs,0.2655,11.3471
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,250000,20,16,manhattan,blobs,0.227,10.5065
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,250000,20,16,cosine,blobs,0.2376,23.0899
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,500000,20,16,euclidean,blobs,0.1994,10.3846
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,500000,20,16,manhattan,blobs,0.2727,10.3702
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,500000,20,16,cosine,blobs,0.2242,24.8952
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,1000000,20,16,euclidean,blobs,0.2277,11.6108
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,1000000,20,16,manhattan,blobs,0.2446,11.265
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,1000000,20,16,cosine,blobs,0.2617,23.8604
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,250000,20,128,euclidean,blobs,0.3893,5.317
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,250000,20,128,manhattan,blobs,0.2087,5.4346
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,250000,20,128,cosine,blobs,0.3105,10.393
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,1000000,2000,16,euclidean,blobs,0.9744,328.5765
+Coreset + FasterPAM,instance,,,,,,,covtype 1m,1000000,20,54,euclidean,real,0.2136,5.7319
+Coreset + FasterPAM,instance,,,,,,,covtype 1m,1000000,20,54,manhattan,real,0.15,5.1234
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,10000,20,16,euclidean,blobs,0.3859,6.6952
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,1000,16,euclidean,blobs,2.1279,317.0726
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,2000,16,euclidean,blobs,1.7081,294.215
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,5000,16,euclidean,blobs,2.3657,268.7376
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,20,64,euclidean,blobs,0.3065,4.9603
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,20,128,euclidean,blobs,0.2322,3.869
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,20,512,euclidean,blobs,0.4103,1.5799
+Coreset + FasterPAM,instance,,,,,,,gaussian blobs,25000,20,1024,euclidean,blobs,0.4356,1.7506
+Coreset + FasterPAM,instance,,,,,,,covtype 1m,10000,20,54,euclidean,real,0.0489,4.5797
+Coreset + FasterPAM,instance,,,,,,,covtype 1m,25000,20,54,euclidean,real,0.1848,4.0283
+Coreset + FasterPAM,instance,,,,,,,covtype 1m,100000,20,54,euclidean,real,0.2155,5.0008
+Coreset + FasterPAM,instance,,,,,,,covtype 1m,250000,20,54,euclidean,real,0.2763,3.8508
+Coreset + FasterPAM,instance,,,,,,,covtype 1m,500000,20,54,euclidean,real,0.25,5.0483
+FastPAM1,counts,31,18,1,2,0,10,,,,,,,,
+FastPAM1,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,1.0647,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,1.0183,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,1.217,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,1.3867,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,1.5872,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,2.2495,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,55.4875,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,5000,5,16,manhattan,blobs,20.0449,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,58.5131,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,46.1368,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,5000,20,16,manhattan,blobs,42.5948,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,59.2174,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,642.7331,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,5000,250,16,manhattan,blobs,488.6741,0.0
+FastPAM1,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,649.0592,0.0015
+FastPAM1,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,0.9499,24.2235
+FastPAM1,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,35.3708,24.2235
+FastPAM1,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,0.3454,11.2786
+FastPAM1,instance,,,,,,,asymmetric precomputed,100,10,100,precomputed,stress,0.1702,0.0
+FastPAM1,instance,,,,,,,asymmetric precomputed,2000,10,2000,precomputed,stress,2.0294,0.0
+FastPAM1,instance,,,,,,,digits 200,200,10,64,euclidean,real,0.5236,0.0
+FastPAM1,instance,,,,,,,digits,1797,10,64,euclidean,real,3.7118,-0.0582
+FastPAM1,instance,,,,,,,vehicle,846,4,18,euclidean,real,1.1328,0.0
+FastPAM1,instance,,,,,,,vehicle,846,4,18,manhattan,real,1.2727,-0.0463
+FastPAM1,instance,,,,,,,abalone,4177,4,8,euclidean,real,5.5928,-0.0228
+FastPAM1,instance,,,,,,,abalone,4177,4,8,manhattan,real,4.8556,0.3292
+FastPAM1,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,4.0487,0.0
+FastPAM1,instance,,,,,,,scrna seq,2700,10,128,cosine,real,10.3643,0.0
+FastPAM1,instance,,,,,,,graph shortest path,2000,10,2000,precomputed,real,0.8553,0.565
+FastPAM1,instance,,,,,,,asymmetric kl dtw,1000,10,1000,precomputed,real,0.8282,0.0
+FastPAM1,instance,,,,,,,dtw trajectory,600,8,600,precomputed,real,0.8287,-0.2022
+PAM,counts,17,14,0,0,3,0,,,,,,,,
+PAM,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,41.9071,0.0603
+PAM,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,27.2028,0.1609
+PAM,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,10.5354,0.1688
+PAM,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,196.599,0.0187
+PAM,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,176.7453,0.0042
+PAM,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,47.9292,0.0103
+PAM,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,32.4083,8.0746
+PAM,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,8.1915,-5.6395
+PAM,instance,,,,,,,asymmetric precomputed,100,10,100,precomputed,stress,4.4738,0.3904
+PAM,instance,,,,,,,asymmetric precomputed,2000,10,2000,precomputed,stress,42.0584,-0.3611
+PAM,instance,,,,,,,digits 200,200,10,64,euclidean,real,46.5022,0.0315
+PAM,instance,,,,,,,digits,1797,10,64,euclidean,real,269.1652,-0.0816
+PAM,instance,,,,,,,vehicle,846,4,18,euclidean,real,21.4157,0.0403
+PAM,instance,,,,,,,vehicle,846,4,18,manhattan,real,17.266,0.0932
+PAM,instance,,,,,,,graph shortest path,2000,10,2000,precomputed,real,20.117,-0.1462
+PAM,instance,,,,,,,asymmetric kl dtw,1000,10,1000,precomputed,real,35.1429,0.0062
+PAM,instance,,,,,,,dtw trajectory,600,8,600,precomputed,real,19.0783,0.067
+FasterCLARA,counts,96,10,70,0,1,15,,,,,,,,
+FasterCLARA,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,1.3142,7.2205
+FasterCLARA,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,1.518,8.6039
+FasterCLARA,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,1.2121,12.3523
+FasterCLARA,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,1.4602,8.3765
+FasterCLARA,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,1.2369,9.2389
+FasterCLARA,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,1.3603,19.6041
+FasterCLARA,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,0.276,9.9196
+FasterCLARA,instance,,,,,,,gaussian blobs,5000,5,16,manhattan,blobs,0.1002,9.7854
+FasterCLARA,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,0.6745,21.8908
+FasterCLARA,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,0.1624,16.1573
+FasterCLARA,instance,,,,,,,gaussian blobs,5000,20,16,manhattan,blobs,0.1563,17.2599
+FasterCLARA,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,0.2277,38.0918
+FasterCLARA,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,2.4281,84.0314
+FasterCLARA,instance,,,,,,,gaussian blobs,5000,250,16,manhattan,blobs,1.8549,80.6252
+FasterCLARA,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,2.5759,717.2653
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,250,16,euclidean,blobs,1.3886,96.2736
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,250,16,manhattan,blobs,1.2292,93.0326
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,250,16,cosine,blobs,2.3699,873.1676
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,20,16,euclidean,blobs,0.0388,19.932
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,20,16,manhattan,blobs,0.0622,19.4254
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,20,16,cosine,blobs,0.1864,45.849
+FasterCLARA,instance,,,,,,,gaussian blobs,100000,20,16,euclidean,blobs,0.216,20.9129
+FasterCLARA,instance,,,,,,,gaussian blobs,100000,20,16,manhattan,blobs,0.1754,20.941
+FasterCLARA,instance,,,,,,,gaussian blobs,100000,20,16,cosine,blobs,0.5753,48.293
+FasterCLARA,instance,,,,,,,outlier 01pct,50000,10,16,euclidean,stress,0.1692,479.5407
+FasterCLARA,instance,,,,,,,outlier 01pct,50000,10,16,manhattan,stress,0.0887,159.5873
+FasterCLARA,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,euclidean,stress,0.1336,11.7431
+FasterCLARA,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,sqeuclidean,stress,0.16,24.8566
+FasterCLARA,instance,,,,,,,symmetric ring manifold,50000,20,2,euclidean,stress,0.1015,9.9032
+FasterCLARA,instance,,,,,,,symmetric ring manifold,50000,20,3,euclidean,stress,0.0511,6.8594
+FasterCLARA,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,0.8792,15.2637
+FasterCLARA,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,0.0878,13.438
+FasterCLARA,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,4.2634,-4.0092
+FasterCLARA,instance,,,,,,,asymmetric precomputed,100,10,100,precomputed,stress,6.6219,4.0961
+FasterCLARA,instance,,,,,,,high d 128 1024,25000,20,128,euclidean,stress,0.1632,7.9903
+FasterCLARA,instance,,,,,,,high d 128 1024,25000,20,128,cosine,stress,0.6858,16.9808
+FasterCLARA,instance,,,,,,,high d 128 1024,25000,20,128,sqeuclidean,stress,0.2864,16.4586
+FasterCLARA,instance,,,,,,,high d 128 1024,25000,20,128,chebyshev,stress,0.0889,9.3834
+FasterCLARA,instance,,,,,,,high d 128 1024,25000,20,1024,euclidean,stress,0.3728,2.6192
+FasterCLARA,instance,,,,,,,high d 128 1024,25000,20,1024,cosine,stress,1.0271,5.5834
+FasterCLARA,instance,,,,,,,high d 128 1024,25000,20,1024,sqeuclidean,stress,0.3903,5.3313
+FasterCLARA,instance,,,,,,,high d 128 1024,25000,20,1024,chebyshev,stress,0.0653,4.3927
+FasterCLARA,instance,,,,,,,asymmetric precomputed,2000,10,2000,precomputed,stress,0.1012,16.1444
+FasterCLARA,instance,,,,,,,digits 200,200,10,64,euclidean,real,2.6945,4.0499
+FasterCLARA,instance,,,,,,,digits,1797,10,64,euclidean,real,0.1341,7.1781
+FasterCLARA,instance,,,,,,,mnist,70000,10,784,euclidean,real,0.2388,6.8379
+FasterCLARA,instance,,,,,,,mnist,70000,10,784,manhattan,real,0.075,9.0293
+FasterCLARA,instance,,,,,,,fashion mnist,70000,10,784,euclidean,real,0.2645,10.0958
+FasterCLARA,instance,,,,,,,fashion mnist,70000,10,784,sqeuclidean,real,0.2833,15.2408
+FasterCLARA,instance,,,,,,,text embeddings d256,18846,20,256,cosine,real,0.3583,9.0043
+FasterCLARA,instance,,,,,,,text embeddings d256,18846,20,256,sqeuclidean,real,0.1743,6.0988
+FasterCLARA,instance,,,,,,,text embeddings d512,18846,20,512,cosine,real,0.5033,6.9871
+FasterCLARA,instance,,,,,,,vehicle,846,4,18,euclidean,real,0.4001,6.9309
+FasterCLARA,instance,,,,,,,vehicle,846,4,18,manhattan,real,0.2816,7.0786
+FasterCLARA,instance,,,,,,,abalone,4177,4,8,euclidean,real,0.0267,3.4967
+FasterCLARA,instance,,,,,,,abalone,4177,4,8,manhattan,real,0.0251,5.6552
+FasterCLARA,instance,,,,,,,cal housing,20640,10,8,euclidean,real,0.0064,12.4664
+FasterCLARA,instance,,,,,,,cal housing,20640,10,8,manhattan,real,0.0046,10.1331
+FasterCLARA,instance,,,,,,,covtype,581012,7,54,euclidean,real,0.1464,8.3876
+FasterCLARA,instance,,,,,,,covtype,581012,7,54,manhattan,real,0.1039,11.0571
+FasterCLARA,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,0.0909,5.424
+FasterCLARA,instance,,,,,,,scrna seq,2700,10,128,cosine,real,0.3635,6.0419
+FasterCLARA,instance,,,,,,,geospatial highk k200,434874,200,3,euclidean,real,0.0321,16.8289
+FasterCLARA,instance,,,,,,,geospatial highk k200,434874,200,3,manhattan,real,0.0231,16.9984
+FasterCLARA,instance,,,,,,,geospatial highk k2000,434874,2000,3,euclidean,real,1.0011,21.7294
+FasterCLARA,instance,,,,,,,graph shortest path,2000,10,2000,precomputed,real,0.0314,16.0541
+FasterCLARA,instance,,,,,,,asymmetric kl dtw,1000,10,1000,precomputed,real,0.4489,27.1594
+FasterCLARA,instance,,,,,,,dtw trajectory,600,8,600,precomputed,real,0.6423,7.3412
+FasterCLARA,instance,,,,,,,gaussian blobs,250000,20,16,euclidean,blobs,0.227,21.5198
+FasterCLARA,instance,,,,,,,gaussian blobs,250000,20,16,manhattan,blobs,0.2049,22.4855
+FasterCLARA,instance,,,,,,,gaussian blobs,250000,20,16,cosine,blobs,0.6235,49.8366
+FasterCLARA,instance,,,,,,,gaussian blobs,500000,20,16,euclidean,blobs,0.1998,23.2612
+FasterCLARA,instance,,,,,,,gaussian blobs,500000,20,16,manhattan,blobs,0.1796,24.224
+FasterCLARA,instance,,,,,,,gaussian blobs,500000,20,16,cosine,blobs,0.857,52.7017
+FasterCLARA,instance,,,,,,,gaussian blobs,1000000,20,16,euclidean,blobs,0.1848,23.745
+FasterCLARA,instance,,,,,,,gaussian blobs,1000000,20,16,manhattan,blobs,0.1797,24.1034
+FasterCLARA,instance,,,,,,,gaussian blobs,1000000,20,16,cosine,blobs,0.5304,55.7018
+FasterCLARA,instance,,,,,,,gaussian blobs,250000,20,128,euclidean,blobs,0.5997,9.1253
+FasterCLARA,instance,,,,,,,gaussian blobs,250000,20,128,manhattan,blobs,0.3217,9.8403
+FasterCLARA,instance,,,,,,,gaussian blobs,250000,20,128,cosine,blobs,1.27,19.8442
+FasterCLARA,instance,,,,,,,gaussian blobs,1000000,2000,16,euclidean,blobs,0.8155,112.7288
+FasterCLARA,instance,,,,,,,covtype 1m,1000000,20,54,euclidean,real,0.2325,17.6164
+FasterCLARA,instance,,,,,,,covtype 1m,1000000,20,54,manhattan,real,0.1917,20.6574
+FasterCLARA,instance,,,,,,,gaussian blobs,10000,20,16,euclidean,blobs,0.1212,17.1529
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,1000,16,euclidean,blobs,3.0674,95.6651
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,2000,16,euclidean,blobs,4.0877,86.457
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,5000,16,euclidean,blobs,8.4757,58.417
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,20,64,euclidean,blobs,0.1734,10.037
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,20,128,euclidean,blobs,0.1758,7.9454
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,20,512,euclidean,blobs,0.3666,3.8346
+FasterCLARA,instance,,,,,,,gaussian blobs,25000,20,1024,euclidean,blobs,0.3712,2.5789
+FasterCLARA,instance,,,,,,,covtype 1m,10000,20,54,euclidean,real,0.0263,13.8238
+FasterCLARA,instance,,,,,,,covtype 1m,25000,20,54,euclidean,real,0.1304,16.3348
+FasterCLARA,instance,,,,,,,covtype 1m,100000,20,54,euclidean,real,0.2101,13.9197
+FasterCLARA,instance,,,,,,,covtype 1m,250000,20,54,euclidean,real,0.3293,16.2725
+FasterCLARA,instance,,,,,,,covtype 1m,500000,20,54,euclidean,real,0.22,15.4042
+CLARA†,counts,94,9,78,0,1,6,,,,,,,,
+CLARA†,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,0.8161,5.1389
+CLARA†,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,0.6045,5.2313
+CLARA†,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,0.608,9.9292
+CLARA†,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,1.1718,9.9695
+CLARA†,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,1.1373,10.1367
+CLARA†,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,0.8751,21.0103
+CLARA†,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,0.2695,12.6354
+CLARA†,instance,,,,,,,gaussian blobs,5000,5,16,manhattan,blobs,0.0459,11.9049
+CLARA†,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,0.1694,25.2853
+CLARA†,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,0.367,15.9301
+CLARA†,instance,,,,,,,gaussian blobs,5000,20,16,manhattan,blobs,0.1221,16.2337
+CLARA†,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,0.0942,35.2036
+CLARA†,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,8.0777,82.1211
+CLARA†,instance,,,,,,,gaussian blobs,5000,250,16,manhattan,blobs,6.321,78.7431
+CLARA†,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,22.626,682.9816
+CLARA†,instance,,,,,,,gaussian blobs,25000,250,16,euclidean,blobs,2.1801,105.4341
+CLARA†,instance,,,,,,,gaussian blobs,25000,250,16,manhattan,blobs,2.0116,102.1875
+CLARA†,instance,,,,,,,gaussian blobs,25000,250,16,cosine,blobs,2.3065,960.8961
+CLARA†,instance,,,,,,,gaussian blobs,25000,20,16,euclidean,blobs,0.0418,18.5201
+CLARA†,instance,,,,,,,gaussian blobs,25000,20,16,manhattan,blobs,0.0471,19.7731
+CLARA†,instance,,,,,,,gaussian blobs,25000,20,16,cosine,blobs,0.0605,39.6039
+CLARA†,instance,,,,,,,gaussian blobs,100000,20,16,euclidean,blobs,0.1322,22.7557
+CLARA†,instance,,,,,,,gaussian blobs,100000,20,16,manhattan,blobs,0.1214,23.0071
+CLARA†,instance,,,,,,,gaussian blobs,100000,20,16,cosine,blobs,0.1819,51.1788
+CLARA†,instance,,,,,,,outlier 01pct,50000,10,16,euclidean,stress,0.0939,19.1401
+CLARA†,instance,,,,,,,outlier 01pct,50000,10,16,manhattan,stress,0.0591,19.3581
+CLARA†,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,euclidean,stress,0.0769,16.5583
+CLARA†,instance,,,,,,,bimodal 70 30 outliers,50000,3,16,sqeuclidean,stress,0.1189,35.5746
+CLARA†,instance,,,,,,,symmetric ring manifold,50000,20,2,euclidean,stress,0.0582,8.9298
+CLARA†,instance,,,,,,,symmetric ring manifold,50000,20,3,euclidean,stress,0.0358,5.6489
+CLARA†,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,0.8854,9.9018
+CLARA†,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,0.0664,13.4375
+CLARA†,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,3.0432,-4.009
+CLARA†,instance,,,,,,,asymmetric precomputed,100,10,100,precomputed,stress,2.1625,7.7072
+CLARA†,instance,,,,,,,pareto heavy weights,25000,10,16,euclidean,stress,0.0356,22.7458
+CLARA†,instance,,,,,,,pareto heavy weights,25000,10,16,manhattan,stress,0.0208,21.8371
+CLARA†,instance,,,,,,,high d 128 1024,25000,20,128,euclidean,stress,0.1109,7.5753
+CLARA†,instance,,,,,,,high d 128 1024,25000,20,128,cosine,stress,0.159,16.2343
+CLARA†,instance,,,,,,,high d 128 1024,25000,20,128,sqeuclidean,stress,0.2127,16.1098
+CLARA†,instance,,,,,,,high d 128 1024,25000,20,128,chebyshev,stress,0.0343,9.284
+CLARA†,instance,,,,,,,high d 128 1024,25000,20,1024,euclidean,stress,0.2617,2.7456
+CLARA†,instance,,,,,,,high d 128 1024,25000,20,1024,cosine,stress,0.2179,5.6658
+CLARA†,instance,,,,,,,high d 128 1024,25000,20,1024,sqeuclidean,stress,0.2706,5.5815
+CLARA†,instance,,,,,,,high d 128 1024,25000,20,1024,chebyshev,stress,0.0484,4.4907
+CLARA†,instance,,,,,,,asymmetric precomputed,2000,10,2000,precomputed,stress,0.5026,15.0858
+CLARA†,instance,,,,,,,digits 200,200,10,64,euclidean,real,1.802,4.4115
+CLARA†,instance,,,,,,,digits,1797,10,64,euclidean,real,0.2022,7.0549
+CLARA†,instance,,,,,,,mnist,70000,10,784,euclidean,real,0.2615,6.773
+CLARA†,instance,,,,,,,mnist,70000,10,784,manhattan,real,0.064,9.4616
+CLARA†,instance,,,,,,,fashion mnist,70000,10,784,euclidean,real,0.2643,10.0706
+CLARA†,instance,,,,,,,fashion mnist,70000,10,784,sqeuclidean,real,0.326,15.1807
+CLARA†,instance,,,,,,,text embeddings d256,18846,20,256,cosine,real,0.0953,8.6225
+CLARA†,instance,,,,,,,text embeddings d256,18846,20,256,sqeuclidean,real,0.1362,5.847
+CLARA†,instance,,,,,,,text embeddings d512,18846,20,512,cosine,real,0.1248,7.0616
+CLARA†,instance,,,,,,,vehicle,846,4,18,euclidean,real,0.0944,6.6172
+CLARA†,instance,,,,,,,vehicle,846,4,18,manhattan,real,0.1616,5.4942
+CLARA†,instance,,,,,,,abalone,4177,4,8,euclidean,real,0.0101,7.856
+CLARA†,instance,,,,,,,abalone,4177,4,8,manhattan,real,0.0081,6.5387
+CLARA†,instance,,,,,,,cal housing,20640,10,8,euclidean,real,0.0041,11.638
+CLARA†,instance,,,,,,,cal housing,20640,10,8,manhattan,real,0.0033,11.7997
+CLARA†,instance,,,,,,,covtype,581012,7,54,euclidean,real,0.1022,6.995
+CLARA†,instance,,,,,,,covtype,581012,7,54,manhattan,real,0.0437,13.0222
+CLARA†,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,0.1106,4.544
+CLARA†,instance,,,,,,,scrna seq,2700,10,128,cosine,real,0.1685,5.8706
+CLARA†,instance,,,,,,,geospatial highk k200,434874,200,3,euclidean,real,0.0216,19.0141
+CLARA†,instance,,,,,,,geospatial highk k200,434874,200,3,manhattan,real,0.0168,18.8253
+CLARA†,instance,,,,,,,graph shortest path,2000,10,2000,precomputed,real,0.2305,13.7255
+CLARA†,instance,,,,,,,asymmetric kl dtw,1000,10,1000,precomputed,real,0.6996,26.601
+CLARA†,instance,,,,,,,dtw trajectory,600,8,600,precomputed,real,0.6381,8.4389
+CLARA†,instance,,,,,,,gaussian blobs,250000,20,16,euclidean,blobs,0.1973,22.5286
+CLARA†,instance,,,,,,,gaussian blobs,250000,20,16,manhattan,blobs,0.1148,23.2245
+CLARA†,instance,,,,,,,gaussian blobs,250000,20,16,cosine,blobs,0.1452,51.2124
+CLARA†,instance,,,,,,,gaussian blobs,500000,20,16,euclidean,blobs,0.1379,24.4962
+CLARA†,instance,,,,,,,gaussian blobs,500000,20,16,manhattan,blobs,0.1057,24.9825
+CLARA†,instance,,,,,,,gaussian blobs,500000,20,16,cosine,blobs,0.1436,52.8101
+CLARA†,instance,,,,,,,gaussian blobs,1000000,20,16,euclidean,blobs,0.1481,23.3448
+CLARA†,instance,,,,,,,gaussian blobs,1000000,20,16,manhattan,blobs,0.1241,22.7461
+CLARA†,instance,,,,,,,gaussian blobs,1000000,20,16,cosine,blobs,0.1421,50.5097
+CLARA†,instance,,,,,,,gaussian blobs,250000,20,128,euclidean,blobs,0.3707,9.2427
+CLARA†,instance,,,,,,,gaussian blobs,250000,20,128,manhattan,blobs,0.1801,9.6016
+CLARA†,instance,,,,,,,gaussian blobs,250000,20,128,cosine,blobs,0.2081,19.7636
+CLARA†,instance,,,,,,,covtype 1m,1000000,20,54,euclidean,real,0.1193,14.6069
+CLARA†,instance,,,,,,,covtype 1m,1000000,20,54,manhattan,real,0.1037,18.7312
+CLARA†,instance,,,,,,,gaussian blobs,10000,20,16,euclidean,blobs,0.1093,19.2654
+CLARA†,instance,,,,,,,gaussian blobs,25000,1000,16,euclidean,blobs,39.3382,101.0057
+CLARA†,instance,,,,,,,gaussian blobs,25000,20,64,euclidean,blobs,0.1635,10.7426
+CLARA†,instance,,,,,,,gaussian blobs,25000,20,128,euclidean,blobs,0.1206,7.5753
+CLARA†,instance,,,,,,,gaussian blobs,25000,20,512,euclidean,blobs,0.2433,3.8538
+CLARA†,instance,,,,,,,gaussian blobs,25000,20,1024,euclidean,blobs,0.2554,2.7456
+CLARA†,instance,,,,,,,covtype 1m,10000,20,54,euclidean,real,0.0113,14.6396
+CLARA†,instance,,,,,,,covtype 1m,25000,20,54,euclidean,real,0.0669,15.1694
+CLARA†,instance,,,,,,,covtype 1m,100000,20,54,euclidean,real,0.1068,15.4511
+CLARA†,instance,,,,,,,covtype 1m,250000,20,54,euclidean,real,0.1777,16.854
+CLARA†,instance,,,,,,,covtype 1m,500000,20,54,euclidean,real,0.1078,15.8934
+Alternating,counts,31,14,11,0,0,6,,,,,,,,
+Alternating,instance,,,,,,,gaussian blobs,500,5,16,euclidean,blobs,0.8519,189.5085
+Alternating,instance,,,,,,,gaussian blobs,500,5,16,manhattan,blobs,0.6927,0.0
+Alternating,instance,,,,,,,gaussian blobs,500,5,16,cosine,blobs,0.8133,0.0
+Alternating,instance,,,,,,,gaussian blobs,500,20,16,euclidean,blobs,0.4607,212.5933
+Alternating,instance,,,,,,,gaussian blobs,500,20,16,manhattan,blobs,0.4466,200.4676
+Alternating,instance,,,,,,,gaussian blobs,500,20,16,cosine,blobs,0.5792,2992.7902
+Alternating,instance,,,,,,,gaussian blobs,5000,5,16,euclidean,blobs,10.6904,195.3825
+Alternating,instance,,,,,,,gaussian blobs,5000,5,16,manhattan,blobs,5.9362,202.2405
+Alternating,instance,,,,,,,gaussian blobs,5000,5,16,cosine,blobs,11.5619,0.0
+Alternating,instance,,,,,,,gaussian blobs,5000,20,16,euclidean,blobs,4.0615,229.7607
+Alternating,instance,,,,,,,gaussian blobs,5000,20,16,manhattan,blobs,2.0854,276.3749
+Alternating,instance,,,,,,,gaussian blobs,5000,20,16,cosine,blobs,5.4661,2731.2069
+Alternating,instance,,,,,,,gaussian blobs,5000,250,16,euclidean,blobs,5.6466,172.8143
+Alternating,instance,,,,,,,gaussian blobs,5000,250,16,manhattan,blobs,4.4579,180.5008
+Alternating,instance,,,,,,,gaussian blobs,5000,250,16,cosine,blobs,7.6516,1673.5498
+Alternating,instance,,,,,,,arya 1swap trap,465,10,2,euclidean,stress,0.497,46.608
+Alternating,instance,,,,,,,arya 1swap trap,4960,10,2,euclidean,stress,2.26,57.3126
+Alternating,instance,,,,,,,arya 1swap trap,120,10,2,euclidean,stress,0.2451,34.7147
+Alternating,instance,,,,,,,asymmetric precomputed,100,10,100,precomputed,stress,1.6837,208.58
+Alternating,instance,,,,,,,asymmetric precomputed,2000,10,2000,precomputed,stress,4.7062,255.5034
+Alternating,instance,,,,,,,digits 200,200,10,64,euclidean,real,0.3694,4.8604
+Alternating,instance,,,,,,,digits,1797,10,64,euclidean,real,1.2038,4.7857
+Alternating,instance,,,,,,,vehicle,846,4,18,euclidean,real,0.4806,1.5568
+Alternating,instance,,,,,,,vehicle,846,4,18,manhattan,real,0.3365,1.0197
+Alternating,instance,,,,,,,abalone,4177,4,8,euclidean,real,0.995,4.7152
+Alternating,instance,,,,,,,abalone,4177,4,8,manhattan,real,0.8414,1.7129
+Alternating,instance,,,,,,,scrna seq,2700,10,128,euclidean,real,2.4139,2.5858
+Alternating,instance,,,,,,,scrna seq,2700,10,128,cosine,real,1.5211,4.2828
+Alternating,instance,,,,,,,graph shortest path,2000,10,2000,precomputed,real,0.0855,3.5111
+Alternating,instance,,,,,,,asymmetric kl dtw,1000,10,1000,precomputed,real,0.2856,46.0581
+Alternating,instance,,,,,,,dtw trajectory,600,8,600,precomputed,real,0.117,7.8639

@@ -1,0 +1,37 @@
+panel,series,instance,time_ratio,time_ratio_min,time_ratio_max,loss_change_percent,helps
+a,High-k solver,"high k blobs, n 25000, k 250, d 16, euclidean, cpu",20.0305,19.8505,20.2305,np.float64(0.0),true
+a,kNN-restricted swaps,"high k blobs, n 25000, k 250, d 16, euclidean, cpu",0.5299,0.4728,0.5889,np.float64(0.0),false
+a,Split–merge teleport,"high k blobs, n 25000, k 250, d 16, euclidean, cpu",0.7323,0.6782,0.7327,np.float64(0.0),false
+a,Trap escape,"arya 1swap trap, n 4960, k 10, d 2, euclidean, cpu",0.4333,0.4012,0.5446,np.float64(10.766),true
+a,Trap escape,"high k blobs, n 25000, k 250, d 16, euclidean, cpu",0.7542,0.6727,0.7687,np.float64(0.0),false
+a,Snapping,"gaussian blobs, n 25000, k 20, d 128, chebyshev, cpu",0.9566,0.6126,1.6433,np.float64(1.2687),true
+a,Snapping,"gaussian blobs, n 50000, k 20, d 16, euclidean, cpu",2.0383,1.6795,2.1888,np.float64(5.6346),true
+a,L∞ branch-and-bound,"gaussian blobs, n 25000, k 20, d 128, chebyshev, cpu",2.9191,2.7999,3.2011,np.float64(0.0),true
+a,Dual bridge,"gaussian blobs, n 50000, k 20, d 64, euclidean, cpu",1.3049,1.1962,1.3599,np.float64(0.0),true
+a,Bipartite PAM,"gaussian blobs, n 50000, k 20, d 64, euclidean, cpu",0.9498,0.8733,0.9527,np.float64(0.0),false
+a,Boosted seeding,"gaussian blobs, n 50000, k 20, d 64, euclidean, cpu",0.8181,0.7874,0.8341,np.float64(0.0),false
+a,Bandit refinement,"gaussian blobs, n 50000, k 20, d 32, euclidean, cpu",0.7449,0.7332,0.8066,np.float64(0.0),false
+a,Adaptive continuation,"gaussian blobs, n 50000, k 20, d 32, euclidean, cpu",1.2732,1.0764,1.655,np.float64(0.0),true
+a,Bandit sub-steps,"gaussian blobs, n 50000, k 20, d 32, euclidean, cpu",0.9771,0.9769,1.0098,np.float64(0.0),false
+a,Bandit sub-steps,"gaussian blobs, n 50000, k 20, d 32, euclidean, cpu",0.9889,0.9783,1.0118,np.float64(0.0),false
+a,Bandit sub-steps,"gaussian blobs, n 50000, k 20, d 32, euclidean, cpu",1.004,0.9456,1.0105,np.float64(0.0),false
+a,Centered single precision,"shifted 1e5, n 25000, k 20, d 128, euclidean, cuda",1.4136,1.3807,1.6157,np.float64(61.3338),true
+a,Centered single precision,"shifted 1e5, n 25000, k 20, d 128, euclidean, cpu",2.7895,1.406,3.1859,np.float64(313.0579),true
+b,Shell pruning,"gaussian blobs, n 10000, k 20, d 16, cosine, cpu",1.7551,1.7202,1.7821,np.float64(0.0),true
+b,Shell pruning,"gaussian blobs, n 5000, k 20, d 16, manhattan, cpu",2.6019,2.1859,3.0071,np.float64(0.0),true
+b,Shell pruning,"gaussian blobs, n 10000, k 20, d 16, euclidean, cpu",7.0939,6.6299,9.0165,np.float64(0.0),true
+b,Eager bailout,"gaussian blobs, n 10000, k 20, d 16, cosine, cpu",2.5262,2.4379,3.0666,np.float64(0.0),true
+b,Eager bailout,"gaussian blobs, n 5000, k 20, d 16, manhattan, cpu",4.8842,4.0282,4.9081,np.float64(0.0),true
+b,Eager bailout,"gaussian blobs, n 10000, k 20, d 16, euclidean, cpu",8.3056,8.1623,8.6047,np.float64(0.0),true
+b,Anchor net,"gaussian blobs, n 10000, k 20, d 16, cosine, cpu",0.9029,0.7354,1.1152,np.float64(0.0),false
+b,Anchor net,"gaussian blobs, n 5000, k 20, d 16, manhattan, cpu",2.0736,1.9728,2.2782,np.float64(0.0),true
+b,Anchor net,"gaussian blobs, n 10000, k 20, d 16, euclidean, cpu",2.8749,1.7282,7.8613,np.float64(0.0),true
+b,√d lift,"gaussian blobs, n 5000, k 20, d 16, manhattan, cpu",0.8542,0.7639,0.9708,np.float64(0.0),false
+b,√d lift,"gaussian blobs, n 10000, k 20, d 16, cosine, cpu",1.305,1.1463,1.4113,np.float64(0.0),true
+b,√d lift,"gaussian blobs, n 10000, k 20, d 16, euclidean, cpu",1.3642,1.3275,7.7674,np.float64(0.0),true
+b,Dual bridge,"gaussian blobs, n 5000, k 10, d 64, euclidean, cpu",0.4267,0.4086,0.4886,np.float64(0.0),false
+b,Dual bridge,"bimodal 70 30 outliers, n 5000, k 10, d 32, euclidean, cpu",0.8871,0.8516,1.1288,np.float64(-0.0339),false
+b,Bipartite PAM,"gaussian blobs, n 5000, k 10, d 64, euclidean, cpu",0.4784,0.4518,0.5079,np.float64(0.0),false
+b,Bipartite PAM,"bimodal 70 30 outliers, n 5000, k 10, d 32, euclidean, cpu",0.6289,0.5714,0.6353,np.float64(-0.0237),false
+b,Boosted seeding,"gaussian blobs, n 5000, k 10, d 64, euclidean, cpu",0.6282,0.5503,0.6311,np.float64(0.0),false
+b,Boosted seeding,"bimodal 70 30 outliers, n 5000, k 10, d 32, euclidean, cpu",0.8809,0.8666,1.2152,np.float64(0.1019),true

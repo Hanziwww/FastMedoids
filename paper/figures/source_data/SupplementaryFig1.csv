@@ -1,0 +1,1013 @@
+panel,series,instance,median_gap_percent_or_status,worst_seed_gap_percent
+a,FastMedoids,Outliers L2,0.000,0.0
+a,FastMedoids,Outliers L1,0.000,0.06972358053758398
+a,FastMedoids,Bimodal L2,0.000,0.0
+a,FastMedoids,Bimodal L2²,0.000,0.0
+a,FastMedoids,Rings 2-D,0.563,0.7785774442792937
+a,FastMedoids,Rings 3-D,0.348,0.8712873249824726
+a,FastMedoids,Trap n = 120,12.713,19.068013617979606
+a,FastMedoids,Trap n = 465,0.000,0.0
+a,FastMedoids,Trap n = 5k,0.000,1.461414989023524e-07
+a,FastMedoids,Weights L2,0.000,0.0
+a,FastMedoids,Weights L1,0.000,0.0
+a,FastMedoids,d = 128 L2,0.000,0.0
+a,FastMedoids,d = 128 L2²,0.000,0.0
+a,FastMedoids,d = 128 cos,0.000,0.0
+a,FastMedoids,d = 128 L∞,0.000,0.0
+a,FastMedoids,d = 1k L2,0.000,0.0
+a,FastMedoids,d = 1k L2²,0.000,0.0
+a,FastMedoids,d = 1k cos,0.000,0.0
+a,FastMedoids,d = 1k L∞,0.000,0.0
+a,FastMedoids,Asym. n = 100,0.067,0.6359866443638174
+a,FastMedoids,Asym. n = 2k,0.499,0.637083121441262
+a,OneBatchPAM,Outliers L2,0.184,471.4206379120875
+a,OneBatchPAM,Outliers L1,0.317,146.32377925067303
+a,OneBatchPAM,Bimodal L2,0.039,0.05353096304274718
+a,OneBatchPAM,Bimodal L2²,0.055,0.05913501710450575
+a,OneBatchPAM,Rings 2-D,0.009,0.27440833790204344
+a,OneBatchPAM,Rings 3-D,0.000,0.12666834366905633
+a,OneBatchPAM,Trap n = 120,0.000,12.712429089125333
+a,OneBatchPAM,Trap n = 465,8.075,16.149699268041196
+a,OneBatchPAM,Trap n = 5k,8.075,8.074981812043047
+a,OneBatchPAM,Weights L2,0.308,0.46497799840186094
+a,OneBatchPAM,Weights L1,0.383,0.734521180613279
+a,OneBatchPAM,d = 128 L2,2.760,3.22563176575299
+a,OneBatchPAM,d = 128 L2²,4.036,5.197128025678377
+a,OneBatchPAM,d = 128 cos,4.062,4.648560430967907
+a,OneBatchPAM,d = 128 L∞,1.895,2.132904597430496
+a,OneBatchPAM,d = 1k L2,1.013,1.1861021005611816
+a,OneBatchPAM,d = 1k L2²,2.031,2.369379269629479
+a,OneBatchPAM,d = 1k cos,2.023,2.378097000687518
+a,OneBatchPAM,d = 1k L∞,1.424,1.690649601541372
+a,OneBatchPAM,Asym. n = 100,227.032,271.7282852844855
+a,OneBatchPAM,Asym. n = 2k,252.905,260.3832566221309
+a,PAMAE†,Outliers L2,4.131,4.838140416161374
+a,PAMAE†,Outliers L1,4.047,4.924695775882482
+a,PAMAE†,Bimodal L2,3.603,6.280651696574813
+a,PAMAE†,Bimodal L2²,7.325,10.47386027389381
+a,PAMAE†,Rings 2-D,1.018,1.9031193893307874
+a,PAMAE†,Rings 3-D,1.061,1.696189282681515
+a,PAMAE†,Trap n = 120,0.000,6.35607357115231
+a,PAMAE†,Trap n = 465,0.000,0.0
+a,PAMAE†,Trap n = 5k,0.000,6.678009456528855e-06
+a,PAMAE†,Weights L2,3.173,5.2336119771128065
+a,PAMAE†,Weights L1,2.962,4.363222612745243
+a,PAMAE†,d = 128 L2,1.168,1.4037646727369513
+a,PAMAE†,d = 128 L2²,2.114,2.8198622351680136
+a,PAMAE†,d = 128 cos,2.433,2.7679606119238365
+a,PAMAE†,d = 128 L∞,1.298,1.945115445923018
+a,PAMAE†,d = 1k L2,0.469,0.5397344926969971
+a,PAMAE†,d = 1k L2²,0.835,1.0824804827754608
+a,PAMAE†,d = 1k cos,1.009,1.042717883906863
+a,PAMAE†,d = 1k L∞,0.519,0.781985223911863
+a,PAMAE†,Asym. n = 100,0.000,0.0
+a,PAMAE†,Asym. n = 2k,4.602,5.748639251121435
+a,BanditPAM†,Outliers L2,not run,
+a,BanditPAM†,Outliers L1,not run,
+a,BanditPAM†,Bimodal L2,not run,
+a,BanditPAM†,Bimodal L2²,not run,
+a,BanditPAM†,Rings 2-D,not run,
+a,BanditPAM†,Rings 3-D,not run,
+a,BanditPAM†,Trap n = 120,not run,
+a,BanditPAM†,Trap n = 465,not run,
+a,BanditPAM†,Trap n = 5k,not run,
+a,BanditPAM†,Weights L2,not run,
+a,BanditPAM†,Weights L1,not run,
+a,BanditPAM†,d = 128 L2,not run,
+a,BanditPAM†,d = 128 L2²,not run,
+a,BanditPAM†,d = 128 cos,not run,
+a,BanditPAM†,d = 128 L∞,not run,
+a,BanditPAM†,d = 1k L2,not run,
+a,BanditPAM†,d = 1k L2²,not run,
+a,BanditPAM†,d = 1k cos,not run,
+a,BanditPAM†,d = 1k L∞,not run,
+a,BanditPAM†,Asym. n = 100,not run,
+a,BanditPAM†,Asym. n = 2k,not run,
+a,BanditPAM++†,Outliers L2,462.473,467.66729910786734
+a,BanditPAM++†,Outliers L1,143.256,144.73026804150004
+a,BanditPAM++†,Bimodal L2,0.000,595.8230174289065
+a,BanditPAM++†,Bimodal L2²,0.000,347321.6487871062
+a,BanditPAM++†,Rings 2-D,7.510,8.8032009094259
+a,BanditPAM++†,Rings 3-D,4.250,5.436404785294746
+a,BanditPAM++†,Trap n = 120,28.494,28.49519619583787
+a,BanditPAM++†,Trap n = 465,19.944,32.449001831090406
+a,BanditPAM++†,Trap n = 5k,16.150,20.74947460198342
+a,BanditPAM++†,Weights L2,0.000,0.333177557321096
+a,BanditPAM++†,Weights L1,0.342,0.5473424929179016
+a,BanditPAM++†,d = 128 L2,0.261,0.5681451358424683
+a,BanditPAM++†,d = 128 L2²,0.918,2.3922506343160066
+a,BanditPAM++†,d = 128 cos,6.786,7.462723368113133
+a,BanditPAM++†,d = 128 L∞,2.540,3.332767405590076
+a,BanditPAM++†,d = 1k L2,1.130,1.3273521755835294
+a,BanditPAM++†,d = 1k L2²,1.930,3.1304863672439343
+a,BanditPAM++†,d = 1k cos,2.205,2.6059507850049624
+a,BanditPAM++†,d = 1k L∞,1.886,2.041641147526785
+a,BanditPAM++†,Asym. n = 100,0.067,0.6359866443638174
+a,BanditPAM++†,Asym. n = 2k,1.387,2.0342608239183546
+a,Mini-batch k-means + snap,Outliers L2,478.311,483.8362929547703
+a,Mini-batch k-means + snap,Outliers L1,not applicable,
+a,Mini-batch k-means + snap,Bimodal L2,0.000,0.23424724282878895
+a,Mini-batch k-means + snap,Bimodal L2²,0.000,0.296662533384362
+a,Mini-batch k-means + snap,Rings 2-D,0.800,2.7414259892544868
+a,Mini-batch k-means + snap,Rings 3-D,2.803,3.5281619538238385
+a,Mini-batch k-means + snap,Trap n = 120,21.919,22.796403816696788
+a,Mini-batch k-means + snap,Trap n = 465,27.531,33.973965151205455
+a,Mini-batch k-means + snap,Trap n = 5k,29.099,37.66065737172817
+a,Mini-batch k-means + snap,Weights L2,0.032,0.20750551877142254
+a,Mini-batch k-means + snap,Weights L1,not applicable,
+a,Mini-batch k-means + snap,d = 128 L2,0.005,0.011660065810437104
+a,Mini-batch k-means + snap,d = 128 L2²,0.012,0.021219648017423154
+a,Mini-batch k-means + snap,d = 128 cos,0.001,0.007234803082778463
+a,Mini-batch k-means + snap,d = 128 L∞,not applicable,
+a,Mini-batch k-means + snap,d = 1k L2,0.000,0.006823660090438111
+a,Mini-batch k-means + snap,d = 1k L2²,0.000,0.013735865279795867
+a,Mini-batch k-means + snap,d = 1k cos,0.002,0.02128778673777809
+a,Mini-batch k-means + snap,d = 1k L∞,not applicable,
+a,Mini-batch k-means + snap,Asym. n = 100,not applicable,
+a,Mini-batch k-means + snap,Asym. n = 2k,not applicable,
+a,k-means + snap,Outliers L2,0.000,0.0
+a,k-means + snap,Outliers L1,not applicable,
+a,k-means + snap,Bimodal L2,0.000,0.0
+a,k-means + snap,Bimodal L2²,0.000,0.0
+a,k-means + snap,Rings 2-D,0.000,0.34520731499194657
+a,k-means + snap,Rings 3-D,4.193,5.794201583937486
+a,k-means + snap,Trap n = 120,19.509,24.18385389125135
+a,k-means + snap,Trap n = 465,25.563,27.876823990905166
+a,k-means + snap,Trap n = 5k,23.250,33.38011431160539
+a,k-means + snap,Weights L2,0.000,0.008693152562200268
+a,k-means + snap,Weights L1,not applicable,
+a,k-means + snap,d = 128 L2,0.000,0.00029382753146123264
+a,k-means + snap,d = 128 L2²,0.000,0.0
+a,k-means + snap,d = 128 cos,0.000,0.0
+a,k-means + snap,d = 128 L∞,not applicable,
+a,k-means + snap,d = 1k L2,0.000,0.0
+a,k-means + snap,d = 1k L2²,0.000,0.0
+a,k-means + snap,d = 1k cos,0.000,0.0
+a,k-means + snap,d = 1k L∞,not applicable,
+a,k-means + snap,Asym. n = 100,not applicable,
+a,k-means + snap,Asym. n = 2k,not applicable,
+a,CLARANS†,Outliers L2,8.409,10.212739979371355
+a,CLARANS†,Outliers L1,8.070,9.646349671833931
+a,CLARANS†,Bimodal L2,5.000,7.059563014103132
+a,CLARANS†,Bimodal L2²,11.811,13.330095596625391
+a,CLARANS†,Rings 2-D,0.984,1.5158668897914396
+a,CLARANS†,Rings 3-D,1.556,1.853430762879249
+a,CLARANS†,Trap n = 120,1.682,6.356401243742726
+a,CLARANS†,Trap n = 465,0.000,8.074791145549675
+a,CLARANS†,Trap n = 5k,0.000,8.07452879773396
+a,CLARANS†,Weights L2,8.856,10.56302004526235
+a,CLARANS†,Weights L1,8.646,11.299286272941611
+a,CLARANS†,d = 128 L2,5.008,5.255472824107299
+a,CLARANS†,d = 128 L2²,9.387,10.711922454909972
+a,CLARANS†,d = 128 cos,10.414,12.0557369486759
+a,CLARANS†,d = 128 L∞,4.688,6.474858194664224
+a,CLARANS†,d = 1k L2,1.804,2.0519538278097382
+a,CLARANS†,d = 1k L2²,3.612,3.7219756242333535
+a,CLARANS†,d = 1k cos,3.519,3.631773753286982
+a,CLARANS†,d = 1k L∞,2.302,2.643886815586227
+a,CLARANS†,Asym. n = 100,0.991,2.1706427038841403
+a,CLARANS†,Asym. n = 2k,2.355,2.872112672676508
+a,FasterPAM,Outliers L2,not run,
+a,FasterPAM,Outliers L1,not run,
+a,FasterPAM,Bimodal L2,not run,
+a,FasterPAM,Bimodal L2²,not run,
+a,FasterPAM,Rings 2-D,not run,
+a,FasterPAM,Rings 3-D,not run,
+a,FasterPAM,Trap n = 120,6.357,12.71264241058816
+a,FasterPAM,Trap n = 465,8.075,8.074588620108813
+a,FasterPAM,Trap n = 5k,0.000,16.148937179173206
+a,FasterPAM,Weights L2,not applicable,
+a,FasterPAM,Weights L1,not applicable,
+a,FasterPAM,d = 128 L2,not run,
+a,FasterPAM,d = 128 L2²,not run,
+a,FasterPAM,d = 128 cos,not run,
+a,FasterPAM,d = 128 L∞,not run,
+a,FasterPAM,d = 1k L2,not run,
+a,FasterPAM,d = 1k L2²,not run,
+a,FasterPAM,d = 1k cos,not run,
+a,FasterPAM,d = 1k L∞,not run,
+a,FasterPAM,Asym. n = 100,0.218,0.6359866443638174
+a,FasterPAM,Asym. n = 2k,0.040,0.582311393519408
+a,Coreset + FasterPAM,Outliers L2,6.464,7.940750015821463
+a,Coreset + FasterPAM,Outliers L1,7.017,7.716645373086162
+a,Coreset + FasterPAM,Bimodal L2,7.522,8.690683497282237
+a,Coreset + FasterPAM,Bimodal L2²,13.857,17.784860983744878
+a,Coreset + FasterPAM,Rings 2-D,3.075,3.8170949733023374
+a,Coreset + FasterPAM,Rings 3-D,2.446,2.4978978468930713
+a,Coreset + FasterPAM,Trap n = 120,25.150,40.296867329413374
+a,Coreset + FasterPAM,Trap n = 465,9.901,19.057586997111486
+a,Coreset + FasterPAM,Trap n = 5k,9.901,21.511324247154917
+a,Coreset + FasterPAM,Weights L2,8.038,8.80340570922693
+a,Coreset + FasterPAM,Weights L1,6.014,7.034164218797256
+a,Coreset + FasterPAM,d = 128 L2,3.869,3.9447124410422862
+a,Coreset + FasterPAM,d = 128 L2²,6.520,7.0836780472909755
+a,Coreset + FasterPAM,d = 128 cos,7.047,8.211860144083172
+a,Coreset + FasterPAM,d = 128 L∞,4.131,4.688866122021396
+a,Coreset + FasterPAM,d = 1k L2,1.707,1.8156150642995472
+a,Coreset + FasterPAM,d = 1k L2²,2.457,2.9392802212468094
+a,Coreset + FasterPAM,d = 1k cos,2.859,3.085058507207372
+a,Coreset + FasterPAM,d = 1k L∞,2.363,2.8868817533396873
+a,Coreset + FasterPAM,Asym. n = 100,not applicable,
+a,Coreset + FasterPAM,Asym. n = 2k,not applicable,
+a,FastPAM1,Outliers L2,not run,
+a,FastPAM1,Outliers L1,not run,
+a,FastPAM1,Bimodal L2,not run,
+a,FastPAM1,Bimodal L2²,not run,
+a,FastPAM1,Rings 2-D,not run,
+a,FastPAM1,Rings 3-D,not run,
+a,FastPAM1,Trap n = 120,25.425,25.425699212254237
+a,FastPAM1,Trap n = 465,24.223,24.223748274897194
+a,FastPAM1,Trap n = 5k,24.223,24.22360168538129
+a,FastPAM1,Weights L2,not applicable,
+a,FastPAM1,Weights L1,not applicable,
+a,FastPAM1,d = 128 L2,not run,
+a,FastPAM1,d = 128 L2²,not run,
+a,FastPAM1,d = 128 cos,not run,
+a,FastPAM1,d = 128 L∞,not run,
+a,FastPAM1,d = 1k L2,not run,
+a,FastPAM1,d = 1k L2²,not run,
+a,FastPAM1,d = 1k cos,not run,
+a,FastPAM1,d = 1k L∞,not run,
+a,FastPAM1,Asym. n = 100,0.067,0.6359866443638174
+a,FastPAM1,Asym. n = 2k,0.499,0.637083121441262
+a,PAM,Outliers L2,not run,
+a,PAM,Outliers L1,not run,
+a,PAM,Bimodal L2,not run,
+a,PAM,Bimodal L2²,not run,
+a,PAM,Rings 2-D,not run,
+a,PAM,Rings 3-D,not run,
+a,PAM,Trap n = 120,6.356,12.712419904999383
+a,PAM,Trap n = 465,8.075,16.149058381217742
+a,PAM,Trap n = 5k,not run,
+a,PAM,Weights L2,not applicable,
+a,PAM,Weights L1,not applicable,
+a,PAM,d = 128 L2,not run,
+a,PAM,d = 128 L2²,not run,
+a,PAM,d = 128 cos,not run,
+a,PAM,d = 128 L∞,not run,
+a,PAM,d = 1k L2,not run,
+a,PAM,d = 1k L2²,not run,
+a,PAM,d = 1k cos,not run,
+a,PAM,d = 1k L∞,not run,
+a,PAM,Asym. n = 100,0.517,1.8380056671496225
+a,PAM,Asym. n = 2k,0.174,0.31555710426136585
+a,FasterCLARA,Outliers L2,479.541,486.01317727466665
+a,FasterCLARA,Outliers L1,159.587,162.50084547624937
+a,FasterCLARA,Bimodal L2,11.743,15.894982829192816
+a,FasterCLARA,Bimodal L2²,24.857,33.84299237989987
+a,FasterCLARA,Rings 2-D,10.522,14.827438505112433
+a,FasterCLARA,Rings 3-D,7.231,7.635734193236665
+a,FasterCLARA,Trap n = 120,11.558,21.16968102841279
+a,FasterCLARA,Trap n = 465,15.264,22.08830833252968
+a,FasterCLARA,Trap n = 5k,13.438,22.166978413686756
+a,FasterCLARA,Weights L2,not applicable,
+a,FasterCLARA,Weights L1,not applicable,
+a,FasterCLARA,d = 128 L2,7.990,8.143087250164038
+a,FasterCLARA,d = 128 L2²,16.459,17.03446096824004
+a,FasterCLARA,d = 128 cos,16.981,17.361883425011037
+a,FasterCLARA,d = 128 L∞,9.383,9.86997546683015
+a,FasterCLARA,d = 1k L2,2.619,2.7682410725721196
+a,FasterCLARA,d = 1k L2²,5.331,5.459367481076183
+a,FasterCLARA,d = 1k cos,5.583,5.641433384700778
+a,FasterCLARA,d = 1k L∞,4.393,4.989716550438383
+a,FasterCLARA,Asym. n = 100,4.096,6.012646995011761
+a,FasterCLARA,Asym. n = 2k,16.239,19.364589774149323
+a,CLARA†,Outliers L2,19.140,485.13168411598394
+a,CLARA†,Outliers L1,19.358,162.47870764297966
+a,CLARA†,Bimodal L2,16.558,18.786999182043076
+a,CLARA†,Bimodal L2²,35.575,40.85554850772175
+a,CLARA†,Rings 2-D,9.196,12.79362940943718
+a,CLARA†,Rings 3-D,5.995,6.764299589247247
+a,CLARA†,Trap n = 120,8.194,13.885623215208165
+a,CLARA†,Trap n = 465,9.902,20.468301074545625
+a,CLARA†,Trap n = 5k,13.437,15.840767688383984
+a,CLARA†,Weights L2,22.746,24.204433027800086
+a,CLARA†,Weights L1,21.837,25.45750509167224
+a,CLARA†,d = 128 L2,7.575,8.240693320098668
+a,CLARA†,d = 128 L2²,16.110,17.218569789294346
+a,CLARA†,d = 128 cos,16.234,17.376933728640665
+a,CLARA†,d = 128 L∞,9.284,10.195578040342056
+a,CLARA†,d = 1k L2,2.746,2.859708872076694
+a,CLARA†,d = 1k L2²,5.581,5.810814667117459
+a,CLARA†,d = 1k cos,5.666,5.814421548452153
+a,CLARA†,d = 1k L∞,4.491,5.091925551486054
+a,CLARA†,Asym. n = 100,7.779,9.170255888510216
+a,CLARA†,Asym. n = 2k,15.819,18.588131086577686
+a,Alternating,Outliers L2,not run,
+a,Alternating,Outliers L1,not run,
+a,Alternating,Bimodal L2,not run,
+a,Alternating,Bimodal L2²,not run,
+a,Alternating,Rings 2-D,not run,
+a,Alternating,Rings 3-D,not run,
+a,Alternating,Trap n = 120,51.841,7184.191720625067
+a,Alternating,Trap n = 465,46.608,63.21662857741374
+a,Alternating,Trap n = 5k,57.313,7431.424435080815
+a,Alternating,Weights L2,not applicable,
+a,Alternating,Weights L1,not applicable,
+a,Alternating,d = 128 L2,not run,
+a,Alternating,d = 128 L2²,not run,
+a,Alternating,d = 128 cos,not run,
+a,Alternating,d = 128 L∞,not run,
+a,Alternating,d = 1k L2,not run,
+a,Alternating,d = 1k L2²,not run,
+a,Alternating,d = 1k cos,not run,
+a,Alternating,d = 1k L∞,not run,
+a,Alternating,Asym. n = 100,209.176,241.3697970976801
+a,Alternating,Asym. n = 2k,256.086,258.66051489866544
+a,FastMedoids (GPU),Outliers L2,0.000,0.0
+a,FastMedoids (GPU),Outliers L1,0.000,0.06972358053758398
+a,FastMedoids (GPU),Bimodal L2,0.000,0.0
+a,FastMedoids (GPU),Bimodal L2²,0.000,0.0
+a,FastMedoids (GPU),Rings 2-D,0.563,0.7785774442792937
+a,FastMedoids (GPU),Rings 3-D,0.348,0.8712873249824726
+a,FastMedoids (GPU),Trap n = 120,12.713,19.068013617979606
+a,FastMedoids (GPU),Trap n = 465,0.000,0.0
+a,FastMedoids (GPU),Trap n = 5k,0.000,1.461414989023524e-07
+a,FastMedoids (GPU),Weights L2,0.000,0.0
+a,FastMedoids (GPU),Weights L1,0.000,0.0
+a,FastMedoids (GPU),d = 128 L2,0.000,0.0
+a,FastMedoids (GPU),d = 128 L2²,0.000,0.0
+a,FastMedoids (GPU),d = 128 cos,0.000,0.0
+a,FastMedoids (GPU),d = 128 L∞,0.000,0.0
+a,FastMedoids (GPU),d = 1k L2,0.000,0.0
+a,FastMedoids (GPU),d = 1k L2²,0.000,0.0
+a,FastMedoids (GPU),d = 1k cos,0.000,0.0
+a,FastMedoids (GPU),d = 1k L∞,0.000,0.0
+a,FastMedoids (GPU),Asym. n = 100,0.067,0.6359866443638174
+a,FastMedoids (GPU),Asym. n = 2k,0.499,0.637083121441262
+a,FasterPAM (own kernel),Outliers L2,not run,
+a,FasterPAM (own kernel),Outliers L1,not run,
+a,FasterPAM (own kernel),Bimodal L2,not run,
+a,FasterPAM (own kernel),Bimodal L2²,not run,
+a,FasterPAM (own kernel),Rings 2-D,not run,
+a,FasterPAM (own kernel),Rings 3-D,not run,
+a,FasterPAM (own kernel),Trap n = 120,6.356,12.71288759369602
+a,FasterPAM (own kernel),Trap n = 465,8.075,16.14906285942148
+a,FasterPAM (own kernel),Trap n = 5k,8.075,16.149033526908863
+a,FasterPAM (own kernel),Weights L2,not run,
+a,FasterPAM (own kernel),Weights L1,not run,
+a,FasterPAM (own kernel),d = 128 L2,not run,
+a,FasterPAM (own kernel),d = 128 L2²,not run,
+a,FasterPAM (own kernel),d = 128 cos,not run,
+a,FasterPAM (own kernel),d = 128 L∞,not run,
+a,FasterPAM (own kernel),d = 1k L2,not run,
+a,FasterPAM (own kernel),d = 1k L2²,not run,
+a,FasterPAM (own kernel),d = 1k cos,not run,
+a,FasterPAM (own kernel),d = 1k L∞,not run,
+a,FasterPAM (own kernel),Asym. n = 100,0.000,0.32869515769242685
+a,FasterPAM (own kernel),Asym. n = 2k,0.425,0.6328734400464109
+a,FastPAM1 (own kernel),Outliers L2,not run,
+a,FastPAM1 (own kernel),Outliers L1,not run,
+a,FastPAM1 (own kernel),Bimodal L2,not run,
+a,FastPAM1 (own kernel),Bimodal L2²,not run,
+a,FastPAM1 (own kernel),Rings 2-D,not run,
+a,FastPAM1 (own kernel),Rings 3-D,not run,
+a,FastPAM1 (own kernel),Trap n = 120,25.425,25.425699212254237
+a,FastPAM1 (own kernel),Trap n = 465,24.223,24.223748274897194
+a,FastPAM1 (own kernel),Trap n = 5k,24.223,24.22360168538129
+a,FastPAM1 (own kernel),Weights L2,not run,
+a,FastPAM1 (own kernel),Weights L1,not run,
+a,FastPAM1 (own kernel),d = 128 L2,not run,
+a,FastPAM1 (own kernel),d = 128 L2²,not run,
+a,FastPAM1 (own kernel),d = 128 cos,not run,
+a,FastPAM1 (own kernel),d = 128 L∞,not run,
+a,FastPAM1 (own kernel),d = 1k L2,not run,
+a,FastPAM1 (own kernel),d = 1k L2²,not run,
+a,FastPAM1 (own kernel),d = 1k cos,not run,
+a,FastPAM1 (own kernel),d = 1k L∞,not run,
+a,FastPAM1 (own kernel),Asym. n = 100,0.067,0.6359866443638174
+a,FastPAM1 (own kernel),Asym. n = 2k,0.499,0.637083121441262
+a,"FasterPAM, BUILD init",Outliers L2,not run,
+a,"FasterPAM, BUILD init",Outliers L1,not run,
+a,"FasterPAM, BUILD init",Bimodal L2,not run,
+a,"FasterPAM, BUILD init",Bimodal L2²,not run,
+a,"FasterPAM, BUILD init",Rings 2-D,not run,
+a,"FasterPAM, BUILD init",Rings 3-D,not run,
+a,"FasterPAM, BUILD init",Trap n = 120,25.425,25.425699212254237
+a,"FasterPAM, BUILD init",Trap n = 465,24.223,24.223748274897194
+a,"FasterPAM, BUILD init",Trap n = 5k,24.223,24.22360168538129
+a,"FasterPAM, BUILD init",Weights L2,not applicable,
+a,"FasterPAM, BUILD init",Weights L1,not applicable,
+a,"FasterPAM, BUILD init",d = 128 L2,not run,
+a,"FasterPAM, BUILD init",d = 128 L2²,not run,
+a,"FasterPAM, BUILD init",d = 128 cos,not run,
+a,"FasterPAM, BUILD init",d = 128 L∞,not run,
+a,"FasterPAM, BUILD init",d = 1k L2,not run,
+a,"FasterPAM, BUILD init",d = 1k L2²,not run,
+a,"FasterPAM, BUILD init",d = 1k cos,not run,
+a,"FasterPAM, BUILD init",d = 1k L∞,not run,
+a,"FasterPAM, BUILD init",Asym. n = 100,0.067,0.6359866443638174
+a,"FasterPAM, BUILD init",Asym. n = 2k,0.499,0.637083121441262
+a,Alternate (sklearn-extra),Outliers L2,not run,
+a,Alternate (sklearn-extra),Outliers L1,not run,
+a,Alternate (sklearn-extra),Bimodal L2,not run,
+a,Alternate (sklearn-extra),Bimodal L2²,not run,
+a,Alternate (sklearn-extra),Rings 2-D,not run,
+a,Alternate (sklearn-extra),Rings 3-D,not run,
+a,Alternate (sklearn-extra),Trap n = 120,9.720,19.06913240490864
+a,Alternate (sklearn-extra),Trap n = 465,23.338,25.16451552495247
+a,Alternate (sklearn-extra),Trap n = 5k,18.916,34.12443415151814
+a,Alternate (sklearn-extra),Weights L2,not applicable,
+a,Alternate (sklearn-extra),Weights L1,not applicable,
+a,Alternate (sklearn-extra),d = 128 L2,not run,
+a,Alternate (sklearn-extra),d = 128 L2²,not run,
+a,Alternate (sklearn-extra),d = 128 cos,not run,
+a,Alternate (sklearn-extra),d = 128 L∞,not run,
+a,Alternate (sklearn-extra),d = 1k L2,not run,
+a,Alternate (sklearn-extra),d = 1k L2²,not run,
+a,Alternate (sklearn-extra),d = 1k cos,not run,
+a,Alternate (sklearn-extra),d = 1k L∞,not run,
+a,Alternate (sklearn-extra),Asym. n = 100,25.138,27.346203407117
+a,Alternate (sklearn-extra),Asym. n = 2k,5.239,5.764272313022856
+a,faiss k-means + snap,Outliers L2,179.699,621.9856833631056
+a,faiss k-means + snap,Outliers L1,not applicable,
+a,faiss k-means + snap,Bimodal L2,0.039,0.39103547799479443
+a,faiss k-means + snap,Bimodal L2²,0.042,0.7388632054246003
+a,faiss k-means + snap,Rings 2-D,3.674,8.298397421047765
+a,faiss k-means + snap,Rings 3-D,4.753,5.419756868722581
+a,faiss k-means + snap,Trap n = 120,33.439,49.5774691539341
+a,faiss k-means + snap,Trap n = 465,43.341,50.66369156620261
+a,faiss k-means + snap,Trap n = 5k,33.398,50.663118961524404
+a,faiss k-means + snap,Weights L2,185.233,375.3572983765883
+a,faiss k-means + snap,Weights L1,not applicable,
+a,faiss k-means + snap,d = 128 L2,247.114,370.80307588811826
+a,faiss k-means + snap,d = 128 L2²,3541.871,5280.300923096165
+a,faiss k-means + snap,d = 128 cos,2679.606,5185.324419601246
+a,faiss k-means + snap,d = 128 L∞,not applicable,
+a,faiss k-means + snap,d = 1k L2,247.340,430.8266398278973
+a,faiss k-means + snap,d = 1k L2²,3546.011,6141.627275089538
+a,faiss k-means + snap,d = 1k cos,2645.810,4510.547614419714
+a,faiss k-means + snap,d = 1k L∞,not applicable,
+a,faiss k-means + snap,Asym. n = 100,not applicable,
+a,faiss k-means + snap,Asym. n = 2k,not applicable,
+a,k-means++ seeding + snap,Outliers L2,25.099,29.48340087323793
+a,k-means++ seeding + snap,Outliers L1,not applicable,
+a,k-means++ seeding + snap,Bimodal L2,26.555,53.97950780153564
+a,k-means++ seeding + snap,Bimodal L2²,59.926,136.1017979456793
+a,k-means++ seeding + snap,Rings 2-D,7.778,10.615616775333315
+a,k-means++ seeding + snap,Rings 3-D,5.012,5.852346592475177
+a,k-means++ seeding + snap,Trap n = 120,23.762,34.312172111991
+a,k-means++ seeding + snap,Trap n = 465,28.327,34.12956035301276
+a,k-means++ seeding + snap,Trap n = 5k,26.088,39.28416478873464
+a,k-means++ seeding + snap,Weights L2,27.550,36.713755961425434
+a,k-means++ seeding + snap,Weights L1,not applicable,
+a,k-means++ seeding + snap,d = 128 L2,9.901,11.057678833542916
+a,k-means++ seeding + snap,d = 128 L2²,20.871,23.362804035849205
+a,k-means++ seeding + snap,d = 128 cos,19.194,19.826561578386205
+a,k-means++ seeding + snap,d = 128 L∞,not applicable,
+a,k-means++ seeding + snap,d = 1k L2,3.480,3.7502693297149836
+a,k-means++ seeding + snap,d = 1k L2²,7.090,7.658649349474089
+a,k-means++ seeding + snap,d = 1k cos,6.591,7.5434076169904385
+a,k-means++ seeding + snap,d = 1k L∞,not applicable,
+a,k-means++ seeding + snap,Asym. n = 100,not applicable,
+a,k-means++ seeding + snap,Asym. n = 2k,not applicable,
+b,FastMedoids,Digits-200,0.009,0.08900904709630009
+b,FastMedoids,Digits,0.082,0.10655237387009464
+b,FastMedoids,MNIST L2,0.308,0.514988071190503
+b,FastMedoids,MNIST L1,0.183,0.230383959387237
+b,FastMedoids,F-MNIST L2,0.231,0.4412498256985975
+b,FastMedoids,F-MNIST L2²,3.108,3.3485622501956636
+b,FastMedoids,Text-256 cos,0.000,0.8521856323444821
+b,FastMedoids,Text-256 L2²,0.000,0.0
+b,FastMedoids,Text-512 cos,0.000,0.0
+b,FastMedoids,scRNA L2,0.000,0.0
+b,FastMedoids,scRNA cos,0.000,0.0
+b,FastMedoids,Vehicle L2,0.000,0.0
+b,FastMedoids,Vehicle L1,0.046,0.046316717532612905
+b,FastMedoids,Abalone L2,0.023,0.022846009665666855
+b,FastMedoids,Abalone L1,1.581,1.9970427997936024
+b,FastMedoids,Housing L2,0.000,0.21948668552187467
+b,FastMedoids,Housing L1,0.000,0.0
+b,FastMedoids,Covtype L2,0.278,0.39404440317478695
+b,FastMedoids,Covtype L1,0.000,0.3127694306083173
+b,FastMedoids,Geo k = 200 L2,1.326,1.6932294382653756
+b,FastMedoids,Geo k = 200 L1,0.000,0.0
+b,FastMedoids,Geo k = 2k L2,0.000,0.0
+b,FastMedoids,Road graph,0.410,0.6606470381443907
+b,FastMedoids,KL divergence,0.031,0.031358725927854714
+b,FastMedoids,DTW,0.203,0.2025729294230949
+b,OneBatchPAM,Digits-200,0.000,0.015594603172641719
+b,OneBatchPAM,Digits,0.401,0.521391160851703
+b,OneBatchPAM,MNIST L2,0.000,0.0
+b,OneBatchPAM,MNIST L1,0.036,0.17560477795324214
+b,OneBatchPAM,F-MNIST L2,0.000,0.11869148494194626
+b,OneBatchPAM,F-MNIST L2²,0.219,0.22513612422718765
+b,OneBatchPAM,Text-256 cos,3.974,4.856095996864163
+b,OneBatchPAM,Text-256 L2²,0.740,1.1132413319511647
+b,OneBatchPAM,Text-512 cos,3.915,4.680553153306666
+b,OneBatchPAM,scRNA L2,0.950,1.269033986088819
+b,OneBatchPAM,scRNA cos,0.697,0.7798314011158602
+b,OneBatchPAM,Vehicle L2,0.040,0.040299589792724966
+b,OneBatchPAM,Vehicle L1,0.046,0.046316717532612905
+b,OneBatchPAM,Abalone L2,0.031,0.11709507802692976
+b,OneBatchPAM,Abalone L1,0.745,2.0332774563954548
+b,OneBatchPAM,Housing L2,0.221,0.8837863416479186
+b,OneBatchPAM,Housing L1,0.292,0.6024501840911078
+b,OneBatchPAM,Covtype L2,0.000,0.044003466234388
+b,OneBatchPAM,Covtype L1,0.052,0.1948390721187021
+b,OneBatchPAM,Geo k = 200 L2,3.091,3.8626019116603905
+b,OneBatchPAM,Geo k = 200 L1,1.898,2.358035954905824
+b,OneBatchPAM,Geo k = 2k L2,41.765,41.86294352640747
+b,OneBatchPAM,Road graph,0.000,0.8079445137002317
+b,OneBatchPAM,KL divergence,35.399,36.450720125544755
+b,OneBatchPAM,DTW,0.203,0.2025729294230949
+b,PAMAE†,Digits-200,0.000,0.008577634837791948
+b,PAMAE†,Digits,0.562,1.0135894197328188
+b,PAMAE†,MNIST L2,1.890,2.0532739414192314
+b,PAMAE†,MNIST L1,2.017,2.175105657173959
+b,PAMAE†,F-MNIST L2,2.879,3.2225222411302434
+b,PAMAE†,F-MNIST L2²,3.592,4.067963623749837
+b,PAMAE†,Text-256 cos,3.219,3.67448791720264
+b,PAMAE†,Text-256 L2²,2.733,3.309937257445239
+b,PAMAE†,Text-512 cos,2.622,2.652599245755982
+b,PAMAE†,scRNA L2,1.222,1.8574859884488815
+b,PAMAE†,scRNA cos,1.273,1.755075020628416
+b,PAMAE†,Vehicle L2,0.040,0.2650548817135556
+b,PAMAE†,Vehicle L1,0.046,0.6030049404004645
+b,PAMAE†,Abalone L2,0.186,0.6929274999433188
+b,PAMAE†,Abalone L1,0.676,0.9361414040097715
+b,PAMAE†,Housing L2,2.117,3.7319328292469978
+b,PAMAE†,Housing L1,2.002,3.0495960232919783
+b,PAMAE†,Covtype L2,1.209,1.424095089250632
+b,PAMAE†,Covtype L1,2.524,2.89622158752052
+b,PAMAE†,Geo k = 200 L2,6.344,8.224729873672064
+b,PAMAE†,Geo k = 200 L1,5.915,6.159003194263457
+b,PAMAE†,Geo k = 2k L2,8.185,8.393255672923793
+b,PAMAE†,Road graph,1.769,2.3717794208489185
+b,PAMAE†,KL divergence,2.636,5.609035667832973
+b,PAMAE†,DTW,0.017,0.2025729294230949
+b,BanditPAM†,Digits-200,not run,
+b,BanditPAM†,Digits,not run,
+b,BanditPAM†,MNIST L2,not run,
+b,BanditPAM†,MNIST L1,not run,
+b,BanditPAM†,F-MNIST L2,not run,
+b,BanditPAM†,F-MNIST L2²,not run,
+b,BanditPAM†,Text-256 cos,not run,
+b,BanditPAM†,Text-256 L2²,not run,
+b,BanditPAM†,Text-512 cos,not run,
+b,BanditPAM†,scRNA L2,not run,
+b,BanditPAM†,scRNA cos,not run,
+b,BanditPAM†,Vehicle L2,not run,
+b,BanditPAM†,Vehicle L1,not run,
+b,BanditPAM†,Abalone L2,not run,
+b,BanditPAM†,Abalone L1,not run,
+b,BanditPAM†,Housing L2,not run,
+b,BanditPAM†,Housing L1,not run,
+b,BanditPAM†,Covtype L2,not run,
+b,BanditPAM†,Covtype L1,not run,
+b,BanditPAM†,Geo k = 200 L2,not run,
+b,BanditPAM†,Geo k = 200 L1,not run,
+b,BanditPAM†,Geo k = 2k L2,not run,
+b,BanditPAM†,Road graph,not run,
+b,BanditPAM†,KL divergence,not run,
+b,BanditPAM†,DTW,not run,
+b,BanditPAM++†,Digits-200,0.009,0.008577634837791948
+b,BanditPAM++†,Digits,0.560,1.7504549405703118
+b,BanditPAM++†,MNIST L2,0.685,0.9080698630508754
+b,BanditPAM++†,MNIST L1,0.064,0.6800450828623683
+b,BanditPAM++†,F-MNIST L2,0.611,0.855495939225559
+b,BanditPAM++†,F-MNIST L2²,3.172,3.651569244781361
+b,BanditPAM++†,Text-256 cos,0.561,1.2377378716703191
+b,BanditPAM++†,Text-256 L2²,1.846,2.8009100845198587
+b,BanditPAM++†,Text-512 cos,0.757,1.0884593235103601
+b,BanditPAM++†,scRNA L2,0.332,0.4643184538458467
+b,BanditPAM++†,scRNA cos,0.511,0.9950194584485539
+b,BanditPAM++†,Vehicle L2,1.344,1.3444752717556074
+b,BanditPAM++†,Vehicle L1,0.274,1.4662219901542262
+b,BanditPAM++†,Abalone L2,4.240,8.337282295136838
+b,BanditPAM++†,Abalone L1,4.174,4.705252907915192
+b,BanditPAM++†,Housing L2,3.643,5.630053925103451
+b,BanditPAM++†,Housing L1,2.057,3.3579736817992645
+b,BanditPAM++†,Covtype L2,1.318,1.8832831622481505
+b,BanditPAM++†,Covtype L1,0.839,0.9127428493706846
+b,BanditPAM++†,Geo k = 200 L2,did not finish,
+b,BanditPAM++†,Geo k = 200 L1,did not finish,
+b,BanditPAM++†,Geo k = 2k L2,did not finish,
+b,BanditPAM++†,Road graph,2.700,4.754123811370015
+b,BanditPAM++†,KL divergence,0.038,0.28860249688986706
+b,BanditPAM++†,DTW,0.558,0.5577362884702008
+b,Mini-batch k-means + snap,Digits-200,4.363,6.274914776970308
+b,Mini-batch k-means + snap,Digits,2.154,3.3688872112656254
+b,Mini-batch k-means + snap,MNIST L2,1.652,1.9685113199065407
+b,Mini-batch k-means + snap,MNIST L1,not applicable,
+b,Mini-batch k-means + snap,F-MNIST L2,0.767,2.7110631887893755
+b,Mini-batch k-means + snap,F-MNIST L2²,1.241,3.625033637360886
+b,Mini-batch k-means + snap,Text-256 cos,7.884,12.93841882447133
+b,Mini-batch k-means + snap,Text-256 L2²,2.697,3.33927388106674
+b,Mini-batch k-means + snap,Text-512 cos,10.587,12.257718506171722
+b,Mini-batch k-means + snap,scRNA L2,0.492,1.1200742802767616
+b,Mini-batch k-means + snap,scRNA cos,1.468,2.3287956578970315
+b,Mini-batch k-means + snap,Vehicle L2,2.144,5.384103829001963
+b,Mini-batch k-means + snap,Vehicle L1,not applicable,
+b,Mini-batch k-means + snap,Abalone L2,5.307,8.643125411416118
+b,Mini-batch k-means + snap,Abalone L1,not applicable,
+b,Mini-batch k-means + snap,Housing L2,2.934,6.119103949802218
+b,Mini-batch k-means + snap,Housing L1,not applicable,
+b,Mini-batch k-means + snap,Covtype L2,6.220,7.077097911255326
+b,Mini-batch k-means + snap,Covtype L1,not applicable,
+b,Mini-batch k-means + snap,Geo k = 200 L2,1.494,2.2785614654859954
+b,Mini-batch k-means + snap,Geo k = 200 L1,not applicable,
+b,Mini-batch k-means + snap,Geo k = 2k L2,5.941,6.410585315993034
+b,Mini-batch k-means + snap,Road graph,not applicable,
+b,Mini-batch k-means + snap,KL divergence,not applicable,
+b,Mini-batch k-means + snap,DTW,not applicable,
+b,k-means + snap,Digits-200,2.327,3.0456228977533417
+b,k-means + snap,Digits,1.592,2.3075289902454443
+b,k-means + snap,MNIST L2,1.591,1.678081204588766
+b,k-means + snap,MNIST L1,not applicable,
+b,k-means + snap,F-MNIST L2,0.675,0.9705213935026213
+b,k-means + snap,F-MNIST L2²,0.000,0.7000520872873839
+b,k-means + snap,Text-256 cos,5.608,6.923855876060214
+b,k-means + snap,Text-256 L2²,1.004,1.15227601380965
+b,k-means + snap,Text-512 cos,6.073,6.788287999246223
+b,k-means + snap,scRNA L2,0.663,1.3715830563108433
+b,k-means + snap,scRNA cos,0.670,2.22429626752787
+b,k-means + snap,Vehicle L2,2.144,2.1441484992970716
+b,k-means + snap,Vehicle L1,not applicable,
+b,k-means + snap,Abalone L2,3.034,7.6523147611151865
+b,k-means + snap,Abalone L1,not applicable,
+b,k-means + snap,Housing L2,9.710,10.997079506057549
+b,k-means + snap,Housing L1,not applicable,
+b,k-means + snap,Covtype L2,8.243,9.038300245783137
+b,k-means + snap,Covtype L1,not applicable,
+b,k-means + snap,Geo k = 200 L2,0.000,0.0
+b,k-means + snap,Geo k = 200 L1,not applicable,
+b,k-means + snap,Geo k = 2k L2,did not finish,
+b,k-means + snap,Road graph,not applicable,
+b,k-means + snap,KL divergence,not applicable,
+b,k-means + snap,DTW,not applicable,
+b,CLARANS†,Digits-200,0.963,1.0581211205419327
+b,CLARANS†,Digits,2.751,3.5837799466708287
+b,CLARANS†,MNIST L2,1.663,2.141048663502554
+b,CLARANS†,MNIST L1,did not finish,
+b,CLARANS†,F-MNIST L2,4.208,4.673487313031721
+b,CLARANS†,F-MNIST L2²,7.985,8.652451923788696
+b,CLARANS†,Text-256 cos,1.383,2.762649758109359
+b,CLARANS†,Text-256 L2²,0.594,0.8775681772026811
+b,CLARANS†,Text-512 cos,1.245,1.7046060185157863
+b,CLARANS†,scRNA L2,0.785,1.533693686712967
+b,CLARANS†,scRNA cos,1.368,2.251536896031614
+b,CLARANS†,Vehicle L2,3.506,3.739909497851568
+b,CLARANS†,Vehicle L1,2.148,3.5830554173737816
+b,CLARANS†,Abalone L2,1.067,2.6618856013337133
+b,CLARANS†,Abalone L1,2.231,2.685745747424728
+b,CLARANS†,Housing L2,3.958,5.133913480454799
+b,CLARANS†,Housing L1,3.016,4.203078519624914
+b,CLARANS†,Covtype L2,2.126,2.4904868983373962
+b,CLARANS†,Covtype L1,2.934,3.8992756648437155
+b,CLARANS†,Geo k = 200 L2,4.930,5.66114902440773
+b,CLARANS†,Geo k = 200 L1,3.140,3.480996917806789
+b,CLARANS†,Geo k = 2k L2,did not finish,
+b,CLARANS†,Road graph,7.156,8.904769638290233
+b,CLARANS†,KL divergence,5.741,8.231236657346175
+b,CLARANS†,DTW,1.929,3.945347752364592
+b,FasterPAM,Digits-200,0.009,0.08900904709630009
+b,FasterPAM,Digits,0.082,0.10655237387009464
+b,FasterPAM,MNIST L2,not run,
+b,FasterPAM,MNIST L1,not run,
+b,FasterPAM,F-MNIST L2,not run,
+b,FasterPAM,F-MNIST L2²,not run,
+b,FasterPAM,Text-256 cos,not run,
+b,FasterPAM,Text-256 L2²,not run,
+b,FasterPAM,Text-512 cos,not run,
+b,FasterPAM,scRNA L2,0.000,0.0
+b,FasterPAM,scRNA cos,0.000,0.0
+b,FasterPAM,Vehicle L2,0.000,0.0
+b,FasterPAM,Vehicle L1,0.046,0.046316717532612905
+b,FasterPAM,Abalone L2,0.000,0.022846009665666855
+b,FasterPAM,Abalone L1,0.000,1.6237268573227048
+b,FasterPAM,Housing L2,not run,
+b,FasterPAM,Housing L1,not run,
+b,FasterPAM,Covtype L2,not run,
+b,FasterPAM,Covtype L1,not run,
+b,FasterPAM,Geo k = 200 L2,not run,
+b,FasterPAM,Geo k = 200 L1,not run,
+b,FasterPAM,Geo k = 2k L2,not run,
+b,FasterPAM,Road graph,0.137,0.4778773607711173
+b,FasterPAM,KL divergence,0.000,0.0
+b,FasterPAM,DTW,0.203,0.6093073197503518
+b,Coreset + FasterPAM,Digits-200,7.339,9.209284136859752
+b,Coreset + FasterPAM,Digits,1.632,1.9128284237321935
+b,Coreset + FasterPAM,MNIST L2,1.859,1.9043478496700406
+b,Coreset + FasterPAM,MNIST L1,2.802,3.0984082919000233
+b,Coreset + FasterPAM,F-MNIST L2,2.825,3.4048849630157862
+b,Coreset + FasterPAM,F-MNIST L2²,not applicable,
+b,Coreset + FasterPAM,Text-256 cos,not applicable,
+b,Coreset + FasterPAM,Text-256 L2²,not applicable,
+b,Coreset + FasterPAM,Text-512 cos,not applicable,
+b,Coreset + FasterPAM,scRNA L2,3.055,4.710908357513466
+b,Coreset + FasterPAM,scRNA cos,not applicable,
+b,Coreset + FasterPAM,Vehicle L2,2.537,4.115992297105353
+b,Coreset + FasterPAM,Vehicle L1,2.182,3.040765257180933
+b,Coreset + FasterPAM,Abalone L2,0.809,1.1957820415933185
+b,Coreset + FasterPAM,Abalone L1,2.073,2.758692035073085
+b,Coreset + FasterPAM,Housing L2,3.818,4.096318936753729
+b,Coreset + FasterPAM,Housing L1,2.909,3.6589730624587036
+b,Coreset + FasterPAM,Covtype L2,2.401,2.793972621817109
+b,Coreset + FasterPAM,Covtype L1,3.065,3.0655098304989803
+b,Coreset + FasterPAM,Geo k = 200 L2,13.396,13.737956924202654
+b,Coreset + FasterPAM,Geo k = 200 L1,11.542,13.733791193861911
+b,Coreset + FasterPAM,Geo k = 2k L2,41.263,41.50383746809159
+b,Coreset + FasterPAM,Road graph,not applicable,
+b,Coreset + FasterPAM,KL divergence,not applicable,
+b,Coreset + FasterPAM,DTW,not applicable,
+b,FastPAM1,Digits-200,0.009,0.008577634837791948
+b,FastPAM1,Digits,0.048,0.04827867004508768
+b,FastPAM1,MNIST L2,not run,
+b,FastPAM1,MNIST L1,not run,
+b,FastPAM1,F-MNIST L2,not run,
+b,FastPAM1,F-MNIST L2²,not run,
+b,FastPAM1,Text-256 cos,not run,
+b,FastPAM1,Text-256 L2²,not run,
+b,FastPAM1,Text-512 cos,not run,
+b,FastPAM1,scRNA L2,0.000,0.0
+b,FastPAM1,scRNA cos,0.000,0.0
+b,FastPAM1,Vehicle L2,0.000,0.0
+b,FastPAM1,Vehicle L1,0.000,0.0
+b,FastPAM1,Abalone L2,0.000,0.0
+b,FastPAM1,Abalone L1,1.992,1.99182172802852
+b,FastPAM1,Housing L2,not run,
+b,FastPAM1,Housing L1,not run,
+b,FastPAM1,Covtype L2,not run,
+b,FastPAM1,Covtype L1,not run,
+b,FastPAM1,Geo k = 200 L2,not run,
+b,FastPAM1,Geo k = 200 L1,not run,
+b,FastPAM1,Geo k = 2k L2,not run,
+b,FastPAM1,Road graph,0.977,1.2293810113681358
+b,FastPAM1,KL divergence,0.031,0.031358725927854714
+b,FastPAM1,DTW,0.000,0.0
+b,PAM,Digits-200,0.036,0.09954622981243055
+b,PAM,Digits,0.025,0.05608085152237763
+b,PAM,MNIST L2,not run,
+b,PAM,MNIST L1,not run,
+b,PAM,F-MNIST L2,not run,
+b,PAM,F-MNIST L2²,not run,
+b,PAM,Text-256 cos,not run,
+b,PAM,Text-256 L2²,not run,
+b,PAM,Text-512 cos,not run,
+b,PAM,scRNA L2,not run,
+b,PAM,scRNA cos,not run,
+b,PAM,Vehicle L2,0.040,0.040299589792724966
+b,PAM,Vehicle L1,0.140,0.1395982576326782
+b,PAM,Abalone L2,not run,
+b,PAM,Abalone L1,not run,
+b,PAM,Housing L2,not run,
+b,PAM,Housing L1,not run,
+b,PAM,Covtype L2,not run,
+b,PAM,Covtype L1,not run,
+b,PAM,Geo k = 200 L2,not run,
+b,PAM,Geo k = 200 L1,not run,
+b,PAM,Geo k = 2k L2,not run,
+b,PAM,Road graph,0.263,1.4806461840957796
+b,PAM,KL divergence,0.038,0.5425383425017083
+b,PAM,DTW,0.270,1.1081825459932526
+b,FasterCLARA,Digits-200,4.059,5.847703284897299
+b,FasterCLARA,Digits,7.292,9.911875933556292
+b,FasterCLARA,MNIST L2,6.899,7.905545891825505
+b,FasterCLARA,MNIST L1,9.029,11.629931521510596
+b,FasterCLARA,F-MNIST L2,10.096,10.652492956439064
+b,FasterCLARA,F-MNIST L2²,18.388,19.219978464749566
+b,FasterCLARA,Text-256 cos,9.244,9.483319950011326
+b,FasterCLARA,Text-256 L2²,6.099,6.518186059159725
+b,FasterCLARA,Text-512 cos,6.987,7.867039192309799
+b,FasterCLARA,scRNA L2,5.424,6.004677848718987
+b,FasterCLARA,scRNA cos,6.042,6.316599356912511
+b,FasterCLARA,Vehicle L2,6.931,10.395941815066356
+b,FasterCLARA,Vehicle L1,7.128,9.075985972261403
+b,FasterCLARA,Abalone L2,3.520,5.7195335235392
+b,FasterCLARA,Abalone L1,5.945,8.731903246094873
+b,FasterCLARA,Housing L2,12.518,13.69805752320039
+b,FasterCLARA,Housing L1,10.133,12.45946867988632
+b,FasterCLARA,Covtype L2,8.815,11.11023725487874
+b,FasterCLARA,Covtype L1,11.404,13.583742297663616
+b,FasterCLARA,Geo k = 200 L2,18.807,19.90362944782349
+b,FasterCLARA,Geo k = 200 L1,16.998,17.846837389974258
+b,FasterCLARA,Geo k = 2k L2,21.729,21.80681926939243
+b,FasterCLARA,Road graph,16.530,17.152583954263356
+b,FasterCLARA,KL divergence,27.199,30.50658457262965
+b,FasterCLARA,DTW,7.559,10.218694169415699
+b,CLARA†,Digits-200,4.411,6.422226291436073
+b,CLARA†,Digits,7.169,7.738870933505959
+b,CLARA†,MNIST L2,7.323,7.337050496449415
+b,CLARA†,MNIST L1,9.714,12.270960964009149
+b,CLARA†,F-MNIST L2,10.347,12.325637185280659
+b,CLARA†,F-MNIST L2²,18.557,24.052248363813476
+b,CLARA†,Text-256 cos,8.692,9.759755547281612
+b,CLARA†,Text-256 L2²,5.847,6.56460754166166
+b,CLARA†,Text-512 cos,7.062,8.134138979268645
+b,CLARA†,scRNA L2,4.544,5.640756960983606
+b,CLARA†,scRNA cos,5.871,6.17152583280407
+b,CLARA†,Vehicle L2,6.617,8.80676747096716
+b,CLARA†,Vehicle L1,5.543,8.704868394165267
+b,CLARA†,Abalone L2,7.881,10.599811925605263
+b,CLARA†,Abalone L1,8.148,9.764032924097442
+b,CLARA†,Housing L2,11.638,12.757233790370371
+b,CLARA†,Housing L1,11.800,14.794300358398239
+b,CLARA†,Covtype L2,7.417,9.152271425625313
+b,CLARA†,Covtype L1,13.376,13.394691791720504
+b,CLARA†,Geo k = 200 L2,21.011,21.029255981039043
+b,CLARA†,Geo k = 200 L1,18.825,19.113582333558377
+b,CLARA†,Geo k = 2k L2,did not finish,
+b,CLARA†,Road graph,14.192,17.13650402827509
+b,CLARA†,KL divergence,26.641,33.41660552816861
+b,CLARA†,DTW,8.659,9.84088204979152
+b,Alternating,Digits-200,4.869,7.1065174774381346
+b,Alternating,Digits,4.897,7.517852768301725
+b,Alternating,MNIST L2,not run,
+b,Alternating,MNIST L1,not run,
+b,Alternating,F-MNIST L2,not run,
+b,Alternating,F-MNIST L2²,not run,
+b,Alternating,Text-256 cos,not run,
+b,Alternating,Text-256 L2²,not run,
+b,Alternating,Text-512 cos,not run,
+b,Alternating,scRNA L2,2.586,3.766358296002137
+b,Alternating,scRNA cos,4.283,7.804085164427543
+b,Alternating,Vehicle L2,1.557,8.396102983237896
+b,Alternating,Vehicle L1,1.066,9.230930654832893
+b,Alternating,Abalone L2,4.739,10.208141628738975
+b,Alternating,Abalone L1,2.236,4.685200196988726
+b,Alternating,Housing L2,not run,
+b,Alternating,Housing L1,not run,
+b,Alternating,Covtype L2,not run,
+b,Alternating,Covtype L1,not run,
+b,Alternating,Geo k = 200 L2,not run,
+b,Alternating,Geo k = 200 L1,not run,
+b,Alternating,Geo k = 2k L2,not run,
+b,Alternating,Road graph,3.935,5.685821900632004
+b,Alternating,KL divergence,46.104,49.759559987139525
+b,Alternating,DTW,8.082,12.234945622904746
+b,FastMedoids (GPU),Digits-200,0.009,0.08900904709630009
+b,FastMedoids (GPU),Digits,0.082,0.10655237387009464
+b,FastMedoids (GPU),MNIST L2,0.308,0.514988071190503
+b,FastMedoids (GPU),MNIST L1,0.183,0.230383959387237
+b,FastMedoids (GPU),F-MNIST L2,0.231,0.4412498256985975
+b,FastMedoids (GPU),F-MNIST L2²,3.108,3.3485622501956636
+b,FastMedoids (GPU),Text-256 cos,0.000,0.8521856323444821
+b,FastMedoids (GPU),Text-256 L2²,0.000,0.0
+b,FastMedoids (GPU),Text-512 cos,0.000,0.0
+b,FastMedoids (GPU),scRNA L2,0.000,0.0
+b,FastMedoids (GPU),scRNA cos,0.000,0.0
+b,FastMedoids (GPU),Vehicle L2,0.000,0.0
+b,FastMedoids (GPU),Vehicle L1,0.046,0.046316717532612905
+b,FastMedoids (GPU),Abalone L2,0.023,0.022846009665666855
+b,FastMedoids (GPU),Abalone L1,1.581,1.9970427997936024
+b,FastMedoids (GPU),Housing L2,0.000,0.21948668552187467
+b,FastMedoids (GPU),Housing L1,0.000,0.0
+b,FastMedoids (GPU),Covtype L2,0.278,0.39404440317478695
+b,FastMedoids (GPU),Covtype L1,0.000,0.3127694306083173
+b,FastMedoids (GPU),Geo k = 200 L2,1.326,1.6932294382653756
+b,FastMedoids (GPU),Geo k = 200 L1,0.000,0.0
+b,FastMedoids (GPU),Geo k = 2k L2,0.000,0.0
+b,FastMedoids (GPU),Road graph,0.410,0.6606470381443907
+b,FastMedoids (GPU),KL divergence,0.031,0.031358725927854714
+b,FastMedoids (GPU),DTW,0.203,0.2025729294230949
+b,FasterPAM (own kernel),Digits-200,0.016,0.08900904709630009
+b,FasterPAM (own kernel),Digits,0.000,0.10655237387009464
+b,FasterPAM (own kernel),MNIST L2,not run,
+b,FasterPAM (own kernel),MNIST L1,not run,
+b,FasterPAM (own kernel),F-MNIST L2,not run,
+b,FasterPAM (own kernel),F-MNIST L2²,not run,
+b,FasterPAM (own kernel),Text-256 cos,not run,
+b,FasterPAM (own kernel),Text-256 L2²,not run,
+b,FasterPAM (own kernel),Text-512 cos,not run,
+b,FasterPAM (own kernel),scRNA L2,0.000,0.0
+b,FasterPAM (own kernel),scRNA cos,0.000,0.0
+b,FasterPAM (own kernel),Vehicle L2,0.000,0.0
+b,FasterPAM (own kernel),Vehicle L1,0.000,0.046316717532612905
+b,FasterPAM (own kernel),Abalone L2,0.000,0.022846009665666855
+b,FasterPAM (own kernel),Abalone L1,1.915,1.9970427997936024
+b,FasterPAM (own kernel),Housing L2,not run,
+b,FasterPAM (own kernel),Housing L1,not run,
+b,FasterPAM (own kernel),Covtype L2,not run,
+b,FasterPAM (own kernel),Covtype L1,not run,
+b,FasterPAM (own kernel),Geo k = 200 L2,not run,
+b,FasterPAM (own kernel),Geo k = 200 L1,not run,
+b,FasterPAM (own kernel),Geo k = 2k L2,not run,
+b,FasterPAM (own kernel),Road graph,0.133,1.7142475911464006
+b,FasterPAM (own kernel),KL divergence,0.000,0.0
+b,FasterPAM (own kernel),DTW,0.000,0.6093073197503518
+b,FastPAM1 (own kernel),Digits-200,0.009,0.008577634837791948
+b,FastPAM1 (own kernel),Digits,0.048,0.04827867004508768
+b,FastPAM1 (own kernel),MNIST L2,not run,
+b,FastPAM1 (own kernel),MNIST L1,not run,
+b,FastPAM1 (own kernel),F-MNIST L2,not run,
+b,FastPAM1 (own kernel),F-MNIST L2²,not run,
+b,FastPAM1 (own kernel),Text-256 cos,not run,
+b,FastPAM1 (own kernel),Text-256 L2²,not run,
+b,FastPAM1 (own kernel),Text-512 cos,not run,
+b,FastPAM1 (own kernel),scRNA L2,0.000,0.0
+b,FastPAM1 (own kernel),scRNA cos,0.000,0.0
+b,FastPAM1 (own kernel),Vehicle L2,0.000,0.0
+b,FastPAM1 (own kernel),Vehicle L1,0.000,0.0
+b,FastPAM1 (own kernel),Abalone L2,0.000,0.0
+b,FastPAM1 (own kernel),Abalone L1,1.992,1.99182172802852
+b,FastPAM1 (own kernel),Housing L2,not run,
+b,FastPAM1 (own kernel),Housing L1,not run,
+b,FastPAM1 (own kernel),Covtype L2,not run,
+b,FastPAM1 (own kernel),Covtype L1,not run,
+b,FastPAM1 (own kernel),Geo k = 200 L2,not run,
+b,FastPAM1 (own kernel),Geo k = 200 L1,not run,
+b,FastPAM1 (own kernel),Geo k = 2k L2,not run,
+b,FastPAM1 (own kernel),Road graph,0.977,1.2293810113681358
+b,FastPAM1 (own kernel),KL divergence,0.031,0.031358725927854714
+b,FastPAM1 (own kernel),DTW,0.000,0.0
+b,"FasterPAM, BUILD init",Digits-200,0.009,0.008577634837791948
+b,"FasterPAM, BUILD init",Digits,0.048,0.10655237387009464
+b,"FasterPAM, BUILD init",MNIST L2,not run,
+b,"FasterPAM, BUILD init",MNIST L1,not run,
+b,"FasterPAM, BUILD init",F-MNIST L2,not run,
+b,"FasterPAM, BUILD init",F-MNIST L2²,not run,
+b,"FasterPAM, BUILD init",Text-256 cos,not run,
+b,"FasterPAM, BUILD init",Text-256 L2²,not run,
+b,"FasterPAM, BUILD init",Text-512 cos,not run,
+b,"FasterPAM, BUILD init",scRNA L2,0.000,0.0
+b,"FasterPAM, BUILD init",scRNA cos,0.000,0.0
+b,"FasterPAM, BUILD init",Vehicle L2,0.000,0.0
+b,"FasterPAM, BUILD init",Vehicle L1,0.046,0.046316717532612905
+b,"FasterPAM, BUILD init",Abalone L2,0.023,0.022846009665666855
+b,"FasterPAM, BUILD init",Abalone L1,1.958,1.9970427997936024
+b,"FasterPAM, BUILD init",Housing L2,not run,
+b,"FasterPAM, BUILD init",Housing L1,not run,
+b,"FasterPAM, BUILD init",Covtype L2,not run,
+b,"FasterPAM, BUILD init",Covtype L1,not run,
+b,"FasterPAM, BUILD init",Geo k = 200 L2,not run,
+b,"FasterPAM, BUILD init",Geo k = 200 L1,not run,
+b,"FasterPAM, BUILD init",Geo k = 2k L2,not run,
+b,"FasterPAM, BUILD init",Road graph,0.977,1.2293810113681358
+b,"FasterPAM, BUILD init",KL divergence,0.031,0.031358725927854714
+b,"FasterPAM, BUILD init",DTW,0.000,0.0
+b,Alternate (sklearn-extra),Digits-200,2.848,7.840571973524635
+b,Alternate (sklearn-extra),Digits,3.316,4.476938192308921
+b,Alternate (sklearn-extra),MNIST L2,not run,
+b,Alternate (sklearn-extra),MNIST L1,not run,
+b,Alternate (sklearn-extra),F-MNIST L2,not run,
+b,Alternate (sklearn-extra),F-MNIST L2²,not run,
+b,Alternate (sklearn-extra),Text-256 cos,not run,
+b,Alternate (sklearn-extra),Text-256 L2²,not run,
+b,Alternate (sklearn-extra),Text-512 cos,not run,
+b,Alternate (sklearn-extra),scRNA L2,2.211,3.53158384402652
+b,Alternate (sklearn-extra),scRNA cos,3.943,6.074566534969583
+b,Alternate (sklearn-extra),Vehicle L2,0.691,2.938715335944253
+b,Alternate (sklearn-extra),Vehicle L1,1.781,3.0116554783617744
+b,Alternate (sklearn-extra),Abalone L2,4.835,13.053244600637793
+b,Alternate (sklearn-extra),Abalone L1,0.307,1.99182172802852
+b,Alternate (sklearn-extra),Housing L2,not run,
+b,Alternate (sklearn-extra),Housing L1,not run,
+b,Alternate (sklearn-extra),Covtype L2,not run,
+b,Alternate (sklearn-extra),Covtype L1,not run,
+b,Alternate (sklearn-extra),Geo k = 200 L2,not run,
+b,Alternate (sklearn-extra),Geo k = 200 L1,not run,
+b,Alternate (sklearn-extra),Geo k = 2k L2,not run,
+b,Alternate (sklearn-extra),Road graph,3.432,5.921877273192044
+b,Alternate (sklearn-extra),KL divergence,7.699,9.396877686262762
+b,Alternate (sklearn-extra),DTW,4.959,6.489169278612827
+b,faiss k-means + snap,Digits-200,2.549,4.551298672630333
+b,faiss k-means + snap,Digits,1.997,3.5833485771794127
+b,faiss k-means + snap,MNIST L2,1.917,2.3052812175716086
+b,faiss k-means + snap,MNIST L1,not applicable,
+b,faiss k-means + snap,F-MNIST L2,1.492,1.863559616092747
+b,faiss k-means + snap,F-MNIST L2²,1.221,2.304288480677741
+b,faiss k-means + snap,Text-256 cos,4.670,5.058123674403947
+b,faiss k-means + snap,Text-256 L2²,1.417,2.0194642894628467
+b,faiss k-means + snap,Text-512 cos,3.875,4.123639033678161
+b,faiss k-means + snap,scRNA L2,0.560,1.1957445182142257
+b,faiss k-means + snap,scRNA cos,1.058,1.6497457514605962
+b,faiss k-means + snap,Vehicle L2,1.047,3.039574568557568
+b,faiss k-means + snap,Vehicle L1,not applicable,
+b,faiss k-means + snap,Abalone L2,8.156,9.505841415607797
+b,faiss k-means + snap,Abalone L1,not applicable,
+b,faiss k-means + snap,Housing L2,2.573,4.969370401683859
+b,faiss k-means + snap,Housing L1,not applicable,
+b,faiss k-means + snap,Covtype L2,5.316,6.31067316959395
+b,faiss k-means + snap,Covtype L1,not applicable,
+b,faiss k-means + snap,Geo k = 200 L2,3.111,3.422302261040855
+b,faiss k-means + snap,Geo k = 200 L1,not applicable,
+b,faiss k-means + snap,Geo k = 2k L2,3.721,4.3689684193490175
+b,faiss k-means + snap,Road graph,not applicable,
+b,faiss k-means + snap,KL divergence,not applicable,
+b,faiss k-means + snap,DTW,not applicable,
+b,k-means++ seeding + snap,Digits-200,9.389,11.391754931506926
+b,k-means++ seeding + snap,Digits,11.511,14.461121835976254
+b,k-means++ seeding + snap,MNIST L2,6.479,7.513546913613123
+b,k-means++ seeding + snap,MNIST L1,not applicable,
+b,k-means++ seeding + snap,F-MNIST L2,13.676,14.326907298856328
+b,k-means++ seeding + snap,F-MNIST L2²,25.564,26.10256951505341
+b,k-means++ seeding + snap,Text-256 cos,10.359,11.222649257268614
+b,k-means++ seeding + snap,Text-256 L2²,12.647,26.270742024289827
+b,k-means++ seeding + snap,Text-512 cos,8.407,10.242280613793376
+b,k-means++ seeding + snap,scRNA L2,8.290,11.476916972697481
+b,k-means++ seeding + snap,scRNA cos,7.573,11.24291045689063
+b,k-means++ seeding + snap,Vehicle L2,16.052,19.734053789472238
+b,k-means++ seeding + snap,Vehicle L1,not applicable,
+b,k-means++ seeding + snap,Abalone L2,19.310,25.659717954466
+b,k-means++ seeding + snap,Abalone L1,not applicable,
+b,k-means++ seeding + snap,Housing L2,27.802,36.64176417904559
+b,k-means++ seeding + snap,Housing L1,not applicable,
+b,k-means++ seeding + snap,Covtype L2,13.743,16.22698465002992
+b,k-means++ seeding + snap,Covtype L1,not applicable,
+b,k-means++ seeding + snap,Geo k = 200 L2,12.401,14.32454259140361
+b,k-means++ seeding + snap,Geo k = 200 L1,not applicable,
+b,k-means++ seeding + snap,Geo k = 2k L2,11.027,11.597385140430848
+b,k-means++ seeding + snap,Road graph,not applicable,
+b,k-means++ seeding + snap,KL divergence,not applicable,
+b,k-means++ seeding + snap,DTW,not applicable,

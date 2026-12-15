@@ -1,0 +1,45 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "fastmedoid"
+version = "0.1.0"
+description = "FastMedoids: Matrix-Free k-Medoids Clustering Across Scale, Cardinality, and Dissimilarity (Rust, CUDA, and Python)"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Han Wang", email = "han@hanziwww.com" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "numba>=0.59",
+    "torch>=2.1",
+    "psutil>=5.9",
+]
+
+[project.urls]
+Homepage = "https://github.com/Hanziwww/FastMedoids"
+Repository = "https://github.com/Hanziwww/FastMedoids"
+
+[tool.maturin]
+bindings = "pyo3"
+manifest-path = "rust/crates/fastmedoid-py/Cargo.toml"
+module-name = "fastmedoid._fastmedoid_rs"
+python-source = "."
+python-packages = ["fastmedoid", "fast_kmedoids"]
+features = ["extension-module", "cuda"]
+exclude = [
+    "tests/**",
+    "benchmarks/**",
+    "docs/**",
+    "paper/**",
+    "scripts/**",
+    "rust/target/**",
+    "**/__pycache__/**",
+]
+
+[tool.pytest.ini_options]
+markers = [
+    "cuda: tests targeting NVIDIA CUDA GPU acceleration",
+]

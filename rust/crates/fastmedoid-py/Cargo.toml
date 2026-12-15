@@ -1,0 +1,20 @@
+[package]
+name = "fastmedoid-py"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "_fastmedoid_rs"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+extension-module = ["pyo3/extension-module"]
+cuda = ["fastmedoid-cuda/cuda"]
+
+[dependencies]
+fastmedoid-core = { path = "../fastmedoid-core" }
+fastmedoid-cuda = { path = "../fastmedoid-cuda" }
+pyo3 = { workspace = true }
+numpy = { workspace = true }

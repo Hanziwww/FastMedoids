@@ -1,0 +1,3330 @@
+{
+ "verify": {
+  "records": 9548,
+  "distinct_instances": 98,
+  "fm_runs": 416,
+  "fm_runs_within_0p1": 359,
+  "fm_runs_within_1": 403,
+  "fm_runs_failed": 0,
+  "fm_cells_median_within_0p1": 84,
+  "fm_cells_median_within_1": 94,
+  "fm_cells_max_median_gap": 12.712835927095556,
+  "archive_coverage_runs": [
+   92,
+   106,
+   110
+  ]
+ },
+ "headline": {
+  "per_method_runs": {
+   "FastMedoids": {
+    "runs": 416,
+    "finished": 416,
+    "within_0p1": 359,
+    "within_1": 403,
+    "failed": 0,
+    "not_applicable": 0,
+    "not_run": 0,
+    "of_which_never_scheduled": 0
+   },
+   "OneBatchPAM": {
+    "runs": 416,
+    "finished": 404,
+    "within_0p1": 112,
+    "within_1": 242,
+    "failed": 12,
+    "not_applicable": 0,
+    "not_run": 0,
+    "of_which_never_scheduled": 0
+   },
+   "BanditPAM++\u2020": {
+    "runs": 416,
+    "finished": 363,
+    "within_0p1": 72,
+    "within_1": 149,
+    "failed": 14,
+    "not_applicable": 0,
+    "not_run": 39,
+    "of_which_never_scheduled": 39
+   },
+   "FasterPAM": {
+    "runs": 416,
+    "finished": 155,
+    "within_0p1": 128,
+    "within_1": 144,
+    "failed": 0,
+    "not_applicable": 10,
+    "not_run": 251,
+    "of_which_never_scheduled": 0
+   },
+   "FasterCLARA": {
+    "runs": 416,
+    "finished": 406,
+    "within_0p1": 0,
+    "within_1": 0,
+    "failed": 0,
+    "not_applicable": 10,
+    "not_run": 0,
+    "of_which_never_scheduled": 0
+   },
+   "BanditPAM\u2020": {
+    "runs": 416,
+    "finished": 113,
+    "within_0p1": 40,
+    "within_1": 52,
+    "failed": 7,
+    "not_applicable": 0,
+    "not_run": 296,
+    "of_which_never_scheduled": 296
+   },
+   "FastPAM1": {
+    "runs": 416,
+    "finished": 155,
+    "within_0p1": 122,
+    "within_1": 133,
+    "failed": 0,
+    "not_applicable": 10,
+    "not_run": 251,
+    "of_which_never_scheduled": 84
+   },
+   "PAMAE\u2020": {
+    "runs": 416,
+    "finished": 416,
+    "within_0p1": 80,
+    "within_1": 130,
+    "failed": 0,
+    "not_applicable": 0,
+    "not_run": 0,
+    "of_which_never_scheduled": 0
+   },
+   "Mini-batch k-means + snap": {
+    "runs": 416,
+    "finished": 292,
+    "within_0p1": 132,
+    "within_1": 158,
+    "failed": 0,
+    "not_applicable": 124,
+    "not_run": 0,
+    "of_which_never_scheduled": 0
+   },
+   "Alternating": {
+    "runs": 416,
+    "finished": 155,
+    "within_0p1": 16,
+    "within_1": 20,
+    "failed": 0,
+    "not_applicable": 10,
+    "not_run": 251,
+    "of_which_never_scheduled": 84
+   },
+   "k-means + snap": {
+    "runs": 416,
+    "finished": 220,
+    "within_0p1": 124,
+    "within_1": 141,
+    "failed": 3,
+    "not_applicable": 109,
+    "not_run": 84,
+    "of_which_never_scheduled": 84
+   },
+   "CLARANS\u2020": {
+    "runs": 416,
+    "finished": 368,
+    "within_0p1": 11,
+    "within_1": 34,
+    "failed": 9,
+    "not_applicable": 0,
+    "not_run": 39,
+    "of_which_never_scheduled": 39
+   },
+   "CLARA\u2020": {
+    "runs": 416,
+    "finished": 404,
+    "within_0p1": 0,
+    "within_1": 0,
+    "failed": 12,
+    "not_applicable": 0,
+    "not_run": 0,
+    "of_which_never_scheduled": 0
+   },
+   "PAM": {
+    "runs": 416,
+    "finished": 85,
+    "within_0p1": 44,
+    "within_1": 73,
+    "failed": 0,
+    "not_applicable": 10,
+    "not_run": 321,
+    "of_which_never_scheduled": 84
+   },
+   "Coreset + FasterPAM": {
+    "runs": 416,
+    "finished": 368,
+    "within_0p1": 0,
+    "within_1": 7,
+    "failed": 0,
+    "not_applicable": 48,
+    "not_run": 0,
+    "of_which_never_scheduled": 0
+   }
+  },
+  "fastmedoids_by_data_kind": {
+   "blobs": {
+    "instances": 45,
+    "median_gap_within_0p1": 45,
+    "median_gap_within_1": 45,
+    "worst_median_gap": 0.0
+   },
+   "real": {
+    "instances": 32,
+    "median_gap_within_0p1": 22,
+    "median_gap_within_1": 29,
+    "worst_median_gap": 3.1075126330407876
+   },
+   "stress": {
+    "instances": 21,
+    "median_gap_within_0p1": 17,
+    "median_gap_within_1": 20,
+    "worst_median_gap": 12.712835927095556
+   }
+  },
+  "planted_1m_k2000": {
+   "FastMedoids": [
+    136.9,
+    0.0
+   ],
+   "FastMedoids (GPU)": [
+    110.5,
+    0.0
+   ],
+   "FasterCLARA": [
+    111.1,
+    112.7
+   ],
+   "OneBatchPAM": [
+    86.1,
+    301.4
+   ],
+   "Coreset + FasterPAM": [
+    134.9,
+    328.6
+   ],
+   "faiss k-means + snap": [
+    92.0,
+    160.9
+   ],
+   "Mini-batch k-means + snap": [
+    99.1,
+    112.2
+   ],
+   "k-means++ seeding + snap": [
+    223.3,
+    27.4
+   ],
+   "PAMAE\u2020": [
+    157.0,
+    79.2
+   ]
+  }
+ },
+ "Figure1": [
+  {
+   "coreset": 46,
+   "pam": 37,
+   "high_k": 11,
+   "refine": 4
+  },
+  {
+   "fastmedoid_cpu": 96.9,
+   "onebatch": 58.2,
+   "sklearn_minibatch_kmeans_snap": 38.0,
+   "bandit_pam_pp_ref": 35.8,
+   "kmedoids_fasterpam_random": 34.6,
+   "sklearn_kmeans_snap": 33.9,
+   "kmedoids_fastpam1": 32.0,
+   "pamae_ref": 31.3,
+   "pyclustering_pam": 17.5,
+   "bandit_pam_ref": 12.5,
+   "clarans": 8.2,
+   "kmedoids_alternating": 4.8,
+   "coreset_fasterpam": 1.7,
+   "kmedoids_fasterclara": 0.0,
+   "clara": 0.0
+  },
+  {
+   "onebatch": [
+    0.6423833016867325,
+    1.0835707668086836,
+    2.3581415366218432,
+    94
+   ],
+   "sklearn_minibatch_kmeans_snap": [
+    0.3995503447585606,
+    0.7521683394750827,
+    1.912741255212338,
+    70
+   ],
+   "bandit_pam_pp_ref": [
+    4.175367025061562,
+    10.869068080209889,
+    24.329500281079238,
+    81
+   ],
+   "kmedoids_fasterpam_random": [
+    1.1823187754909013,
+    1.9677996197144194,
+    7.01080484690083,
+    31
+   ],
+   "sklearn_kmeans_snap": [
+    0.33282498036965913,
+    0.5803101991504693,
+    1.8115533596460338,
+    46
+   ],
+   "kmedoids_fastpam1": [
+    1.0414809415635236,
+    2.249537387445296,
+    38.98280689800022,
+    31
+   ],
+   "pamae_ref": [
+    0.6185192500149777,
+    1.1522686304359504,
+    2.095400654045952,
+    98
+   ],
+   "pyclustering_pam": [
+    19.078325665757102,
+    32.408252308548384,
+    46.502223849400586,
+    17
+   ],
+   "bandit_pam_ref": [
+    12.932301846255436,
+    17.9858623196866,
+    78.70406657468504,
+    23
+   ],
+   "clarans": [
+    0.7123011850478967,
+    1.6880508852850404,
+    4.869337051157957,
+    82
+   ],
+   "kmedoids_alternating": [
+    0.47060353061002824,
+    0.9950253424601156,
+    4.25970276556423,
+    31
+   ],
+   "coreset_fasterpam": [
+    0.20364288812215872,
+    0.3048374355130605,
+    0.5347766384252789,
+    88
+   ],
+   "kmedoids_fasterclara": [
+    0.13395719251557753,
+    0.23564163171325914,
+    0.7182393566412102,
+    96
+   ],
+   "clara": [
+    0.09395766390303989,
+    0.14284589816223697,
+    0.2703032765158924,
+    94
+   ]
+  }
+ ],
+ "Figure2": {
+  "leaderboard": [
+   {
+    "rank": 1,
+    "method": "FastMedoids",
+    "elo": 1384.8,
+    "low": 1346.9,
+    "high": 1436.7,
+    "win_percent": 89.6,
+    "finished_percent_of_416_runs": 100.0,
+    "instances_run": 98,
+    "rel_time": 1.0,
+    "year": 2026
+   },
+   {
+    "rank": 2,
+    "method": "OneBatchPAM",
+    "elo": 1179.7,
+    "low": 1143.2,
+    "high": 1224.8,
+    "win_percent": 71.4,
+    "finished_percent_of_416_runs": 97.1,
+    "instances_run": 98,
+    "rel_time": 1.08,
+    "year": 2025
+   },
+   {
+    "rank": 3,
+    "method": "PAMAE\u2020",
+    "elo": 1156.1,
+    "low": 1128.1,
+    "high": 1188.0,
+    "win_percent": 69.0,
+    "finished_percent_of_416_runs": 100.0,
+    "instances_run": 98,
+    "rel_time": 1.15,
+    "year": 2017
+   },
+   {
+    "rank": 4,
+    "method": "BanditPAM\u2020",
+    "elo": 1105.6,
+    "low": 1056.5,
+    "high": 1160.5,
+    "win_percent": 62.0,
+    "finished_percent_of_416_runs": 27.2,
+    "instances_run": 24,
+    "rel_time": 17.99,
+    "year": 2020
+   },
+   {
+    "rank": 5,
+    "method": "BanditPAM++\u2020",
+    "elo": 1077.7,
+    "low": 1041.5,
+    "high": 1116.1,
+    "win_percent": 59.3,
+    "finished_percent_of_416_runs": 87.3,
+    "instances_run": 85,
+    "rel_time": 10.87,
+    "year": 2023
+   },
+   {
+    "rank": 6,
+    "method": "Mini-batch k-means + snap",
+    "elo": 1010.3,
+    "low": 951.4,
+    "high": 1065.0,
+    "win_percent": 49.9,
+    "finished_percent_of_416_runs": 70.2,
+    "instances_run": 70,
+    "rel_time": 0.75,
+    "year": 2010
+   },
+   {
+    "rank": 7,
+    "method": "k-means + snap",
+    "elo": 1005.8,
+    "low": 936.6,
+    "high": 1079.3,
+    "win_percent": 49.2,
+    "finished_percent_of_416_runs": 52.9,
+    "instances_run": 47,
+    "rel_time": 0.58,
+    "year": 2007
+   },
+   {
+    "rank": 8,
+    "method": "CLARANS\u2020",
+    "elo": 999.3,
+    "low": 969.6,
+    "high": 1034.2,
+    "win_percent": 49.3,
+    "finished_percent_of_416_runs": 88.5,
+    "instances_run": 85,
+    "rel_time": 1.69,
+    "year": 1994
+   },
+   {
+    "rank": 9,
+    "method": "FasterPAM",
+    "elo": 979.6,
+    "low": 916.7,
+    "high": 1042.6,
+    "win_percent": 45.0,
+    "finished_percent_of_416_runs": 37.3,
+    "instances_run": 31,
+    "rel_time": 1.97,
+    "year": 2021
+   },
+   {
+    "rank": 10,
+    "method": "Coreset + FasterPAM",
+    "elo": 961.5,
+    "low": 920.8,
+    "high": 997.9,
+    "win_percent": 44.3,
+    "finished_percent_of_416_runs": 88.5,
+    "instances_run": 88,
+    "rel_time": 0.3,
+    "year": null
+   },
+   {
+    "rank": 11,
+    "method": "FastPAM1",
+    "elo": 953.4,
+    "low": 884.3,
+    "high": 1017.9,
+    "win_percent": 41.7,
+    "finished_percent_of_416_runs": 37.3,
+    "instances_run": 31,
+    "rel_time": 2.25,
+    "year": 2019
+   },
+   {
+    "rank": 12,
+    "method": "PAM",
+    "elo": 850.4,
+    "low": 753.4,
+    "high": 925.8,
+    "win_percent": 29.3,
+    "finished_percent_of_416_runs": 20.4,
+    "instances_run": 17,
+    "rel_time": 32.41,
+    "year": 1987
+   },
+   {
+    "rank": 13,
+    "method": "FasterCLARA",
+    "elo": 849.8,
+    "low": 815.4,
+    "high": 881.2,
+    "win_percent": 30.2,
+    "finished_percent_of_416_runs": 97.6,
+    "instances_run": 96,
+    "rel_time": 0.24,
+    "year": 2021
+   },
+   {
+    "rank": 14,
+    "method": "CLARA\u2020",
+    "elo": 837.7,
+    "low": 805.8,
+    "high": 865.8,
+    "win_percent": 28.8,
+    "finished_percent_of_416_runs": 97.1,
+    "instances_run": 98,
+    "rel_time": 0.14,
+    "year": 1990
+   },
+   {
+    "rank": 15,
+    "method": "Alternating",
+    "elo": 648.3,
+    "low": 573.1,
+    "high": 702.2,
+    "win_percent": 11.9,
+    "finished_percent_of_416_runs": 37.3,
+    "instances_run": 31,
+    "rel_time": 1.0,
+    "year": 2009
+   }
+  ],
+  "gain_over_previous_best": 205.2,
+  "state_of_the_art_steps": [
+   [
+    1987,
+    "PAM",
+    850.4
+   ],
+   [
+    1994,
+    "CLARANS\u2020",
+    999.3
+   ],
+   [
+    2007,
+    "k-means + snap",
+    1005.8
+   ],
+   [
+    2010,
+    "Mini-batch k-means + snap",
+    1010.3
+   ],
+   [
+    2017,
+    "PAMAE\u2020",
+    1156.1
+   ],
+   [
+    2025,
+    "OneBatchPAM",
+    1179.7
+   ],
+   [
+    2026,
+    "FastMedoids",
+    1384.8
+   ]
+  ],
+  "pareto_frontier": [
+   "FastMedoids",
+   "Mini-batch k-means + snap",
+   "k-means + snap",
+   "Coreset + FasterPAM",
+   "FasterCLARA",
+   "CLARA\u2020"
+  ],
+  "fastmedoids_win_percent_by_opponent": {
+   "OneBatchPAM": 81.1,
+   "PAMAE\u2020": 89.4,
+   "BanditPAM\u2020": 83.3,
+   "BanditPAM++\u2020": 89.5,
+   "Mini-batch k-means + snap": 82.6,
+   "k-means + snap": 79.0,
+   "CLARANS\u2020": 97.1,
+   "FasterPAM": 76.4,
+   "Coreset + FasterPAM": 99.8,
+   "FastPAM1": 80.6,
+   "PAM": 86.9,
+   "FasterCLARA": 99.4,
+   "CLARA\u2020": 99.1,
+   "Alternating": 97.7
+  }
+ },
+ "Figure3": {
+  "a": {
+   "All": {
+    "instances": 98,
+    "runner_up": "OneBatchPAM",
+    "runner_up_gap": -205.2,
+    "fastmedoids_win_percent": 89.6,
+    "cannot_run": [],
+    "no_games": []
+   },
+   "Small n": {
+    "instances": 31,
+    "runner_up": "FasterPAM",
+    "runner_up_gap": 4.8,
+    "fastmedoids_win_percent": 80.6,
+    "cannot_run": [],
+    "no_games": []
+   },
+   "Large n": {
+    "instances": 26,
+    "runner_up": "OneBatchPAM",
+    "runner_up_gap": -384.7,
+    "fastmedoids_win_percent": 96.6,
+    "cannot_run": [
+     "FasterPAM",
+     "FastPAM1",
+     "Alternating",
+     "PAM"
+    ],
+    "no_games": []
+   },
+   "Large k": {
+    "instances": 11,
+    "runner_up": "FasterPAM",
+    "runner_up_gap": -402.4,
+    "fastmedoids_win_percent": 97.1,
+    "cannot_run": [
+     "PAM"
+    ],
+    "no_games": []
+   },
+   "Not L2": {
+    "instances": 28,
+    "runner_up": "OneBatchPAM",
+    "runner_up_gap": -185.5,
+    "fastmedoids_win_percent": 90.8,
+    "cannot_run": [
+     "Mini-batch k-means + snap",
+     "k-means + snap"
+    ],
+    "no_games": []
+   },
+   "Real data": {
+    "instances": 32,
+    "runner_up": "OneBatchPAM",
+    "runner_up_gap": -126.9,
+    "fastmedoids_win_percent": 90.3,
+    "cannot_run": [],
+    "no_games": [
+     "BanditPAM\u2020"
+    ]
+   },
+   "Stress tests": {
+    "instances": 21,
+    "runner_up": "PAMAE\u2020",
+    "runner_up_gap": -159.8,
+    "fastmedoids_win_percent": 88.2,
+    "cannot_run": [],
+    "no_games": [
+     "BanditPAM\u2020"
+    ]
+   }
+  },
+  "b": {
+   "clara": {
+    "values": [
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.021,
+     0.04,
+     0.14,
+     0.441,
+     0.893,
+     1.68
+    ],
+    "gap": [
+     14.64,
+     15.17,
+     15.74,
+     16.97,
+     16.11,
+     14.61
+    ]
+   },
+   "kmedoids_fasterclara": {
+    "values": [
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.048,
+     0.078,
+     0.285,
+     0.841,
+     1.682,
+     3.695
+    ],
+    "gap": [
+     13.82,
+     16.33,
+     13.92,
+     16.27,
+     16.14,
+     17.62
+    ]
+   },
+   "coreset_fasterpam": {
+    "values": [
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.09,
+     0.117,
+     0.305,
+     0.705,
+     2.123,
+     3.562
+    ],
+    "gap": [
+     4.58,
+     4.03,
+     5.15,
+     3.85,
+     5.72,
+     5.73
+    ]
+   },
+   "sklearn_minibatch_kmeans_snap": {
+    "values": [
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.157,
+     0.243,
+     0.309,
+     0.565,
+     0.874,
+     1.378
+    ],
+    "gap": [
+     11.97,
+     5.19,
+     8.58,
+     12.43,
+     7.0,
+     6.78
+    ]
+   },
+   "pamae_ref": {
+    "values": [
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.218,
+     0.372,
+     1.311,
+     3.133,
+     6.153,
+     11.744
+    ],
+    "gap": [
+     2.4,
+     4.24,
+     3.93,
+     3.66,
+     4.46,
+     4.64
+    ]
+   },
+   "onebatch": {
+    "values": [
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.26,
+     0.587,
+     4.196,
+     11.428,
+     14.244,
+     17.99
+    ],
+    "gap": [
+     0.2,
+     0.28,
+     0.0,
+     0.09,
+     0.02,
+     0.68
+    ]
+   },
+   "fastmedoid_cpu": {
+    "values": [
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     1.835,
+     0.595,
+     1.348,
+     2.552,
+     7.706,
+     13.082
+    ],
+    "gap": [
+     0.0,
+     0.0,
+     0.14,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "c": {
+   "clara": {
+    "values": [
+     500,
+     5000,
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.014,
+     0.064,
+     0.014,
+     0.018,
+     0.046,
+     0.235,
+     0.462,
+     1.046
+    ],
+    "gap": [
+     9.97,
+     15.93,
+     19.27,
+     18.78,
+     22.95,
+     22.53,
+     24.5,
+     23.34
+    ]
+   },
+   "kmedoids_fasterclara": {
+    "values": [
+     500,
+     5000,
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.018,
+     0.028,
+     0.015,
+     0.029,
+     0.085,
+     0.223,
+     0.723,
+     1.784
+    ],
+    "gap": [
+     8.38,
+     16.16,
+     17.15,
+     20.14,
+     20.91,
+     21.52,
+     23.26,
+     23.75
+    ]
+   },
+   "coreset_fasterpam": {
+    "values": [
+     500,
+     5000,
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.006,
+     0.135,
+     0.046,
+     0.075,
+     0.132,
+     0.337,
+     0.953,
+     1.479
+    ],
+    "gap": [
+     7.5,
+     5.39,
+     6.7,
+     8.49,
+     9.18,
+     11.35,
+     10.38,
+     11.61
+    ]
+   },
+   "clarans": {
+    "values": [
+     500,
+     5000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.03,
+     0.273,
+     0.996,
+     2.889,
+     11.605,
+     21.11,
+     42.582
+    ],
+    "gap": [
+     6.63,
+     8.7,
+     9.67,
+     13.81,
+     13.35,
+     14.13,
+     15.6
+    ]
+   },
+   "sklearn_kmeans_snap": {
+    "values": [
+     500,
+     5000,
+     25000,
+     100000
+    ],
+    "t": [
+     0.069,
+     0.103,
+     0.096,
+     0.25
+    ],
+    "gap": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "sklearn_minibatch_kmeans_snap": {
+    "values": [
+     500,
+     5000,
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.152,
+     0.502,
+     0.198,
+     0.261,
+     0.6,
+     0.477,
+     1.538,
+     3.946
+    ],
+    "gap": [
+     0.05,
+     0.04,
+     0.02,
+     0.02,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "bandit_pam_pp_ref": {
+    "values": [
+     500,
+     5000,
+     25000,
+     100000,
+     250000,
+     500000
+    ],
+    "t": [
+     0.157,
+     2.486,
+     7.404,
+     28.284,
+     72.205,
+     141.959
+    ],
+    "gap": [
+     0.28,
+     0.96,
+     1.2,
+     2.32,
+     2.04,
+     1.36
+    ]
+   },
+   "bandit_pam_ref": {
+    "values": [
+     500,
+     5000,
+     25000,
+     100000
+    ],
+    "t": [
+     0.185,
+     4.124,
+     11.737,
+     45.458
+    ],
+    "gap": [
+     0.69,
+     0.41,
+     1.2,
+     0.19
+    ]
+   },
+   "pamae_ref": {
+    "values": [
+     500,
+     5000,
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.074,
+     0.201,
+     0.087,
+     0.147,
+     0.517,
+     1.227,
+     2.352,
+     4.461
+    ],
+    "gap": [
+     0.0,
+     0.0,
+     1.26,
+     2.69,
+     4.67,
+     5.38,
+     5.7,
+     6.78
+    ]
+   },
+   "onebatch": {
+    "values": [
+     500,
+     5000,
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.029,
+     0.136,
+     0.173,
+     0.482,
+     2.283,
+     5.98,
+     8.559,
+     16.748
+    ],
+    "gap": [
+     0.0,
+     0.86,
+     1.18,
+     0.69,
+     0.71,
+     0.77,
+     0.68,
+     2.89
+    ]
+   },
+   "fastmedoid_cpu": {
+    "values": [
+     500,
+     5000,
+     10000,
+     25000,
+     100000,
+     250000,
+     500000,
+     1000000
+    ],
+    "t": [
+     0.013,
+     0.173,
+     0.118,
+     0.794,
+     0.412,
+     1.514,
+     2.761,
+     5.331
+    ],
+    "gap": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "d": {
+   "High-k solver": [
+    20.03
+   ],
+   "L\u221e branch-and-bound": [
+    2.92
+   ],
+   "Centered single precision": [
+    1.41,
+    2.79
+   ],
+   "Snapping": [
+    0.96,
+    2.04
+   ],
+   "Dual bridge": [
+    1.3
+   ],
+   "Adaptive continuation": [
+    1.27
+   ],
+   "Trap escape": [
+    0.43,
+    0.75
+   ],
+   "Bandit sub-steps": [
+    0.98,
+    0.99,
+    1.0
+   ],
+   "Bipartite PAM": [
+    0.95
+   ],
+   "Boosted seeding": [
+    0.82
+   ],
+   "Bandit refinement": [
+    0.74
+   ],
+   "Split\u2013merge teleport": [
+    0.73
+   ],
+   "kNN-restricted swaps": [
+    0.53
+   ]
+  },
+  "e": {
+   "kmeans_plus_snap": {
+    "values": [
+     20,
+     250,
+     1000,
+     2000,
+     5000
+    ],
+    "t": [
+     0.06,
+     0.669,
+     3.048,
+     5.15,
+     13.306
+    ],
+    "gap": [
+     26.11,
+     24.25,
+     19.3,
+     16.16,
+     10.31
+    ]
+   },
+   "clara": {
+    "values": [
+     20,
+     250,
+     1000
+    ],
+    "t": [
+     0.03,
+     1.145,
+     41.553
+    ],
+    "gap": [
+     18.78,
+     105.43,
+     101.01
+    ]
+   },
+   "kmedoids_fasterclara": {
+    "values": [
+     20,
+     250,
+     1000,
+     2000,
+     5000
+    ],
+    "t": [
+     0.048,
+     0.556,
+     3.623,
+     10.098,
+     53.126
+    ],
+    "gap": [
+     20.14,
+     96.27,
+     95.67,
+     86.46,
+     58.42
+    ]
+   },
+   "coreset_fasterpam": {
+    "values": [
+     20,
+     250,
+     1000,
+     2000,
+     5000
+    ],
+    "t": [
+     0.073,
+     0.552,
+     2.465,
+     4.264,
+     14.829
+    ],
+    "gap": [
+     8.49,
+     56.0,
+     317.07,
+     294.22,
+     268.74
+    ]
+   },
+   "sklearn_minibatch_kmeans_snap": {
+    "values": [
+     20,
+     250,
+     1000,
+     2000,
+     5000
+    ],
+    "t": [
+     0.353,
+     0.672,
+     2.886,
+     5.058,
+     24.343
+    ],
+    "gap": [
+     0.02,
+     13.9,
+     142.92,
+     163.34,
+     171.0
+    ]
+   },
+   "pamae_ref": {
+    "values": [
+     20,
+     250,
+     1000,
+     2000,
+     5000
+    ],
+    "t": [
+     0.312,
+     0.711,
+     4.316,
+     15.221,
+     58.239
+    ],
+    "gap": [
+     2.69,
+     61.1,
+     71.38,
+     63.19,
+     45.44
+    ]
+   },
+   "onebatch": {
+    "values": [
+     20,
+     250,
+     1000,
+     2000,
+     5000
+    ],
+    "t": [
+     0.485,
+     1.138,
+     1.163,
+     1.553,
+     5.612
+    ],
+    "gap": [
+     0.69,
+     9.58,
+     131.84,
+     270.88,
+     249.88
+    ]
+   },
+   "fastmedoid_cpu": {
+    "values": [
+     20,
+     250,
+     1000,
+     2000,
+     5000
+    ],
+    "t": [
+     0.509,
+     0.28,
+     1.056,
+     2.527,
+     6.281
+    ],
+    "gap": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "f": {
+   "faiss_kmeans_snap": {
+    "k200": [
+     1.93,
+     3.11
+    ],
+    "k2000": [
+     37.46,
+     3.72
+    ]
+   },
+   "clara": {
+    "k200": [
+     1.76,
+     21.01
+    ],
+    "k2000": "timeout"
+   },
+   "kmedoids_fasterclara": {
+    "k200": [
+     2.67,
+     18.81
+    ],
+    "k2000": [
+     29.4,
+     21.73
+    ]
+   },
+   "coreset_fasterpam": {
+    "k200": [
+     3.94,
+     13.4
+    ],
+    "k2000": [
+     22.85,
+     41.26
+    ]
+   },
+   "clarans": {
+    "k200": [
+     50.28,
+     4.93
+    ],
+    "k2000": "timeout"
+   },
+   "sklearn_kmeans_snap": {
+    "k200": [
+     12.44,
+     0.0
+    ],
+    "k2000": "timeout"
+   },
+   "sklearn_minibatch_kmeans_snap": {
+    "k200": [
+     5.25,
+     1.49
+    ],
+    "k2000": [
+     41.88,
+     5.94
+    ]
+   },
+   "pamae_ref": {
+    "k200": [
+     4.14,
+     6.34
+    ],
+    "k2000": [
+     41.95,
+     8.18
+    ]
+   },
+   "onebatch": {
+    "k200": [
+     16.15,
+     3.09
+    ],
+    "k2000": [
+     37.49,
+     41.77
+    ]
+   },
+   "fastmedoid_cpu": {
+    "k200": [
+     81.15,
+     1.33
+    ],
+    "k2000": [
+     29.37,
+     0.0
+    ]
+   },
+   "no path": [
+    [
+     "Alternating",
+     "not_run"
+    ],
+    [
+     "PAM",
+     "not_run"
+    ],
+    [
+     "FastPAM1",
+     "not_run"
+    ],
+    [
+     "FasterPAM",
+     "not_run"
+    ],
+    [
+     "BanditPAM++\u2020",
+     "timeout"
+    ],
+    [
+     "BanditPAM\u2020",
+     "not run"
+    ]
+   ]
+  }
+ },
+ "SupplementaryFig1": {
+  "stress": {
+   "FastMedoids": {
+    "g0": 17,
+    "g1": 3,
+    "g2": 0,
+    "g3": 1,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 0
+   },
+   "OneBatchPAM": {
+    "g0": 5,
+    "g1": 4,
+    "g2": 10,
+    "g3": 2,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 4
+   },
+   "PAMAE\u2020": {
+    "g0": 4,
+    "g1": 3,
+    "g2": 14,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 1
+   },
+   "BanditPAM\u2020": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 0,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 21,
+    "unstable": 0
+   },
+   "BanditPAM++\u2020": {
+    "g0": 4,
+    "g1": 3,
+    "g2": 9,
+    "g3": 5,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 2
+   },
+   "Mini-batch k-means + snap": {
+    "g0": 9,
+    "g1": 1,
+    "g2": 1,
+    "g3": 4,
+    "failed": 0,
+    "unsupported": 6,
+    "not run": 0,
+    "unstable": 0
+   },
+   "k-means + snap": {
+    "g0": 11,
+    "g1": 0,
+    "g2": 1,
+    "g3": 3,
+    "failed": 0,
+    "unsupported": 6,
+    "not run": 0,
+    "unstable": 0
+   },
+   "CLARANS\u2020": {
+    "g0": 2,
+    "g1": 2,
+    "g2": 15,
+    "g3": 2,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 4
+   },
+   "FasterPAM": {
+    "g0": 2,
+    "g1": 1,
+    "g2": 2,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 2,
+    "not run": 14,
+    "unstable": 2
+   },
+   "Coreset + FasterPAM": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 17,
+    "g3": 2,
+    "failed": 0,
+    "unsupported": 2,
+    "not run": 0,
+    "unstable": 2
+   },
+   "FastPAM1": {
+    "g0": 1,
+    "g1": 1,
+    "g2": 0,
+    "g3": 3,
+    "failed": 0,
+    "unsupported": 2,
+    "not run": 14,
+    "unstable": 0
+   },
+   "PAM": {
+    "g0": 0,
+    "g1": 2,
+    "g2": 2,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 2,
+    "not run": 15,
+    "unstable": 2
+   },
+   "FasterCLARA": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 8,
+    "g3": 11,
+    "failed": 0,
+    "unsupported": 2,
+    "not run": 0,
+    "unstable": 0
+   },
+   "CLARA\u2020": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 11,
+    "g3": 10,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 4
+   },
+   "Alternating": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 0,
+    "g3": 5,
+    "failed": 0,
+    "unsupported": 2,
+    "not run": 14,
+    "unstable": 0
+   },
+   "FastMedoids (GPU)": {
+    "g0": 17,
+    "g1": 3,
+    "g2": 0,
+    "g3": 1,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 0
+   },
+   "FasterPAM (own kernel)": {
+    "g0": 1,
+    "g1": 1,
+    "g2": 3,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 16,
+    "unstable": 3
+   },
+   "FastPAM1 (own kernel)": {
+    "g0": 1,
+    "g1": 1,
+    "g2": 0,
+    "g3": 3,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 16,
+    "unstable": 0
+   },
+   "FasterPAM, BUILD init": {
+    "g0": 1,
+    "g1": 1,
+    "g2": 0,
+    "g3": 3,
+    "failed": 0,
+    "unsupported": 2,
+    "not run": 14,
+    "unstable": 0
+   },
+   "Alternate (sklearn-extra)": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 2,
+    "g3": 3,
+    "failed": 0,
+    "unsupported": 2,
+    "not run": 14,
+    "unstable": 1
+   },
+   "faiss k-means + snap": {
+    "g0": 2,
+    "g1": 0,
+    "g2": 2,
+    "g3": 11,
+    "failed": 0,
+    "unsupported": 6,
+    "not run": 0,
+    "unstable": 0
+   },
+   "k-means++ seeding + snap": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 6,
+    "g3": 9,
+    "failed": 0,
+    "unsupported": 6,
+    "not run": 0,
+    "unstable": 2
+   }
+  },
+  "real": {
+   "FastMedoids": {
+    "g0": 16,
+    "g1": 6,
+    "g2": 3,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 0
+   },
+   "OneBatchPAM": {
+    "g0": 10,
+    "g1": 9,
+    "g2": 4,
+    "g3": 2,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 0
+   },
+   "PAMAE\u2020": {
+    "g0": 4,
+    "g1": 3,
+    "g2": 18,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 0
+   },
+   "BanditPAM\u2020": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 0,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 25,
+    "unstable": 0
+   },
+   "BanditPAM++\u2020": {
+    "g0": 3,
+    "g1": 10,
+    "g2": 9,
+    "g3": 0,
+    "failed": 3,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 0
+   },
+   "Mini-batch k-means + snap": {
+    "g0": 0,
+    "g1": 2,
+    "g2": 13,
+    "g3": 1,
+    "failed": 0,
+    "unsupported": 9,
+    "not run": 0,
+    "unstable": 1
+   },
+   "k-means + snap": {
+    "g0": 2,
+    "g1": 3,
+    "g2": 10,
+    "g3": 0,
+    "failed": 1,
+    "unsupported": 9,
+    "not run": 0,
+    "unstable": 1
+   },
+   "CLARANS\u2020": {
+    "g0": 0,
+    "g1": 3,
+    "g2": 20,
+    "g3": 0,
+    "failed": 2,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 0
+   },
+   "FasterPAM": {
+    "g0": 9,
+    "g1": 2,
+    "g2": 0,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 14,
+    "unstable": 0
+   },
+   "Coreset + FasterPAM": {
+    "g0": 0,
+    "g1": 1,
+    "g2": 13,
+    "g3": 3,
+    "failed": 0,
+    "unsupported": 8,
+    "not run": 0,
+    "unstable": 0
+   },
+   "FastPAM1": {
+    "g0": 9,
+    "g1": 1,
+    "g2": 1,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 14,
+    "unstable": 0
+   },
+   "PAM": {
+    "g0": 4,
+    "g1": 3,
+    "g2": 0,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 18,
+    "unstable": 0
+   },
+   "FasterCLARA": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 15,
+    "g3": 10,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 4
+   },
+   "CLARA\u2020": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 15,
+    "g3": 9,
+    "failed": 1,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 2
+   },
+   "Alternating": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 10,
+    "g3": 1,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 14,
+    "unstable": 2
+   },
+   "FastMedoids (GPU)": {
+    "g0": 16,
+    "g1": 6,
+    "g2": 3,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 0,
+    "unstable": 0
+   },
+   "FasterPAM (own kernel)": {
+    "g0": 9,
+    "g1": 1,
+    "g2": 1,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 14,
+    "unstable": 0
+   },
+   "FastPAM1 (own kernel)": {
+    "g0": 9,
+    "g1": 1,
+    "g2": 1,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 14,
+    "unstable": 0
+   },
+   "FasterPAM, BUILD init": {
+    "g0": 9,
+    "g1": 1,
+    "g2": 1,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 14,
+    "unstable": 0
+   },
+   "Alternate (sklearn-extra)": {
+    "g0": 0,
+    "g1": 2,
+    "g2": 9,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not run": 14,
+    "unstable": 1
+   },
+   "faiss k-means + snap": {
+    "g0": 0,
+    "g1": 1,
+    "g2": 15,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 9,
+    "not run": 0,
+    "unstable": 0
+   },
+   "k-means++ seeding + snap": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 5,
+    "g3": 11,
+    "failed": 0,
+    "unsupported": 9,
+    "not run": 0,
+    "unstable": 4
+   }
+  }
+ },
+ "SupplementaryFig2": {
+  "OneBatchPAM": {
+   "instances": 94,
+   "fastmedoids_ahead": 34,
+   "faster_but_worse": 22,
+   "baseline_ahead": 5,
+   "slower_but_better": 6,
+   "time_within_band": 27
+  },
+  "PAMAE\u2020": {
+   "instances": 98,
+   "fastmedoids_ahead": 38,
+   "faster_but_worse": 25,
+   "baseline_ahead": 3,
+   "slower_but_better": 2,
+   "time_within_band": 30
+  },
+  "BanditPAM\u2020": {
+   "instances": 23,
+   "fastmedoids_ahead": 23,
+   "faster_but_worse": 0,
+   "baseline_ahead": 0,
+   "slower_but_better": 0,
+   "time_within_band": 0
+  },
+  "BanditPAM++\u2020": {
+   "instances": 81,
+   "fastmedoids_ahead": 74,
+   "faster_but_worse": 1,
+   "baseline_ahead": 0,
+   "slower_but_better": 0,
+   "time_within_band": 6
+  },
+  "Mini-batch k-means + snap": {
+   "instances": 70,
+   "fastmedoids_ahead": 23,
+   "faster_but_worse": 15,
+   "baseline_ahead": 18,
+   "slower_but_better": 0,
+   "time_within_band": 14
+  },
+  "k-means + snap": {
+   "instances": 46,
+   "fastmedoids_ahead": 12,
+   "faster_but_worse": 8,
+   "baseline_ahead": 18,
+   "slower_but_better": 0,
+   "time_within_band": 8
+  },
+  "CLARANS\u2020": {
+   "instances": 82,
+   "fastmedoids_ahead": 42,
+   "faster_but_worse": 20,
+   "baseline_ahead": 0,
+   "slower_but_better": 1,
+   "time_within_band": 19
+  },
+  "FasterPAM": {
+   "instances": 31,
+   "fastmedoids_ahead": 17,
+   "faster_but_worse": 0,
+   "baseline_ahead": 2,
+   "slower_but_better": 1,
+   "time_within_band": 11
+  },
+  "Coreset + FasterPAM": {
+   "instances": 88,
+   "fastmedoids_ahead": 8,
+   "faster_but_worse": 69,
+   "baseline_ahead": 0,
+   "slower_but_better": 0,
+   "time_within_band": 11
+  },
+  "FastPAM1": {
+   "instances": 31,
+   "fastmedoids_ahead": 18,
+   "faster_but_worse": 1,
+   "baseline_ahead": 2,
+   "slower_but_better": 0,
+   "time_within_band": 10
+  },
+  "PAM": {
+   "instances": 17,
+   "fastmedoids_ahead": 14,
+   "faster_but_worse": 0,
+   "baseline_ahead": 0,
+   "slower_but_better": 3,
+   "time_within_band": 0
+  },
+  "FasterCLARA": {
+   "instances": 96,
+   "fastmedoids_ahead": 10,
+   "faster_but_worse": 70,
+   "baseline_ahead": 0,
+   "slower_but_better": 1,
+   "time_within_band": 15
+  },
+  "CLARA\u2020": {
+   "instances": 94,
+   "fastmedoids_ahead": 9,
+   "faster_but_worse": 78,
+   "baseline_ahead": 0,
+   "slower_but_better": 1,
+   "time_within_band": 6
+  },
+  "Alternating": {
+   "instances": 31,
+   "fastmedoids_ahead": 14,
+   "faster_but_worse": 11,
+   "baseline_ahead": 0,
+   "slower_but_better": 0,
+   "time_within_band": 6
+  }
+ },
+ "SupplementaryFig3": {
+  "time_at_5000_s": {
+   "FastMedoids, k = 5": 0.036,
+   "FastMedoids (GPU), k = 5": 0.121,
+   "FastMedoids, certified, k = 5": 0.051,
+   "FastMedoids v2 (Python), k = 5": 0.155,
+   "FasterPAM (own kernel), k = 5": 0.059,
+   "FastPAM1 (own kernel), k = 5": 0.596,
+   "PAM (own kernel), k = 5": 1.552,
+   "FasterPAM, k = 5": 0.712,
+   "FasterPAM, BUILD init, k = 5": 1.79,
+   "FastPAM1, k = 5": 1.965,
+   "PAM (sklearn-extra), k = 5": 14.397,
+   "Alternating, k = 5": 0.384,
+   "Alternate (sklearn-extra), k = 5": 0.576,
+   "FastMedoids, k = 20": 0.173,
+   "FastMedoids (GPU), k = 20": 0.331,
+   "FastMedoids, certified, k = 20": 0.186,
+   "FastMedoids v2 (Python), k = 20": 0.84,
+   "FasterPAM (own kernel), k = 20": 0.102,
+   "FastPAM1 (own kernel), k = 20": 1.917,
+   "PAM (own kernel), k = 20": 5.38,
+   "FasterPAM, k = 20": 1.252,
+   "FasterPAM, BUILD init, k = 20": 7.009,
+   "FastPAM1, k = 20": 7.997,
+   "Alternating, k = 20": 0.616,
+   "Alternate (sklearn-extra), k = 20": 0.602,
+   "FastMedoids, k = 250": 0.071,
+   "FastMedoids (GPU), k = 250": 0.087,
+   "FastMedoids, certified, k = 250": 0.075,
+   "FastMedoids v2 (Python), k = 250": 0.226,
+   "FasterPAM (own kernel), k = 250": 0.376,
+   "FastPAM1 (own kernel), k = 250": 14.42,
+   "PAM (own kernel), k = 250": 75.649,
+   "FasterPAM, k = 250": 0.609,
+   "FasterPAM, BUILD init, k = 250": 38.171,
+   "FastPAM1, k = 250": 45.349,
+   "Alternating, k = 250": 0.382,
+   "Alternate (sklearn-extra), k = 250": 0.396
+  },
+  "one_thread_methods": [
+   "FastMedoids",
+   "OneBatchPAM",
+   "BanditPAM++\u2020",
+   "k-means + snap",
+   "CLARANS\u2020",
+   "FasterPAM",
+   "CLARA\u2020",
+   "FastMedoids v2 (Python)",
+   "faiss k-means + snap"
+  ]
+ },
+ "SupplementaryFig4": {
+  "first_call_overhead": {
+   "listed": {
+    "PAM (sklearn-extra)": [
+     2.27,
+     0.0001
+    ],
+    "Alternate (sklearn-extra)": [
+     2.229,
+     0.0001
+    ],
+    "Mini-batch k-means + snap": [
+     2.187,
+     0.0002
+    ],
+    "k-means++ seeding + snap": [
+     2.101,
+     0.0002
+    ],
+    "k-means + snap": [
+     2.06,
+     0.0002
+    ],
+    "Coreset + FasterPAM": [
+     1.858,
+     0.0013
+    ],
+    "Alternating": [
+     1.857,
+     0.0006
+    ],
+    "OneBatchPAM": [
+     1.784,
+     0.0006
+    ],
+    "FasterCLARA": [
+     1.738,
+     0.0003
+    ],
+    "PAMAE\u2020": [
+     1.732,
+     0.0007
+    ],
+    "faiss k-means + snap": [
+     0.059,
+     0.001
+    ],
+    "BanditPAM++\u2020": [
+     0.019,
+     0.0171
+    ],
+    "BanditPAM\u2020": [
+     0.011,
+     0.0105
+    ]
+   },
+   "others": [
+    "CLARA\u2020",
+    "CLARANS\u2020",
+    "PAM (own kernel)",
+    "FastPAM1 (own kernel)",
+    "FasterPAM (own kernel)",
+    "FastMedoids, certified",
+    "FastMedoids",
+    "FastMedoids (GPU)",
+    "FastMedoids v2 (Python)",
+    "FasterPAM, BUILD init",
+    "FasterPAM",
+    "FastPAM1",
+    "PAM"
+   ],
+   "others_largest_median_s": 0.0011
+  },
+  "session_spread_max_median": [
+   2.051082601777453,
+   1.3332350663274681
+  ],
+  "variants": {
+   "FastMedoids (GPU)": {
+    "g0": 359,
+    "g1": 44,
+    "g2": 9,
+    "g3": 4,
+    "failed": 0,
+    "unsupported": 0,
+    "not_run": 0
+   },
+   "FastMedoids, certified": {
+    "g0": 105,
+    "g1": 0,
+    "g2": 0,
+    "g3": 0,
+    "failed": 15,
+    "unsupported": 0,
+    "not_run": 296
+   },
+   "FastMedoids v2 (Python)": {
+    "g0": 120,
+    "g1": 0,
+    "g2": 0,
+    "g3": 0,
+    "failed": 0,
+    "unsupported": 0,
+    "not_run": 296
+   },
+   "FasterPAM (own kernel)": {
+    "g0": 128,
+    "g1": 11,
+    "g2": 10,
+    "g3": 6,
+    "failed": 0,
+    "unsupported": 0,
+    "not_run": 261
+   },
+   "FastPAM1 (own kernel)": {
+    "g0": 122,
+    "g1": 11,
+    "g2": 7,
+    "g3": 15,
+    "failed": 0,
+    "unsupported": 0,
+    "not_run": 261
+   },
+   "PAM (own kernel)": {
+    "g0": 70,
+    "g1": 0,
+    "g2": 0,
+    "g3": 0,
+    "failed": 5,
+    "unsupported": 0,
+    "not_run": 341
+   },
+   "FasterPAM, BUILD init": {
+    "g0": 122,
+    "g1": 12,
+    "g2": 6,
+    "g3": 15,
+    "failed": 0,
+    "unsupported": 10,
+    "not_run": 251
+   },
+   "PAM (sklearn-extra)": {
+    "g0": 50,
+    "g1": 0,
+    "g2": 0,
+    "g3": 0,
+    "failed": 25,
+    "unsupported": 0,
+    "not_run": 341
+   },
+   "Alternate (sklearn-extra)": {
+    "g0": 71,
+    "g1": 5,
+    "g2": 62,
+    "g3": 17,
+    "failed": 0,
+    "unsupported": 10,
+    "not_run": 251
+   },
+   "faiss k-means + snap": {
+    "g0": 8,
+    "g1": 18,
+    "g2": 81,
+    "g3": 185,
+    "failed": 0,
+    "unsupported": 124,
+    "not_run": 0
+   },
+   "k-means++ seeding + snap": {
+    "g0": 0,
+    "g1": 0,
+    "g2": 55,
+    "g3": 237,
+    "failed": 0,
+    "unsupported": 124,
+    "not_run": 0
+   }
+  },
+  "solver_path": {
+   "default_25k_s": 0.794,
+   "forced_25k_s": 0.25,
+   "default_100k_s": 0.412
+  },
+  "certified": [
+   [
+    "gaussian_blobs",
+    [
+     [
+      0.28767399955540895,
+      97.89327813891279
+     ],
+     [
+      4.31240569986403,
+      0.08610323182981999
+     ]
+    ]
+   ],
+   [
+    "bimodal_70_30_outliers",
+    [
+     [
+      0.23804769944399595,
+      98.2888991552716
+     ],
+     [
+      4.914960300549865,
+      2.598346937957374
+     ]
+    ]
+   ]
+  ]
+ },
+ "SupplementaryFig5": [
+  {
+   "row": "Shell pruning",
+   "ratio": 7.093926676827054,
+   "lo": 6.6299335664522,
+   "hi": 9.016464008679332,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 10000, k 20, d 16, euclidean, cpu"
+  },
+  {
+   "row": "Anchor net",
+   "ratio": 2.874927261722253,
+   "lo": 1.728224642587516,
+   "hi": 7.861253857350952,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 10000, k 20, d 16, euclidean, cpu"
+  },
+  {
+   "row": "Eager bailout",
+   "ratio": 8.305593876459548,
+   "lo": 8.162342236716134,
+   "hi": 8.604740742733393,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 10000, k 20, d 16, euclidean, cpu"
+  },
+  {
+   "row": "\u221ad lift",
+   "ratio": 1.36420401473661,
+   "lo": 1.3275349804551688,
+   "hi": 7.767385383463308,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 10000, k 20, d 16, euclidean, cpu"
+  },
+  {
+   "row": "Shell pruning",
+   "ratio": 1.7550975971808338,
+   "lo": 1.7201761922007945,
+   "hi": 1.7820530530862158,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 10000, k 20, d 16, cosine, cpu"
+  },
+  {
+   "row": "Anchor net",
+   "ratio": 0.9028536791050031,
+   "lo": 0.7353602024852433,
+   "hi": 1.1151515489473856,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 10000, k 20, d 16, cosine, cpu"
+  },
+  {
+   "row": "Eager bailout",
+   "ratio": 2.5262094218393187,
+   "lo": 2.4379009254574555,
+   "hi": 3.0665663129807568,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 10000, k 20, d 16, cosine, cpu"
+  },
+  {
+   "row": "\u221ad lift",
+   "ratio": 1.304996568130576,
+   "lo": 1.1463170060369263,
+   "hi": 1.4112629615804342,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 10000, k 20, d 16, cosine, cpu"
+  },
+  {
+   "row": "Shell pruning",
+   "ratio": 2.6019385831754684,
+   "lo": 2.1859091825858115,
+   "hi": 3.0071438341315284,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 5000, k 20, d 16, manhattan, cpu"
+  },
+  {
+   "row": "Anchor net",
+   "ratio": 2.0735626702674415,
+   "lo": 1.972766050310748,
+   "hi": 2.278202627641709,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 5000, k 20, d 16, manhattan, cpu"
+  },
+  {
+   "row": "Eager bailout",
+   "ratio": 4.884214723716549,
+   "lo": 4.0282281853155935,
+   "hi": 4.908102012276953,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 5000, k 20, d 16, manhattan, cpu"
+  },
+  {
+   "row": "\u221ad lift",
+   "ratio": 0.8541744676729665,
+   "lo": 0.7638514876240228,
+   "hi": 0.9708382729752503,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 5000, k 20, d 16, manhattan, cpu"
+  },
+  {
+   "row": "Bandit refinement",
+   "ratio": 0.7448628958111706,
+   "lo": 0.733204152851358,
+   "hi": 0.8066469024512415,
+   "dloss": 0.0,
+   "default": true,
+   "work": "gaussian blobs, n 50000, k 20, d 32, euclidean, cpu"
+  },
+  {
+   "row": "Bandit sub-steps",
+   "ratio": 0.9888882379901968,
+   "lo": 0.9782937727789344,
+   "hi": 1.011783666442211,
+   "dloss": 0.0,
+   "default": true,
+   "work": "gaussian blobs, n 50000, k 20, d 32, euclidean, cpu"
+  },
+  {
+   "row": "Bandit sub-steps",
+   "ratio": 0.977084211099788,
+   "lo": 0.9768754289253023,
+   "hi": 1.009758639083602,
+   "dloss": 0.0,
+   "default": true,
+   "work": "gaussian blobs, n 50000, k 20, d 32, euclidean, cpu"
+  },
+  {
+   "row": "Bandit sub-steps",
+   "ratio": 1.0040110597183258,
+   "lo": 0.9455748282098031,
+   "hi": 1.010491280966687,
+   "dloss": 0.0,
+   "default": true,
+   "work": "gaussian blobs, n 50000, k 20, d 32, euclidean, cpu"
+  },
+  {
+   "row": "Adaptive continuation",
+   "ratio": 1.273211191363488,
+   "lo": 1.0763888437818274,
+   "hi": 1.6550025188943753,
+   "dloss": 0.0,
+   "default": true,
+   "work": "gaussian blobs, n 50000, k 20, d 32, euclidean, cpu"
+  },
+  {
+   "row": "Dual bridge",
+   "ratio": 1.304918896253174,
+   "lo": 1.1962176242511326,
+   "hi": 1.3598733587739686,
+   "dloss": 0.0,
+   "default": true,
+   "work": "gaussian blobs, n 50000, k 20, d 64, euclidean, cpu"
+  },
+  {
+   "row": "Bipartite PAM",
+   "ratio": 0.9497831106688059,
+   "lo": 0.8732987663418577,
+   "hi": 0.9526927938006343,
+   "dloss": 0.0,
+   "default": true,
+   "work": "gaussian blobs, n 50000, k 20, d 64, euclidean, cpu"
+  },
+  {
+   "row": "Boosted seeding",
+   "ratio": 0.8180630457119972,
+   "lo": 0.7873813589998323,
+   "hi": 0.8341032706051499,
+   "dloss": 0.0,
+   "default": true,
+   "work": "gaussian blobs, n 50000, k 20, d 64, euclidean, cpu"
+  },
+  {
+   "row": "Dual bridge",
+   "ratio": 0.42668993467704863,
+   "lo": 0.40858228351377196,
+   "hi": 0.48863088242080804,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 5000, k 10, d 64, euclidean, cpu"
+  },
+  {
+   "row": "Bipartite PAM",
+   "ratio": 0.47838768732723996,
+   "lo": 0.4518183790508525,
+   "hi": 0.5079360694968644,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 5000, k 10, d 64, euclidean, cpu"
+  },
+  {
+   "row": "Boosted seeding",
+   "ratio": 0.6281798131718493,
+   "lo": 0.5503302374337746,
+   "hi": 0.6310751090190233,
+   "dloss": 0.0,
+   "default": false,
+   "work": "gaussian blobs, n 5000, k 10, d 64, euclidean, cpu"
+  },
+  {
+   "row": "Dual bridge",
+   "ratio": 0.8871070811164293,
+   "lo": 0.8516091541478404,
+   "hi": 1.1287544521747466,
+   "dloss": -0.03387148241699167,
+   "default": false,
+   "work": "bimodal 70 30 outliers, n 5000, k 10, d 32, euclidean, cpu"
+  },
+  {
+   "row": "Bipartite PAM",
+   "ratio": 0.6289096721477724,
+   "lo": 0.5713707828730186,
+   "hi": 0.6352621789932746,
+   "dloss": -0.023731623836353855,
+   "default": false,
+   "work": "bimodal 70 30 outliers, n 5000, k 10, d 32, euclidean, cpu"
+  },
+  {
+   "row": "Boosted seeding",
+   "ratio": 0.8809381528111556,
+   "lo": 0.8666086707200475,
+   "hi": 1.215156463059092,
+   "dloss": 0.10193927107458034,
+   "default": false,
+   "work": "bimodal 70 30 outliers, n 5000, k 10, d 32, euclidean, cpu"
+  },
+  {
+   "row": "Snapping",
+   "ratio": 0.9565915348429128,
+   "lo": 0.6126090350087051,
+   "hi": 1.64330090632662,
+   "dloss": 1.2687105368718088,
+   "default": true,
+   "work": "gaussian blobs, n 25000, k 20, d 128, chebyshev, cpu"
+  },
+  {
+   "row": "L\u221e branch-and-bound",
+   "ratio": 2.919062969066409,
+   "lo": 2.7998707913187943,
+   "hi": 3.201082787715324,
+   "dloss": 0.0,
+   "default": true,
+   "work": "gaussian blobs, n 25000, k 20, d 128, chebyshev, cpu"
+  },
+  {
+   "row": "Snapping",
+   "ratio": 2.038282821135525,
+   "lo": 1.6795282194343015,
+   "hi": 2.188846198516192,
+   "dloss": 5.634645361363821,
+   "default": true,
+   "work": "gaussian blobs, n 50000, k 20, d 16, euclidean, cpu"
+  },
+  {
+   "row": "High-k solver",
+   "ratio": 20.03048136348961,
+   "lo": 19.850529278218843,
+   "hi": 20.230454532595964,
+   "dloss": 0.0,
+   "default": true,
+   "work": "high k blobs, n 25000, k 250, d 16, euclidean, cpu"
+  },
+  {
+   "row": "kNN-restricted swaps",
+   "ratio": 0.5299030075619966,
+   "lo": 0.4727501304931599,
+   "hi": 0.588949931499029,
+   "dloss": 0.0,
+   "default": true,
+   "work": "high k blobs, n 25000, k 250, d 16, euclidean, cpu"
+  },
+  {
+   "row": "Split\u2013merge teleport",
+   "ratio": 0.7322521429254865,
+   "lo": 0.67819441460949,
+   "hi": 0.7327318457385591,
+   "dloss": 0.0,
+   "default": true,
+   "work": "high k blobs, n 25000, k 250, d 16, euclidean, cpu"
+  },
+  {
+   "row": "Trap escape",
+   "ratio": 0.7542193769296794,
+   "lo": 0.6726793225966552,
+   "hi": 0.7686518224898448,
+   "dloss": 0.0,
+   "default": true,
+   "work": "high k blobs, n 25000, k 250, d 16, euclidean, cpu"
+  },
+  {
+   "row": "Trap escape",
+   "ratio": 0.4333040799712596,
+   "lo": 0.40115154906957173,
+   "hi": 0.5446020678320135,
+   "dloss": 10.765959471913256,
+   "default": true,
+   "work": "arya 1swap trap, n 4960, k 10, d 2, euclidean, cpu"
+  },
+  {
+   "row": "Centered single precision",
+   "ratio": 2.7895360897432853,
+   "lo": 1.4060274725395054,
+   "hi": 3.185879172254475,
+   "dloss": 313.05794240022175,
+   "default": true,
+   "work": "shifted 1e5, n 25000, k 20, d 128, euclidean, cpu"
+  },
+  {
+   "row": "Centered single precision",
+   "ratio": 1.4135614157925072,
+   "lo": 1.3806706349328959,
+   "hi": 1.6157297818456744,
+   "dloss": 61.333801988030224,
+   "default": true,
+   "work": "shifted 1e5, n 25000, k 20, d 128, euclidean, cuda"
+  }
+ ],
+ "SupplementaryFig6": {
+  "all_methods": [
+   {
+    "rank": 1,
+    "method": "FastMedoids",
+    "elo": 1333.9,
+    "low": 1298.8,
+    "high": 1381.9,
+    "win_percent": 86.2,
+    "instances_run": 98
+   },
+   {
+    "rank": 2,
+    "method": "FastMedoids (GPU)",
+    "elo": 1333.9,
+    "low": 1298.8,
+    "high": 1381.9,
+    "win_percent": 86.2,
+    "instances_run": 98
+   },
+   {
+    "rank": 3,
+    "method": "FastMedoids v2 (Python)",
+    "elo": 1238.1,
+    "low": 1191.6,
+    "high": 1299.9,
+    "win_percent": 77.1,
+    "instances_run": 24
+   },
+   {
+    "rank": 4,
+    "method": "FastMedoids, certified",
+    "elo": 1160.5,
+    "low": 1096.3,
+    "high": 1236.3,
+    "win_percent": 68.4,
+    "instances_run": 24
+   },
+   {
+    "rank": 5,
+    "method": "OneBatchPAM",
+    "elo": 1151.1,
+    "low": 1119.1,
+    "high": 1190.9,
+    "win_percent": 69.6,
+    "instances_run": 98
+   },
+   {
+    "rank": 6,
+    "method": "PAMAE\u2020",
+    "elo": 1139.1,
+    "low": 1111.4,
+    "high": 1170.3,
+    "win_percent": 68.5,
+    "instances_run": 98
+   },
+   {
+    "rank": 7,
+    "method": "BanditPAM++\u2020",
+    "elo": 1069.2,
+    "low": 1036.3,
+    "high": 1103.4,
+    "win_percent": 60.1,
+    "instances_run": 85
+   },
+   {
+    "rank": 8,
+    "method": "BanditPAM\u2020",
+    "elo": 1041.8,
+    "low": 992.0,
+    "high": 1091.9,
+    "win_percent": 55.1,
+    "instances_run": 24
+   },
+   {
+    "rank": 9,
+    "method": "Mini-batch k-means + snap",
+    "elo": 1015.8,
+    "low": 963.7,
+    "high": 1063.7,
+    "win_percent": 52.0,
+    "instances_run": 70
+   },
+   {
+    "rank": 10,
+    "method": "CLARANS\u2020",
+    "elo": 1008.4,
+    "low": 980.3,
+    "high": 1041.6,
+    "win_percent": 52.6,
+    "instances_run": 85
+   },
+   {
+    "rank": 11,
+    "method": "k-means + snap",
+    "elo": 1003.9,
+    "low": 941.4,
+    "high": 1066.5,
+    "win_percent": 50.0,
+    "instances_run": 47
+   },
+   {
+    "rank": 12,
+    "method": "FasterPAM (own kernel)",
+    "elo": 984.8,
+    "low": 921.0,
+    "high": 1048.6,
+    "win_percent": 47.1,
+    "instances_run": 31
+   },
+   {
+    "rank": 13,
+    "method": "FasterPAM",
+    "elo": 981.8,
+    "low": 917.6,
+    "high": 1043.5,
+    "win_percent": 46.6,
+    "instances_run": 31
+   },
+   {
+    "rank": 14,
+    "method": "Coreset + FasterPAM",
+    "elo": 977.0,
+    "low": 939.1,
+    "high": 1011.2,
+    "win_percent": 48.5,
+    "instances_run": 88
+   },
+   {
+    "rank": 15,
+    "method": "FastPAM1 (own kernel)",
+    "elo": 958.7,
+    "low": 891.9,
+    "high": 1022.6,
+    "win_percent": 43.9,
+    "instances_run": 31
+   },
+   {
+    "rank": 16,
+    "method": "FasterPAM, BUILD init",
+    "elo": 955.4,
+    "low": 887.6,
+    "high": 1018.6,
+    "win_percent": 43.4,
+    "instances_run": 31
+   },
+   {
+    "rank": 17,
+    "method": "FastPAM1",
+    "elo": 953.3,
+    "low": 885.7,
+    "high": 1016.9,
+    "win_percent": 43.1,
+    "instances_run": 31
+   },
+   {
+    "rank": 18,
+    "method": "FasterCLARA",
+    "elo": 908.2,
+    "low": 878.6,
+    "high": 935.3,
+    "win_percent": 39.8,
+    "instances_run": 96
+   },
+   {
+    "rank": 19,
+    "method": "CLARA\u2020",
+    "elo": 900.3,
+    "low": 872.1,
+    "high": 924.1,
+    "win_percent": 38.8,
+    "instances_run": 98
+   },
+   {
+    "rank": 20,
+    "method": "Alternate (sklearn-extra)",
+    "elo": 882.9,
+    "low": 815.1,
+    "high": 943.0,
+    "win_percent": 34.6,
+    "instances_run": 31
+   },
+   {
+    "rank": 21,
+    "method": "PAM (own kernel)",
+    "elo": 863.9,
+    "low": 750.4,
+    "high": 951.0,
+    "win_percent": 31.6,
+    "instances_run": 15
+   },
+   {
+    "rank": 22,
+    "method": "PAM",
+    "elo": 856.3,
+    "low": 764.0,
+    "high": 928.4,
+    "win_percent": 31.0,
+    "instances_run": 17
+   },
+   {
+    "rank": 23,
+    "method": "faiss k-means + snap",
+    "elo": 823.9,
+    "low": 770.0,
+    "high": 871.6,
+    "win_percent": 28.7,
+    "instances_run": 70
+   },
+   {
+    "rank": 24,
+    "method": "k-means++ seeding + snap",
+    "elo": 795.3,
+    "low": 744.3,
+    "high": 837.0,
+    "win_percent": 25.7,
+    "instances_run": 70
+   },
+   {
+    "rank": 25,
+    "method": "PAM (sklearn-extra)",
+    "elo": 771.0,
+    "low": 631.8,
+    "high": 867.5,
+    "win_percent": 22.1,
+    "instances_run": 15
+   },
+   {
+    "rank": 26,
+    "method": "Alternating",
+    "elo": 659.9,
+    "low": 591.8,
+    "high": 711.3,
+    "win_percent": 13.7,
+    "instances_run": 31
+   }
+  ],
+  "rules_main_finished_time_independent": {
+   "Alternating": [
+    648.3,
+    604.7,
+    656.6,
+    702.7
+   ],
+   "CLARA\u2020": [
+    837.7,
+    549.6,
+    836.1,
+    null
+   ],
+   "FasterCLARA": [
+    849.8,
+    569.3,
+    846.6,
+    919.4
+   ],
+   "PAM": [
+    850.4,
+    1181.4,
+    802.6,
+    893.7
+   ],
+   "FastPAM1": [
+    953.4,
+    1223.2,
+    949.6,
+    974.7
+   ],
+   "Coreset + FasterPAM": [
+    961.5,
+    837.7,
+    962.2,
+    976.5
+   ],
+   "FasterPAM": [
+    979.6,
+    1290.2,
+    984.6,
+    1006.8
+   ],
+   "CLARANS\u2020": [
+    999.3,
+    866.0,
+    997.6,
+    null
+   ],
+   "k-means + snap": [
+    1005.8,
+    1142.4,
+    1021.8,
+    1006.4
+   ],
+   "Mini-batch k-means + snap": [
+    1010.3,
+    1080.1,
+    1006.0,
+    1019.0
+   ],
+   "BanditPAM++\u2020": [
+    1077.7,
+    1000.1,
+    1064.0,
+    null
+   ],
+   "BanditPAM\u2020": [
+    1105.6,
+    1098.6,
+    1089.9,
+    null
+   ],
+   "PAMAE\u2020": [
+    1156.1,
+    1076.8,
+    1146.1,
+    null
+   ],
+   "OneBatchPAM": [
+    1179.7,
+    1135.6,
+    1187.8,
+    1163.0
+   ],
+   "FastMedoids": [
+    1384.8,
+    1344.4,
+    1448.5,
+    1337.8
+   ]
+  },
+  "bootstrap_ranks": {
+   "FastMedoids": {
+    "most_frequent_rank": 1,
+    "share_percent": 100.0,
+    "rank_range": [
+     1,
+     1
+    ]
+   },
+   "OneBatchPAM": {
+    "most_frequent_rank": 2,
+    "share_percent": 85.6,
+    "rank_range": [
+     2,
+     4
+    ]
+   },
+   "PAMAE\u2020": {
+    "most_frequent_rank": 3,
+    "share_percent": 80.2,
+    "rank_range": [
+     2,
+     4
+    ]
+   },
+   "BanditPAM\u2020": {
+    "most_frequent_rank": 4,
+    "share_percent": 77.7,
+    "rank_range": [
+     2,
+     9
+    ]
+   },
+   "BanditPAM++\u2020": {
+    "most_frequent_rank": 5,
+    "share_percent": 79.7,
+    "rank_range": [
+     4,
+     7
+    ]
+   },
+   "Mini-batch k-means + snap": {
+    "most_frequent_rank": 7,
+    "share_percent": 32.8,
+    "rank_range": [
+     4,
+     11
+    ]
+   },
+   "k-means + snap": {
+    "most_frequent_rank": 7,
+    "share_percent": 25.6,
+    "rank_range": [
+     3,
+     12
+    ]
+   },
+   "CLARANS\u2020": {
+    "most_frequent_rank": 8,
+    "share_percent": 39.1,
+    "rank_range": [
+     5,
+     11
+    ]
+   },
+   "FasterPAM": {
+    "most_frequent_rank": 10,
+    "share_percent": 33.1,
+    "rank_range": [
+     4,
+     13
+    ]
+   },
+   "Coreset + FasterPAM": {
+    "most_frequent_rank": 11,
+    "share_percent": 36.3,
+    "rank_range": [
+     6,
+     12
+    ]
+   },
+   "FastPAM1": {
+    "most_frequent_rank": 11,
+    "share_percent": 53.2,
+    "rank_range": [
+     6,
+     13
+    ]
+   },
+   "PAM": {
+    "most_frequent_rank": 12,
+    "share_percent": 47.1,
+    "rank_range": [
+     9,
+     14
+    ]
+   },
+   "FasterCLARA": {
+    "most_frequent_rank": 13,
+    "share_percent": 45.1,
+    "rank_range": [
+     10,
+     14
+    ]
+   },
+   "CLARA\u2020": {
+    "most_frequent_rank": 14,
+    "share_percent": 50.2,
+    "rank_range": [
+     11,
+     14
+    ]
+   },
+   "Alternating": {
+    "most_frequent_rank": 15,
+    "share_percent": 100.0,
+    "rank_range": [
+     15,
+     15
+    ]
+   }
+  }
+ },
+ "methods_by_figure": {
+  "FastMedoids": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "OneBatchPAM": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "BanditPAM++\u2020": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "FasterPAM": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "FasterCLARA": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "BanditPAM\u2020": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "FastPAM1": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "PAMAE\u2020": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "Mini-batch k-means + snap": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "Alternating": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "k-means + snap": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "CLARANS\u2020": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "CLARA\u2020": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "PAM": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "Coreset + FasterPAM": [
+   "Figure1",
+   "Figure2",
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig2",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "FastMedoids (GPU)": [
+   "SupplementaryFig1",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "FastMedoids, certified": [
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "FastMedoids v2 (Python)": [
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "FasterPAM (own kernel)": [
+   "SupplementaryFig1",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "FastPAM1 (own kernel)": [
+   "SupplementaryFig1",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "PAM (own kernel)": [
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "FasterPAM, BUILD init": [
+   "SupplementaryFig1",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "PAM (sklearn-extra)": [
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "Alternate (sklearn-extra)": [
+   "SupplementaryFig1",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "faiss k-means + snap": [
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig3",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "k-means++ seeding + snap": [
+   "Figure3",
+   "SupplementaryFig1",
+   "SupplementaryFig4",
+   "SupplementaryFig6"
+  ],
+  "Optimum (ILP)": [
+   "SupplementaryFig6"
+  ]
+ }
+}

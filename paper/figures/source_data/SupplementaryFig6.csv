@@ -1,0 +1,58 @@
+panel,series,rank,elo,elo_low,elo_high,win_share_percent,games,on_leaderboard,finished Standard,finished Stress,finished Real,finished Large,finished 1M,finished Scaling,finished 1 thread,Main rule,Finished only,Time-aware,Without † methods,rank 1,rank 2,rank 3,rank 4,rank 5,rank 6,rank 7,rank 8,rank 9,rank 10,rank 11,rank 12,rank 13,rank 14,rank 15
+a,FastMedoids,1,1333.9,1298.8,1381.9,86.2,1830.0,true,24/24,21/21,25/25,12/12,6/6,22/22,6/6,,,,,,,,,,,,,,,,,,,
+a,FastMedoids (GPU),2,1333.9,1298.8,1381.9,86.2,1830.0,false,24/24,21/21,25/25,12/12,6/6,22/22,not scheduled,,,,,,,,,,,,,,,,,,,
+a,FastMedoids v2 (Python),3,1238.1,1191.6,1299.9,77.1,531.0,false,24/24,not scheduled,not scheduled,not scheduled,not scheduled,not scheduled,6/6,,,,,,,,,,,,,,,,,,,
+a,"FastMedoids, certified",4,1160.5,1096.3,1236.3,68.4,497.0,false,21/24,not scheduled,not scheduled,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+a,OneBatchPAM,5,1151.1,1119.1,1190.9,69.6,1790.0,true,24/24,21/21,25/25,8/12,5/6,22/22,6/6,,,,,,,,,,,,,,,,,,,
+a,PAMAE†,6,1139.1,1111.4,1170.3,68.5,1830.0,true,24/24,21/21,25/25,12/12,6/6,22/22,not scheduled,,,,,,,,,,,,,,,,,,,
+a,BanditPAM++†,7,1069.2,1036.3,1103.4,60.1,1626.3,true,24/24,21/21,22/25,11/12,2/6,not scheduled,5/6,,,,,,,,,,,,,,,,,,,
+a,BanditPAM†,8,1041.8,992.0,1091.9,55.1,530.2,true,21/24,not scheduled,not scheduled,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+a,Mini-batch k-means + snap,9,1015.8,963.7,1063.7,52.0,1633.5,true,16/24,15/21,16/25,8/12,5/6,22/22,not scheduled,,,,,,,,,,,,,,,,,,,
+a,CLARANS†,10,1008.4,980.3,1041.6,52.6,1644.0,true,24/24,21/21,23/25,12/12,5/6,not scheduled,6/6,,,,,,,,,,,,,,,,,,,
+a,k-means + snap,11,1003.9,941.4,1066.5,50.0,1218.8,true,16/24,15/21,15/25,not scheduled,not scheduled,not scheduled,6/6,,,,,,,,,,,,,,,,,,,
+a,FasterPAM (own kernel),12,984.8,921.0,1048.6,47.1,1080.3,false,15/24,5/21,11/25,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+a,FasterPAM,13,981.8,917.6,1043.5,46.6,1100.3,true,15/24,5/21,11/25,not scheduled,not scheduled,not scheduled,1/6,,,,,,,,,,,,,,,,,,,
+a,Coreset + FasterPAM,14,977.0,939.1,1011.2,48.5,1800.0,true,24/24,19/21,17/25,12/12,6/6,22/22,not scheduled,,,,,,,,,,,,,,,,,,,
+a,FastPAM1 (own kernel),15,958.7,891.9,1022.6,43.9,1080.3,false,15/24,5/21,11/25,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+a,"FasterPAM, BUILD init",16,955.4,887.6,1018.6,43.4,1100.3,false,15/24,5/21,11/25,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+a,FastPAM1,17,953.3,885.7,1016.9,43.1,1100.3,true,15/24,5/21,11/25,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+a,FasterCLARA,18,908.2,878.6,935.3,39.8,1814.0,true,24/24,19/21,25/25,12/12,6/6,22/22,not scheduled,,,,,,,,,,,,,,,,,,,
+a,CLARA†,19,900.3,872.1,924.1,38.8,1805.0,true,24/24,21/21,24/25,12/12,5/6,20/22,6/6,,,,,,,,,,,,,,,,,,,
+a,Alternate (sklearn-extra),20,882.9,815.1,943.0,34.6,1100.3,false,15/24,5/21,11/25,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+a,PAM (own kernel),21,863.9,750.4,951.0,31.6,764.3,false,14/24,not scheduled,not scheduled,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+a,PAM,22,856.3,764.0,928.4,31.0,789.3,true,6/24,4/21,7/25,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+a,faiss k-means + snap,23,823.9,770.0,871.6,28.7,1633.5,false,16/24,15/21,16/25,8/12,5/6,22/22,6/6,,,,,,,,,,,,,,,,,,,
+a,k-means++ seeding + snap,24,795.3,744.3,837.0,25.7,1633.5,false,16/24,15/21,16/25,8/12,5/6,22/22,not scheduled,,,,,,,,,,,,,,,,,,,
+a,PAM (sklearn-extra),25,771.0,631.8,867.5,22.1,756.3,false,10/24,not scheduled,not scheduled,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+a,Alternating,26,659.9,591.8,711.3,13.7,1100.3,true,15/24,5/21,11/25,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+a,Optimum (ILP),,,,,,,false,not scheduled,2/21,1/25,not scheduled,not scheduled,not scheduled,not scheduled,,,,,,,,,,,,,,,,,,,
+b,Alternating,,,,,,,,,,,,,,,648.3,604.7,656.6,702.7,,,,,,,,,,,,,,,
+b,CLARA†,,,,,,,,,,,,,,,837.7,549.6,836.1,,,,,,,,,,,,,,,,
+b,FasterCLARA,,,,,,,,,,,,,,,849.8,569.3,846.6,919.4,,,,,,,,,,,,,,,
+b,PAM,,,,,,,,,,,,,,,850.4,1181.4,802.6,893.7,,,,,,,,,,,,,,,
+b,FastPAM1,,,,,,,,,,,,,,,953.4,1223.2,949.6,974.7,,,,,,,,,,,,,,,
+b,Coreset + FasterPAM,,,,,,,,,,,,,,,961.5,837.7,962.2,976.5,,,,,,,,,,,,,,,
+b,FasterPAM,,,,,,,,,,,,,,,979.6,1290.2,984.6,1006.8,,,,,,,,,,,,,,,
+b,CLARANS†,,,,,,,,,,,,,,,999.3,866.0,997.6,,,,,,,,,,,,,,,,
+b,k-means + snap,,,,,,,,,,,,,,,1005.8,1142.4,1021.8,1006.4,,,,,,,,,,,,,,,
+b,Mini-batch k-means + snap,,,,,,,,,,,,,,,1010.3,1080.1,1006.0,1019.0,,,,,,,,,,,,,,,
+b,BanditPAM++†,,,,,,,,,,,,,,,1077.7,1000.1,1064.0,,,,,,,,,,,,,,,,
+b,BanditPAM†,,,,,,,,,,,,,,,1105.6,1098.6,1089.9,,,,,,,,,,,,,,,,
+b,PAMAE†,,,,,,,,,,,,,,,1156.1,1076.8,1146.1,,,,,,,,,,,,,,,,
+b,OneBatchPAM,,,,,,,,,,,,,,,1179.7,1135.6,1187.8,1163.0,,,,,,,,,,,,,,,
+b,FastMedoids,,,,,,,,,,,,,,,1384.8,1344.4,1448.5,1337.8,,,,,,,,,,,,,,,
+c,FastMedoids,,,,,,,,,,,,,,,,,,,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+c,OneBatchPAM,,,,,,,,,,,,,,,,,,,0.0,85.6,13.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+c,PAMAE†,,,,,,,,,,,,,,,,,,,0.0,13.6,80.2,6.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+c,BanditPAM†,,,,,,,,,,,,,,,,,,,0.0,0.8,6.0,77.7,13.7,0.9,0.8,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.0
+c,BanditPAM++†,,,,,,,,,,,,,,,,,,,0.0,0.0,0.0,14.4,79.7,3.8,2.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+c,Mini-batch k-means + snap,,,,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.1,1.6,30.8,32.8,15.7,11.5,6.4,1.1,0.0,0.0,0.0,0.0
+c,k-means + snap,,,,,,,,,,,,,,,,,,,0.0,0.0,0.1,0.8,3.7,24.3,25.6,18.6,13.1,7.8,5.5,0.5,0.0,0.0,0.0
+c,CLARANS†,,,,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.1,22.4,19.1,39.1,9.6,9.6,0.1,0.0,0.0,0.0,0.0
+c,FasterPAM,,,,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.1,1.2,17.1,10.6,12.9,24.7,33.1,0.2,0.0,0.1,0.0,0.0
+c,Coreset + FasterPAM,,,,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,0.1,2.1,7.1,30.8,21.5,36.3,2.1,0.0,0.0,0.0
+c,FastPAM1,,,,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,0.6,6.9,6.6,10.0,21.0,53.2,1.4,0.3,0.0,0.0
+c,PAM,,,,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.4,2.0,47.1,9.6,40.7,0.0
+c,FasterCLARA,,,,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,1.5,44.1,45.1,9.1,0.0
+c,CLARA†,,,,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,4.8,44.9,50.2,0.0
+c,Alternating,,,,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0

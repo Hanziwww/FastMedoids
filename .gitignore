@@ -1,0 +1,53 @@
+# Python caches & packaging
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.nbc
+*.nbi
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Compiled native extensions & debug symbols
+*.pyd
+*.pdb
+*.so
+*.dll
+*.dylib
+*.lib
+*.exp
+
+# Rust build artifacts
+rust/target/
+**/*.rs.bk
+
+# Cached benchmark datasets & legacy v1 snapshot
+benchmarks/data_cache/
+benchmarks/v1_baseline/
+
+# Paper raw LaTeX sources, build packages & internal drafting notes
+# (Published protected PDFs, figures, and paper/src/ remain tracked)
+paper/manuscript/
+paper/fastmedoids_latex_package/
+paper/fastmedoids_latex_package.zip
+paper/HUMANIZER_LEXICON.md
+paper/NARRATIVE.md
+paper/src/.cache/
+paper/figures/previews/
+paper/figures/qc_reports/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+.env
+.env.*
